@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hemicraft:tiny_lead_dust",
+    "hemicraft:tiny_lead_dust",
+    "hemicraft:tiny_lead_dust",
+    "hemicraft:tiny_lead_dust",
+    "hemicraft:tiny_lead_dust",
+    "hemicraft:tiny_lead_dust",
+    "hemicraft:tiny_lead_dust",
+    "hemicraft:tiny_lead_dust",
+    "hemicraft:tiny_lead_dust"
+  ],
+  "result": {
+    "id": "hemicraft:lead_dust"
+  }
+}

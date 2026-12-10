@@ -1,0 +1,12 @@
+{
+  "type": "hemicraft:thermal_centrifuging",
+  "ingredient": "hemicraft:purified_uranium_ore",
+  "result": {
+    "id": "hemicraft:uranium_dust"
+  },
+  "secondary": {
+    "item": {
+      "id": "hemicraft:tiny_lead_dust"
+    }
+  }
+}

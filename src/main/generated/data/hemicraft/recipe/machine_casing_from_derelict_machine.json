@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "hemicraft:derelict_machine",
+    "#c:plates/refined_iron",
+    "#c:plates/refined_iron"
+  ],
+  "result": {
+    "id": "hemicraft:machine_casing"
+  }
+}

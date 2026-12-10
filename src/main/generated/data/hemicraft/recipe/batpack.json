@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "hemicraft:re_battery",
+    "C": "hemicraft:electronic_circuit",
+    "T": "#c:ingots/tin"
+  },
+  "pattern": [
+    "BCB",
+    "BTB",
+    "B B"
+  ],
+  "result": {
+    "id": "hemicraft:batpack"
+  }
+}

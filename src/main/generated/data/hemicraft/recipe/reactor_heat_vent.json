@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:copper_plate",
+    "V": "hemicraft:heat_vent"
+  },
+  "pattern": [
+    "CVC"
+  ],
+  "result": {
+    "id": "hemicraft:reactor_heat_vent"
+  }
+}

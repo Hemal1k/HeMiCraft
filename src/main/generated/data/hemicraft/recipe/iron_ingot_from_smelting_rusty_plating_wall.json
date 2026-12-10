@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": "hemicraft:rusty_plating_wall",
+  "result": {
+    "id": "minecraft:iron_ingot"
+  }
+}

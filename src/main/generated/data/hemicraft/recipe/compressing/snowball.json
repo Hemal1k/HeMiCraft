@@ -1,0 +1,8 @@
+{
+  "type": "hemicraft:compressing",
+  "count": 4,
+  "ingredient": "minecraft:snowball",
+  "result": {
+    "id": "minecraft:snow_block"
+  }
+}

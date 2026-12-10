@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "hemicraft:electronic_circuit",
+    "hemicraft:insulated_copper_cable"
+  ],
+  "result": {
+    "id": "hemicraft:frequency_transmitter"
+  }
+}

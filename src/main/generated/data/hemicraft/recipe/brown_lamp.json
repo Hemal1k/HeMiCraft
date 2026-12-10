@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "D": "minecraft:brown_dye",
+    "G": "minecraft:glass_pane",
+    "L": "minecraft:glowstone_dust",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "GDG",
+    "GLG",
+    "GRG"
+  ],
+  "result": {
+    "id": "hemicraft:brown_lamp"
+  }
+}

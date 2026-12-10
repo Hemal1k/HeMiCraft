@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:compressing",
+  "ingredient": "#c:ingots/bronze",
+  "result": {
+    "id": "hemicraft:bronze_plate"
+  }
+}

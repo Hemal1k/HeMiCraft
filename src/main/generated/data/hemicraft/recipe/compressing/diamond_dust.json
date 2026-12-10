@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:compressing",
+  "ingredient": "hemicraft:diamond_dust",
+  "result": {
+    "id": "minecraft:diamond"
+  }
+}

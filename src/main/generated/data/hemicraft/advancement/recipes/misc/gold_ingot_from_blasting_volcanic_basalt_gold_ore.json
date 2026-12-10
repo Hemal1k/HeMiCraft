@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:gold_ingot_from_blasting_volcanic_basalt_gold_ore"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_volcanic_basalt_gold_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:volcanic_basalt_gold_ore"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_volcanic_basalt_gold_ore"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:gold_ingot_from_blasting_volcanic_basalt_gold_ore"
+    ]
+  }
+}

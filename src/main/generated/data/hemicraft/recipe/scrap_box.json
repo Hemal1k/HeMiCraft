@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hemicraft:scrap",
+    "hemicraft:scrap",
+    "hemicraft:scrap",
+    "hemicraft:scrap",
+    "hemicraft:scrap",
+    "hemicraft:scrap",
+    "hemicraft:scrap",
+    "hemicraft:scrap",
+    "hemicraft:scrap"
+  ],
+  "result": {
+    "id": "hemicraft:scrap_box"
+  }
+}

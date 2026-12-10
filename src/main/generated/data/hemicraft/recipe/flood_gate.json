@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:iron_bars",
+    "I": "#c:ingots/iron",
+    "T": "hemicraft:tank"
+  },
+  "pattern": [
+    "IBI",
+    "BTB",
+    "IBI"
+  ],
+  "result": {
+    "id": "hemicraft:flood_gate"
+  }
+}

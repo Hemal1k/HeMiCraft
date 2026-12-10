@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:compressing",
+  "ingredient": "hemicraft:coal_chunk",
+  "result": {
+    "id": "minecraft:diamond"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "minecraft:stone",
+  "result": {
+    "id": "minecraft:cobblestone"
+  }
+}

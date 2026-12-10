@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_re_battery": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:re_battery"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:electric_treetap"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_re_battery"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:electric_treetap"
+    ]
+  }
+}

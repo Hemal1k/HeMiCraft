@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "hemicraft:hv_cable",
+    "#c:rubbers"
+  ],
+  "result": {
+    "id": "hemicraft:insulated_hv_cable"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "hemicraft:main/gate",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:frame_motor"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.frame.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "hemicraft:frame_motor"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.frame.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

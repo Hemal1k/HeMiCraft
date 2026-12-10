@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_iridium_ore": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:iridium_ore"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:iridium_plate"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_iridium_ore"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:iridium_plate"
+    ]
+  }
+}

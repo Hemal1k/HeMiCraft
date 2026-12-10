@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:electronic_circuit",
+    "P": "hemicraft:copper_plate",
+    "T": "hemicraft:tin_plate"
+  },
+  "pattern": [
+    "TCT",
+    "PPP",
+    "TTT"
+  ],
+  "result": {
+    "id": "hemicraft:heat_exchanger"
+  }
+}

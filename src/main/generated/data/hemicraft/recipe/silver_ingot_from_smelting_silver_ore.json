@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.7,
+  "ingredient": "hemicraft:silver_ore",
+  "result": {
+    "id": "hemicraft:silver_ingot"
+  }
+}

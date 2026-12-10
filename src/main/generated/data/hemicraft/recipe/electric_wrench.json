@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    "hemicraft:wrench",
+    "hemicraft:electronic_circuit",
+    "hemicraft:re_battery"
+  ],
+  "result": {
+    "id": "hemicraft:electric_wrench"
+  }
+}

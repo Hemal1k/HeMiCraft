@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "L": "hemicraft:lead_plate",
+    "U": "hemicraft:uranium_ingot"
+  },
+  "pattern": [
+    "L",
+    "U",
+    "L"
+  ],
+  "result": {
+    "id": "hemicraft:uranium_fuel_rod"
+  }
+}

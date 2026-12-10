@@ -1,0 +1,32 @@
+{
+  "parent": "hemicraft:main/red_alloy",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:and_gate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.gate.description"
+    },
+    "icon": {
+      "id": "hemicraft:and_gate"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.gate.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

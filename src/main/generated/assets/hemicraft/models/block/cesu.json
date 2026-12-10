@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "hemicraft:block/cesu_side",
+    "front": "hemicraft:block/cesu_front",
+    "side": "hemicraft:block/cesu_side",
+    "top": "hemicraft:block/cesu_side"
+  }
+}

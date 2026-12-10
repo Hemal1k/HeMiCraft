@@ -1,0 +1,8 @@
+{
+  "type": "hemicraft:compressing",
+  "count": 4,
+  "ingredient": "minecraft:blaze_powder",
+  "result": {
+    "id": "minecraft:blaze_rod"
+  }
+}

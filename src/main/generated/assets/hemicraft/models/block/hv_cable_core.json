@@ -1,0 +1,6 @@
+{
+  "parent": "hemicraft:block/template_cable_core_4",
+  "textures": {
+    "cable": "hemicraft:block/hv_cable"
+  }
+}

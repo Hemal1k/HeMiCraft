@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "B": "#c:plates/bronze",
+    "C": "hemicraft:insulated_copper_cable",
+    "D": "hemicraft:coal_dust",
+    "R": "#c:dusts/redstone"
+  },
+  "pattern": [
+    "CBC",
+    "BDB",
+    "BRB"
+  ],
+  "result": {
+    "id": "hemicraft:advanced_re_battery"
+  }
+}

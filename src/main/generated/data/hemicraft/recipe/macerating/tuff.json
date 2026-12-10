@@ -1,0 +1,13 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "minecraft:tuff",
+  "result": {
+    "id": "minecraft:gravel"
+  },
+  "secondary": {
+    "chance": 0.1,
+    "item": {
+      "id": "minecraft:iron_nugget"
+    }
+  }
+}

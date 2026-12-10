@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.5,
+  "ingredient": "hemicraft:crushed_uranium_ore",
+  "result": {
+    "id": "hemicraft:uranium_ingot"
+  }
+}

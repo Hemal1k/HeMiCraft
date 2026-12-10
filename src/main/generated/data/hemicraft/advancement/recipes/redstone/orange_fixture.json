@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lamp": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:orange_lamp"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:orange_fixture"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_lamp"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:orange_fixture"
+    ]
+  }
+}

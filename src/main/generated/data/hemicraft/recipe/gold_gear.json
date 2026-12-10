@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "hemicraft:iron_gear",
+    "M": "#c:ingots/gold"
+  },
+  "pattern": [
+    " M ",
+    "MGM",
+    " M "
+  ],
+  "result": {
+    "id": "hemicraft:gold_gear"
+  }
+}

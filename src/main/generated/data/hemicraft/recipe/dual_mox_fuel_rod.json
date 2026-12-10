@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "I": "hemicraft:iron_plate",
+    "R": "hemicraft:mox_fuel_rod"
+  },
+  "pattern": [
+    "RIR"
+  ],
+  "result": {
+    "id": "hemicraft:dual_mox_fuel_rod"
+  }
+}

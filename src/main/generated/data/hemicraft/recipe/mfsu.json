@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "D": "#c:gems/diamond",
+    "L": "hemicraft:lapotron_crystal",
+    "M": "hemicraft:mfe"
+  },
+  "pattern": [
+    "LDL",
+    "LML",
+    "LDL"
+  ],
+  "result": {
+    "id": "hemicraft:mfsu"
+  }
+}

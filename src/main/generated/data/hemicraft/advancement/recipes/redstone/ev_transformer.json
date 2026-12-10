@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_previous_transformer": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:hv_transformer"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:ev_transformer"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_previous_transformer"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:ev_transformer"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "hemicraft:marble",
+  "result": {
+    "id": "hemicraft:marble_brick_stairs"
+  }
+}

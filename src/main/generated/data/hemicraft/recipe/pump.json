@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": "minecraft:bucket",
+    "C": "hemicraft:machine_casing",
+    "T": "hemicraft:tank",
+    "t": "#c:gears/tin"
+  },
+  "pattern": [
+    " B ",
+    "tCt",
+    " T "
+  ],
+  "result": {
+    "id": "hemicraft:pump"
+  }
+}

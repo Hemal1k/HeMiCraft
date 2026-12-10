@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:silicon",
+    "#c:dusts/glowstone",
+    "#c:dusts/glowstone",
+    "#c:dusts/glowstone",
+    "#c:dusts/glowstone",
+    "#c:dusts/glowstone",
+    "#c:dusts/glowstone",
+    "#c:dusts/glowstone",
+    "#c:dusts/glowstone"
+  ],
+  "result": {
+    "id": "hemicraft:energized_silicon_compound"
+  }
+}

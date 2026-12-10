@@ -1,0 +1,13 @@
+{
+  "type": "hemicraft:ore_washing",
+  "ingredient": "hemicraft:crushed_iron_ore",
+  "result": {
+    "id": "hemicraft:purified_iron_ore"
+  },
+  "secondary": {
+    "item": {
+      "count": 2,
+      "id": "hemicraft:tiny_iron_dust"
+    }
+  }
+}

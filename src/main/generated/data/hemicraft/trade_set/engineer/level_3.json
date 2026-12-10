@@ -1,0 +1,9 @@
+{
+  "amount": 2,
+  "random_sequence": "hemicraft:trade_set/engineer/level_3",
+  "trades": [
+    "hemicraft:engineer/3/buy_silicon",
+    "hemicraft:engineer/3/sell_battery",
+    "hemicraft:engineer/3/sell_wrench"
+  ]
+}

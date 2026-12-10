@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hemicraft:reactor_plating",
+    "hemicraft:advanced_alloy",
+    "hemicraft:obsidian_dust",
+    "hemicraft:obsidian_dust"
+  ],
+  "result": {
+    "id": "hemicraft:containment_reactor_plating"
+  }
+}

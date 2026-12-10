@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "B": "minecraft:bucket",
+    "C": "hemicraft:electronic_circuit",
+    "M": "hemicraft:machine_casing",
+    "P": "#c:plates/refined_iron"
+  },
+  "pattern": [
+    "PPP",
+    "BMB",
+    "PCP"
+  ],
+  "result": {
+    "id": "hemicraft:ore_washing_plant"
+  }
+}

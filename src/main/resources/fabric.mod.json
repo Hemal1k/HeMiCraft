@@ -1,0 +1,62 @@
+{
+	"schemaVersion": 1,
+	"id": "hemicraft",
+	"version": "${version}",
+	"name": "HeMiCraft",
+	"description": "A unified tech mod: industrial machines, logistics and redstone engineering on a single energy system.",
+	"authors": [
+		"Richard Hemala"
+	],
+	"contact": {
+		"homepage": "https://github.com/Hemal1k/HeMiCraft",
+		"sources": "https://github.com/Hemal1k/HeMiCraft",
+		"issues": "https://github.com/Hemal1k/HeMiCraft/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/hemicraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.hemicraft.HeMiCraft"
+		],
+		"client": [
+			"dev.hemicraft.client.HeMiCraftClient"
+		],
+		"fabric-datagen": [
+			"dev.hemicraft.datagen.HeMiCraftDataGenerator"
+		],
+		"jade": [
+			"dev.hemicraft.compat.jade.HCJadePlugin"
+		],
+		"jei_mod_plugin": [
+			"dev.hemicraft.client.compat.jei.HCJeiPlugin"
+		],
+		"rei_common": [
+			"dev.hemicraft.compat.rei.HCReiCommonPlugin"
+		],
+		"rei_client": [
+			"dev.hemicraft.client.compat.rei.HCReiClientPlugin"
+		],
+		"modmenu": [
+			"dev.hemicraft.client.compat.modmenu.HCModMenu"
+		]
+	},
+	"mixins": [
+		"hemicraft.mixins.json",
+		{
+			"config": "hemicraft.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"jade": "*",
+		"jei": "*"
+	}
+}

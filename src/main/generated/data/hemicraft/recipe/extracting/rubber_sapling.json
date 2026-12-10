@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:extracting",
+  "ingredient": "hemicraft:rubber_sapling",
+  "result": {
+    "id": "hemicraft:rubber"
+  }
+}

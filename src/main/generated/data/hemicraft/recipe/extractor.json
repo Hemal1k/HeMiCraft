@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:electronic_circuit",
+    "M": "hemicraft:machine_casing",
+    "T": "hemicraft:treetap"
+  },
+  "pattern": [
+    "TMT",
+    "TCT"
+  ],
+  "result": {
+    "id": "hemicraft:extractor"
+  }
+}

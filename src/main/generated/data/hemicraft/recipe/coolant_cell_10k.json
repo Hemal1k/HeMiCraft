@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "T": "hemicraft:tin_plate",
+    "W": "minecraft:water_bucket"
+  },
+  "pattern": [
+    " T ",
+    "TWT",
+    " T "
+  ],
+  "result": {
+    "id": "hemicraft:coolant_cell_10k"
+  }
+}

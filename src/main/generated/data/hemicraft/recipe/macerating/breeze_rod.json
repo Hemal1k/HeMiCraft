@@ -1,0 +1,8 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "minecraft:breeze_rod",
+  "result": {
+    "count": 6,
+    "id": "minecraft:wind_charge"
+  }
+}

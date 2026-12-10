@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "S": "minecraft:string",
+    "W": [
+      "hemicraft:white_insulated_wire",
+      "hemicraft:orange_insulated_wire",
+      "hemicraft:magenta_insulated_wire",
+      "hemicraft:light_blue_insulated_wire",
+      "hemicraft:yellow_insulated_wire",
+      "hemicraft:lime_insulated_wire",
+      "hemicraft:pink_insulated_wire",
+      "hemicraft:gray_insulated_wire",
+      "hemicraft:light_gray_insulated_wire",
+      "hemicraft:cyan_insulated_wire",
+      "hemicraft:purple_insulated_wire",
+      "hemicraft:blue_insulated_wire",
+      "hemicraft:brown_insulated_wire",
+      "hemicraft:green_insulated_wire",
+      "hemicraft:red_insulated_wire",
+      "hemicraft:black_insulated_wire"
+    ]
+  },
+  "pattern": [
+    "SWS",
+    "WWW",
+    "SWS"
+  ],
+  "result": {
+    "count": 2,
+    "id": "hemicraft:bundled_cable"
+  }
+}

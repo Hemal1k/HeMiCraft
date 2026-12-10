@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "B": "hemicraft:advanced_re_battery",
+    "C": "hemicraft:insulated_copper_cable",
+    "P": "#c:plates/bronze"
+  },
+  "pattern": [
+    "PCP",
+    "BBB",
+    "PPP"
+  ],
+  "result": {
+    "id": "hemicraft:cesu"
+  }
+}

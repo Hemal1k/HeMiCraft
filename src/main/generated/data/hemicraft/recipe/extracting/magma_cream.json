@@ -1,0 +1,13 @@
+{
+  "type": "hemicraft:extracting",
+  "ingredient": "minecraft:magma_cream",
+  "result": {
+    "id": "minecraft:slime_ball"
+  },
+  "secondary": {
+    "chance": 0.5,
+    "item": {
+      "id": "minecraft:blaze_powder"
+    }
+  }
+}

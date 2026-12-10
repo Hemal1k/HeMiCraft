@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:machine_casing",
+    "I": "#c:ingots/iron",
+    "P": "minecraft:iron_pickaxe",
+    "R": "#c:dusts/redstone",
+    "g": "hemicraft:iron_gear"
+  },
+  "pattern": [
+    "IRI",
+    "gCg",
+    "IPI"
+  ],
+  "result": {
+    "id": "hemicraft:mining_well"
+  }
+}

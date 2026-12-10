@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": "hemicraft:sandstone_pipe",
+    "R": "#c:rubbers"
+  },
+  "pattern": [
+    "PPP",
+    "PRP",
+    "PPP"
+  ],
+  "result": {
+    "count": 8,
+    "id": "hemicraft:sandstone_fluid_pipe"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:advanced_machine_casing",
+    "P": "minecraft:diamond_pickaxe",
+    "d": "hemicraft:diamond_gear",
+    "g": "hemicraft:gold_gear",
+    "i": "hemicraft:iron_gear"
+  },
+  "pattern": [
+    "iCi",
+    "gPg",
+    "dgd"
+  ],
+  "result": {
+    "id": "hemicraft:quarry"
+  }
+}

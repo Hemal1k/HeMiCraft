@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hemicraft:tiny_uranium_dust",
+    "hemicraft:tiny_uranium_dust",
+    "hemicraft:tiny_uranium_dust",
+    "hemicraft:tiny_uranium_dust",
+    "hemicraft:tiny_uranium_dust",
+    "hemicraft:tiny_uranium_dust",
+    "hemicraft:tiny_uranium_dust",
+    "hemicraft:tiny_uranium_dust",
+    "hemicraft:tiny_uranium_dust"
+  ],
+  "result": {
+    "id": "hemicraft:uranium_dust"
+  }
+}

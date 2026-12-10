@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "hemicraft:carbon_plate",
+  "base": "hemicraft:engineers_backpack",
+  "result": {
+    "id": "hemicraft:carbon_backpack"
+  },
+  "template": "hemicraft:energy_crystal"
+}

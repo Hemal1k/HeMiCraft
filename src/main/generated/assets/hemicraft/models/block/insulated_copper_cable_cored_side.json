@@ -1,0 +1,6 @@
+{
+  "parent": "hemicraft:block/template_cable_side_6",
+  "textures": {
+    "cable": "hemicraft:block/insulated_copper_cable_core"
+  }
+}

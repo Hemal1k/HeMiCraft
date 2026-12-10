@@ -1,0 +1,96 @@
+{
+  "parent": "hemicraft:main/root",
+  "criteria": {
+    "abandoned_factory": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "hemicraft:abandoned_factory"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "derelict_oil_rig": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "hemicraft:derelict_oil_rig"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "lost_town": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "hemicraft:lost_town"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "ruined_wind_station": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "hemicraft:ruined_wind_station"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "sealed_bunker": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "hemicraft:sealed_bunker"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.ruins.description"
+    },
+    "icon": {
+      "id": "hemicraft:derelict_machine"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.ruins.title"
+    }
+  },
+  "requirements": [
+    [
+      "abandoned_factory",
+      "derelict_oil_rig",
+      "ruined_wind_station",
+      "sealed_bunker",
+      "lost_town"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

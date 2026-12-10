@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:insulated_copper_cable",
+    "I": "#c:plates/refined_iron",
+    "R": "#c:dusts/redstone"
+  },
+  "pattern": [
+    "CCC",
+    "RIR",
+    "CCC"
+  ],
+  "result": {
+    "id": "hemicraft:electronic_circuit"
+  }
+}

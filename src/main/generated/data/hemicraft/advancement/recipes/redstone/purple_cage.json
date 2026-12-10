@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lamp": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:purple_lamp"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:purple_cage"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_lamp"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:purple_cage"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "hemicraft:main/storage",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:mining_drill"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.drill.description"
+    },
+    "icon": {
+      "id": "hemicraft:mining_drill"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.drill.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

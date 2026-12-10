@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "hemicraft:block/rubber_planks",
+    "side": "hemicraft:block/rubber_planks",
+    "top": "hemicraft:block/rubber_planks"
+  }
+}

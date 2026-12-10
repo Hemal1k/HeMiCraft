@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "minecraft:comparator",
+    "G": "minecraft:glass_pane",
+    "P": "hemicraft:circuit_plate",
+    "W": "hemicraft:red_alloy_wire"
+  },
+  "pattern": [
+    "WGW",
+    "PCP",
+    "PPP"
+  ],
+  "result": {
+    "id": "hemicraft:multimeter"
+  }
+}

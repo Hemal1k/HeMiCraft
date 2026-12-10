@@ -1,0 +1,9 @@
+{
+  "type": "hemicraft:ruin",
+  "biomes": "#hemicraft:has_structure/derelict_oil_rig",
+  "kind": "derelict_oil_rig",
+  "spawn_overrides": {},
+  "start_pool": "hemicraft:ruins/derelict_oil_rig",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

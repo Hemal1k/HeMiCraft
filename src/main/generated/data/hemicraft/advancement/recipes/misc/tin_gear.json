@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_previous_gear": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:stone_gear"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:tin_gear"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_previous_gear"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:tin_gear"
+    ]
+  }
+}

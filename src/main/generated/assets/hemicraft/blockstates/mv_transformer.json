@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "hemicraft:block/mv_transformer",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "hemicraft:block/mv_transformer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "hemicraft:block/mv_transformer"
+    },
+    "facing=south": {
+      "model": "hemicraft:block/mv_transformer",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "hemicraft:block/mv_transformer",
+      "x": 270
+    },
+    "facing=west": {
+      "model": "hemicraft:block/mv_transformer",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "hemicraft:block/automation_side",
+    "front": "hemicraft:block/deployer_front",
+    "side": "hemicraft:block/automation_side",
+    "top": "hemicraft:block/automation_side"
+  }
+}

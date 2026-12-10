@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:machine_casing",
+    "L": "hemicraft:lead_plate"
+  },
+  "pattern": [
+    " L ",
+    "LCL",
+    " L "
+  ],
+  "result": {
+    "id": "hemicraft:reactor_chamber"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sticky_resin": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:sticky_resin"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:rubber_from_smelting_sticky_resin"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_sticky_resin"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:rubber_from_smelting_sticky_resin"
+    ]
+  }
+}

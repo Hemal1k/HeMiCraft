@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "E": "hemicraft:advanced_circuit",
+    "L": "hemicraft:lapis_dust",
+    "X": "hemicraft:energy_crystal"
+  },
+  "pattern": [
+    "LEL",
+    "LXL",
+    "LEL"
+  ],
+  "result": {
+    "id": "hemicraft:lapotron_crystal"
+  }
+}

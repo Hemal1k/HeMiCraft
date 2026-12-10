@@ -1,0 +1,33 @@
+{
+  "parent": "hemicraft:main/advanced_casing",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:uu_matter"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.uu_matter.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "id": "hemicraft:uu_matter"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.uu_matter.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

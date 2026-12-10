@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "A": "hemicraft:advanced_circuit",
+    "C": "hemicraft:reactor_chamber",
+    "G": "hemicraft:generator",
+    "L": "hemicraft:lead_plate"
+  },
+  "pattern": [
+    "LCL",
+    "CGC",
+    "LAL"
+  ],
+  "result": {
+    "id": "hemicraft:nuclear_reactor"
+  }
+}

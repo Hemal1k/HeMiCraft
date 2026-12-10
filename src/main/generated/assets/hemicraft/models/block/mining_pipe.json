@@ -1,0 +1,6 @@
+{
+  "parent": "hemicraft:block/template_post_6",
+  "textures": {
+    "cable": "hemicraft:block/mining_pipe"
+  }
+}

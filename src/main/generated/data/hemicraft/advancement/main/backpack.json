@@ -1,0 +1,32 @@
+{
+  "parent": "hemicraft:main/drill",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:field_backpack"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.backpack.description"
+    },
+    "icon": {
+      "id": "hemicraft:field_backpack"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.backpack.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

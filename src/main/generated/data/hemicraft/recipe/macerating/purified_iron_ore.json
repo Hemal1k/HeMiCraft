@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "hemicraft:purified_iron_ore",
+  "result": {
+    "id": "hemicraft:iron_dust"
+  }
+}

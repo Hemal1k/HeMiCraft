@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "minecraft:glass",
+    "M": "hemicraft:refined_iron_ingot"
+  },
+  "pattern": [
+    "MGM"
+  ],
+  "result": {
+    "count": 8,
+    "id": "hemicraft:iron_pipe"
+  }
+}

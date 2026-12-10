@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_compressed_coal_ball": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:compressed_coal_ball"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:coal_chunk"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_compressed_coal_ball"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:coal_chunk"
+    ]
+  }
+}

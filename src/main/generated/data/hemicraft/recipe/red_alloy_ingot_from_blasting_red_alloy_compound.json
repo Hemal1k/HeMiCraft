@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "experience": 0.3,
+  "ingredient": "hemicraft:red_alloy_compound",
+  "result": {
+    "id": "hemicraft:red_alloy_ingot"
+  }
+}

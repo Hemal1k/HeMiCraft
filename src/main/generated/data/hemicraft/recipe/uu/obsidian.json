@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "U": "hemicraft:uu_matter"
+  },
+  "pattern": [
+    "U U",
+    "U U",
+    "U U"
+  ],
+  "result": {
+    "count": 12,
+    "id": "minecraft:obsidian"
+  }
+}

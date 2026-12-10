@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "hemicraft:block/marble_bricks",
+    "side": "hemicraft:block/marble_bricks",
+    "top": "hemicraft:block/marble_bricks"
+  }
+}

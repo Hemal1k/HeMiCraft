@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "D": "hemicraft:dual_uranium_fuel_rod",
+    "I": "hemicraft:iron_plate"
+  },
+  "pattern": [
+    "D",
+    "I",
+    "D"
+  ],
+  "result": {
+    "id": "hemicraft:quad_uranium_fuel_rod"
+  }
+}

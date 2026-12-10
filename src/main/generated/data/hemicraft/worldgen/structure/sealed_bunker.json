@@ -1,0 +1,8 @@
+{
+  "type": "hemicraft:ruin",
+  "biomes": "#hemicraft:has_structure/sealed_bunker",
+  "kind": "sealed_bunker",
+  "spawn_overrides": {},
+  "start_pool": "hemicraft:ruins/sealed_bunker",
+  "step": "surface_structures"
+}

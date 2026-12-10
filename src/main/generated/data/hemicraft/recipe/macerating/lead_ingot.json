@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "#c:ingots/lead",
+  "result": {
+    "id": "hemicraft:lead_dust"
+  }
+}

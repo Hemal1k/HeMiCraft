@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "#c:ingots/uranium",
+  "result": {
+    "id": "hemicraft:uranium_dust"
+  }
+}

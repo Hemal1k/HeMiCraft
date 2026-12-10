@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "minecraft:glass",
+    "M": "#c:ingots/gold"
+  },
+  "pattern": [
+    "MGM"
+  ],
+  "result": {
+    "count": 8,
+    "id": "hemicraft:gold_pipe"
+  }
+}

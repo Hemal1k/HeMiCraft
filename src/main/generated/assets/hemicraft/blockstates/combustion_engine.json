@@ -1,0 +1,96 @@
+{
+  "variants": {
+    "facing=down,stage=0": {
+      "model": "hemicraft:block/combustion_engine_0",
+      "x": 90
+    },
+    "facing=down,stage=1": {
+      "model": "hemicraft:block/combustion_engine_1",
+      "x": 90
+    },
+    "facing=down,stage=2": {
+      "model": "hemicraft:block/combustion_engine_2",
+      "x": 90
+    },
+    "facing=down,stage=3": {
+      "model": "hemicraft:block/combustion_engine_3",
+      "x": 90
+    },
+    "facing=east,stage=0": {
+      "model": "hemicraft:block/combustion_engine_0",
+      "y": 90
+    },
+    "facing=east,stage=1": {
+      "model": "hemicraft:block/combustion_engine_1",
+      "y": 90
+    },
+    "facing=east,stage=2": {
+      "model": "hemicraft:block/combustion_engine_2",
+      "y": 90
+    },
+    "facing=east,stage=3": {
+      "model": "hemicraft:block/combustion_engine_3",
+      "y": 90
+    },
+    "facing=north,stage=0": {
+      "model": "hemicraft:block/combustion_engine_0"
+    },
+    "facing=north,stage=1": {
+      "model": "hemicraft:block/combustion_engine_1"
+    },
+    "facing=north,stage=2": {
+      "model": "hemicraft:block/combustion_engine_2"
+    },
+    "facing=north,stage=3": {
+      "model": "hemicraft:block/combustion_engine_3"
+    },
+    "facing=south,stage=0": {
+      "model": "hemicraft:block/combustion_engine_0",
+      "y": 180
+    },
+    "facing=south,stage=1": {
+      "model": "hemicraft:block/combustion_engine_1",
+      "y": 180
+    },
+    "facing=south,stage=2": {
+      "model": "hemicraft:block/combustion_engine_2",
+      "y": 180
+    },
+    "facing=south,stage=3": {
+      "model": "hemicraft:block/combustion_engine_3",
+      "y": 180
+    },
+    "facing=up,stage=0": {
+      "model": "hemicraft:block/combustion_engine_0",
+      "x": 270
+    },
+    "facing=up,stage=1": {
+      "model": "hemicraft:block/combustion_engine_1",
+      "x": 270
+    },
+    "facing=up,stage=2": {
+      "model": "hemicraft:block/combustion_engine_2",
+      "x": 270
+    },
+    "facing=up,stage=3": {
+      "model": "hemicraft:block/combustion_engine_3",
+      "x": 270
+    },
+    "facing=west,stage=0": {
+      "model": "hemicraft:block/combustion_engine_0",
+      "y": 270
+    },
+    "facing=west,stage=1": {
+      "model": "hemicraft:block/combustion_engine_1",
+      "y": 270
+    },
+    "facing=west,stage=2": {
+      "model": "hemicraft:block/combustion_engine_2",
+      "y": 270
+    },
+    "facing=west,stage=3": {
+      "model": "hemicraft:block/combustion_engine_3",
+      "y": 270
+    }
+  }
+}

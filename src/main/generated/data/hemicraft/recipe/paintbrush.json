@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick",
+    "W": "#minecraft:wool"
+  },
+  "pattern": [
+    "  W",
+    " N ",
+    "S  "
+  ],
+  "result": {
+    "id": "hemicraft:paintbrush"
+  }
+}

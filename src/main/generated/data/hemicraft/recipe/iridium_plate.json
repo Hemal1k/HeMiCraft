@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "A": "hemicraft:advanced_alloy",
+    "D": "minecraft:diamond",
+    "I": "hemicraft:iridium_ore"
+  },
+  "pattern": [
+    "IAI",
+    "ADA",
+    "IAI"
+  ],
+  "result": {
+    "id": "hemicraft:iridium_plate"
+  }
+}

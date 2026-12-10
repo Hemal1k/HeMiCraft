@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "A": "hemicraft:advanced_alloy",
+    "G": "#c:glass_blocks/colorless"
+  },
+  "pattern": [
+    "GAG",
+    "GGG",
+    "GAG"
+  ],
+  "result": {
+    "count": 7,
+    "id": "hemicraft:reinforced_glass"
+  }
+}

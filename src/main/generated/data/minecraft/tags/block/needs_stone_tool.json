@@ -1,0 +1,21 @@
+{
+  "values": [
+    "hemicraft:tin_ore",
+    "hemicraft:deepslate_tin_ore",
+    "hemicraft:silver_ore",
+    "hemicraft:deepslate_silver_ore",
+    "hemicraft:lead_ore",
+    "hemicraft:deepslate_lead_ore",
+    "hemicraft:tin_block",
+    "hemicraft:raw_tin_block",
+    "hemicraft:silver_block",
+    "hemicraft:raw_silver_block",
+    "hemicraft:lead_block",
+    "hemicraft:raw_lead_block",
+    "hemicraft:uranium_block",
+    "hemicraft:raw_uranium_block",
+    "hemicraft:bronze_block",
+    "hemicraft:refined_iron_block",
+    "hemicraft:electrotine_block"
+  ]
+}

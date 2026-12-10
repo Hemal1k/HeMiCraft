@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "hemicraft:block/volcanic_basalt_cobble",
+    "side": "hemicraft:block/volcanic_basalt_cobble",
+    "top": "hemicraft:block/volcanic_basalt_cobble"
+  }
+}

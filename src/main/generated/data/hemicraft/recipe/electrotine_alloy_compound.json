@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:ingots/iron",
+    "#c:dusts/electrotine",
+    "#c:dusts/electrotine",
+    "#c:dusts/electrotine",
+    "#c:dusts/electrotine"
+  ],
+  "result": {
+    "id": "hemicraft:electrotine_alloy_compound"
+  }
+}

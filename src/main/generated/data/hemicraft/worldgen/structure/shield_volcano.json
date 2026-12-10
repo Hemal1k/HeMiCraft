@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:volcano",
+  "biomes": "#hemicraft:has_volcano",
+  "kind": "shield_volcano",
+  "spawn_overrides": {},
+  "step": "raw_generation"
+}

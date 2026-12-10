@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "hemicraft:block/frame_motor_side",
+    "front": "hemicraft:block/frame_motor_front",
+    "side": "hemicraft:block/frame_motor_side",
+    "top": "hemicraft:block/frame_motor_side"
+  }
+}

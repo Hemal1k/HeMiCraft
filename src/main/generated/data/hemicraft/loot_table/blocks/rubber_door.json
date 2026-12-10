@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "hemicraft:rubber_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "hemicraft:rubber_door"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

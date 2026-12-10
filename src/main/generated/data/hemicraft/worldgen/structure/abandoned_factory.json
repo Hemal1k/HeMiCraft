@@ -1,0 +1,9 @@
+{
+  "type": "hemicraft:ruin",
+  "biomes": "#hemicraft:has_structure/abandoned_factory",
+  "kind": "abandoned_factory",
+  "spawn_overrides": {},
+  "start_pool": "hemicraft:ruins/abandoned_factory",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

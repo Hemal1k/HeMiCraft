@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "R": "hemicraft:red_alloy_wire",
+    "W": "minecraft:blue_wool"
+  },
+  "pattern": [
+    "WRW",
+    "WRW",
+    "WRW"
+  ],
+  "result": {
+    "count": 12,
+    "id": "hemicraft:blue_insulated_wire"
+  }
+}

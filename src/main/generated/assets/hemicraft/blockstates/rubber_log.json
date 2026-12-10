@@ -1,0 +1,154 @@
+{
+  "variants": {
+    "axis=x,facing=east,resin=dry": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,facing=east,resin=none": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,facing=east,resin=wet": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,facing=north,resin=dry": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,facing=north,resin=none": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,facing=north,resin=wet": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,facing=south,resin=dry": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,facing=south,resin=none": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,facing=south,resin=wet": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,facing=west,resin=dry": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,facing=west,resin=none": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=x,facing=west,resin=wet": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y,facing=east,resin=dry": {
+      "model": "hemicraft:block/rubber_log_resin_dry",
+      "y": 90
+    },
+    "axis=y,facing=east,resin=none": {
+      "model": "hemicraft:block/rubber_log"
+    },
+    "axis=y,facing=east,resin=wet": {
+      "model": "hemicraft:block/rubber_log_resin_wet",
+      "y": 90
+    },
+    "axis=y,facing=north,resin=dry": {
+      "model": "hemicraft:block/rubber_log_resin_dry"
+    },
+    "axis=y,facing=north,resin=none": {
+      "model": "hemicraft:block/rubber_log"
+    },
+    "axis=y,facing=north,resin=wet": {
+      "model": "hemicraft:block/rubber_log_resin_wet"
+    },
+    "axis=y,facing=south,resin=dry": {
+      "model": "hemicraft:block/rubber_log_resin_dry",
+      "y": 180
+    },
+    "axis=y,facing=south,resin=none": {
+      "model": "hemicraft:block/rubber_log"
+    },
+    "axis=y,facing=south,resin=wet": {
+      "model": "hemicraft:block/rubber_log_resin_wet",
+      "y": 180
+    },
+    "axis=y,facing=west,resin=dry": {
+      "model": "hemicraft:block/rubber_log_resin_dry",
+      "y": 270
+    },
+    "axis=y,facing=west,resin=none": {
+      "model": "hemicraft:block/rubber_log"
+    },
+    "axis=y,facing=west,resin=wet": {
+      "model": "hemicraft:block/rubber_log_resin_wet",
+      "y": 270
+    },
+    "axis=z,facing=east,resin=dry": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90
+    },
+    "axis=z,facing=east,resin=none": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90
+    },
+    "axis=z,facing=east,resin=wet": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90
+    },
+    "axis=z,facing=north,resin=dry": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90
+    },
+    "axis=z,facing=north,resin=none": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90
+    },
+    "axis=z,facing=north,resin=wet": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90
+    },
+    "axis=z,facing=south,resin=dry": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90
+    },
+    "axis=z,facing=south,resin=none": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90
+    },
+    "axis=z,facing=south,resin=wet": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90
+    },
+    "axis=z,facing=west,resin=dry": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90
+    },
+    "axis=z,facing=west,resin=none": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90
+    },
+    "axis=z,facing=west,resin=wet": {
+      "model": "hemicraft:block/rubber_log_horizontal",
+      "x": 90
+    }
+  }
+}

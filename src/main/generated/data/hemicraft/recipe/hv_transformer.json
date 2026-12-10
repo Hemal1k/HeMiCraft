@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "B": "hemicraft:advanced_re_battery",
+    "C": "hemicraft:insulated_gold_cable",
+    "M": "hemicraft:mv_transformer"
+  },
+  "pattern": [
+    " C ",
+    "BMB",
+    " C "
+  ],
+  "result": {
+    "id": "hemicraft:hv_transformer"
+  }
+}

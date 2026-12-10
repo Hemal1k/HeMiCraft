@@ -1,0 +1,81 @@
+{
+  "parent": "hemicraft:main/ruins",
+  "criteria": {
+    "ancient_volcano": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "hemicraft:ancient_volcano"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "caldera": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "hemicraft:caldera"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "shield_volcano": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "hemicraft:shield_volcano"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    },
+    "stratovolcano": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "hemicraft:stratovolcano"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.volcano.description"
+    },
+    "icon": {
+      "id": "hemicraft:volcanic_basalt"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.volcano.title"
+    }
+  },
+  "requirements": [
+    [
+      "stratovolcano",
+      "shield_volcano",
+      "caldera",
+      "ancient_volcano"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

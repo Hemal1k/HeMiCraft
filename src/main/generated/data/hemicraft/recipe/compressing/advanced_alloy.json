@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:compressing",
+  "ingredient": "hemicraft:mixed_metal_ingot",
+  "result": {
+    "id": "hemicraft:advanced_alloy"
+  }
+}

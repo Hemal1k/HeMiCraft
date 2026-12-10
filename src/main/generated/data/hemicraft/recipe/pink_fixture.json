@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "hemicraft:pink_lamp",
+    "minecraft:smooth_stone_slab"
+  ],
+  "result": {
+    "count": 2,
+    "id": "hemicraft:pink_fixture"
+  }
+}

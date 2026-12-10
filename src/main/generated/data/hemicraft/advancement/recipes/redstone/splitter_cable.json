@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_insulated_gold_cable": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:insulated_gold_cable"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:splitter_cable"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_insulated_gold_cable"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:splitter_cable"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "exclusion_zone": {
+      "chunk_count": 12,
+      "other_set": "minecraft:villages"
+    },
+    "salt": 1573928461,
+    "separation": 16,
+    "spacing": 38
+  },
+  "structures": [
+    {
+      "structure": "hemicraft:stratovolcano",
+      "weight": 3
+    },
+    {
+      "structure": "hemicraft:shield_volcano",
+      "weight": 2
+    },
+    {
+      "structure": "hemicraft:caldera",
+      "weight": 2
+    },
+    {
+      "structure": "hemicraft:ancient_volcano",
+      "weight": 2
+    }
+  ]
+}

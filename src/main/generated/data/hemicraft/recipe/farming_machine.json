@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "A": "minecraft:iron_axe",
+    "C": "hemicraft:electronic_circuit",
+    "H": "minecraft:iron_hoe",
+    "M": "hemicraft:machine_casing",
+    "T": "hemicraft:treetap",
+    "g": "hemicraft:iron_gear"
+  },
+  "pattern": [
+    "HTA",
+    "CMC",
+    "ggg"
+  ],
+  "result": {
+    "id": "hemicraft:farming_machine"
+  }
+}

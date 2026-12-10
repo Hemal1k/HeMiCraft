@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:machine_casing",
+    "T": "minecraft:crafting_table",
+    "g": "hemicraft:stone_gear"
+  },
+  "pattern": [
+    " g ",
+    "gTg",
+    " C "
+  ],
+  "result": {
+    "id": "hemicraft:auto_crafter"
+  }
+}

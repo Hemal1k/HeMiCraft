@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "minecraft:cobblestone",
+    "P": "minecraft:piston",
+    "R": "minecraft:redstone",
+    "T": "minecraft:chest"
+  },
+  "pattern": [
+    "CTC",
+    "CPC",
+    "CRC"
+  ],
+  "result": {
+    "id": "hemicraft:deployer"
+  }
+}

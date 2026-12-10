@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "A": "hemicraft:advanced_alloy",
+    "C": "hemicraft:carbon_plate",
+    "M": "hemicraft:machine_casing"
+  },
+  "pattern": [
+    " C ",
+    "AMA",
+    " C "
+  ],
+  "result": {
+    "id": "hemicraft:advanced_machine_casing"
+  }
+}

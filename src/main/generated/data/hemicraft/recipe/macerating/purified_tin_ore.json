@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "hemicraft:purified_tin_ore",
+  "result": {
+    "id": "hemicraft:tin_dust"
+  }
+}

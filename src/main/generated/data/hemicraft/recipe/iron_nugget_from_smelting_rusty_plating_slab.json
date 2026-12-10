@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.05,
+  "ingredient": "hemicraft:rusty_plating_slab",
+  "result": {
+    "id": "minecraft:iron_nugget"
+  }
+}

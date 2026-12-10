@@ -1,0 +1,8 @@
+{
+  "type": "hemicraft:compressing",
+  "count": 4,
+  "ingredient": "minecraft:amethyst_shard",
+  "result": {
+    "id": "minecraft:amethyst_block"
+  }
+}

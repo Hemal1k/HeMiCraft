@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:electronic_circuit",
+    "H": "minecraft:hopper",
+    "P": "#c:plates/tin",
+    "T": "hemicraft:tin_cable"
+  },
+  "pattern": [
+    "PHP",
+    "TCT"
+  ],
+  "result": {
+    "id": "hemicraft:ejector_upgrade"
+  }
+}

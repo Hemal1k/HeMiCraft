@@ -1,0 +1,166 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+version = project.mod_version
+group = project.maven_group
+
+base {
+	archivesName = project.archives_base_name
+}
+
+repositories {
+	// Modrinth maven: optional integrations (Jade). Restricted to its group so nothing else resolves from it.
+	exclusiveContent {
+		forRepository {
+			maven { url = "https://api.modrinth.com/maven" }
+		}
+		filter {
+			includeGroup "maven.modrinth"
+		}
+	}
+	// JEI (MIT) and its config library.
+	exclusiveContent {
+		forRepository {
+			maven { url = "https://maven.blamejared.com" }
+		}
+		filter {
+			includeGroup "mezz.jei"
+			includeGroup "net.mezzdev.config"
+		}
+	}
+	// REI (MIT): compile-time API only.
+	exclusiveContent {
+		forRepository {
+			maven { url = "https://maven.shedaniel.me" }
+		}
+		filter {
+			includeGroup "me.shedaniel"
+			includeGroup "me.shedaniel.cloth"
+		}
+	}
+	// Architectury (LGPL-3.0): REI's API exposes its types; compile-time only, never bundled.
+	exclusiveContent {
+		forRepository {
+			maven { url = "https://maven.architectury.dev" }
+		}
+		filter {
+			includeGroup "dev.architectury"
+		}
+	}
+}
+
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"hemicraft" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+
+	runs {
+		client {
+			runDir "run/client"
+		}
+		server {
+			runDir "run/server"
+			programArgs "--nogui"
+		}
+	}
+}
+
+fabricApi {
+	configureDataGeneration {
+		client = true
+	}
+	configureTests {
+		createSourceSet = true
+		modId = "hemicraft-gametest"
+		eula = true
+	}
+}
+
+loom {
+	runs {
+		// A player at the maximum render distance; results are in the log (PlayerBenchmark).
+		benchmark {
+			client()
+			source sourceSets.gametest
+			runDir "build/run/benchmark"
+			property "hemicraft.benchmark", "true"
+		}
+	}
+}
+
+dependencies {
+	minecraft "com.mojang:minecraft:${project.minecraft_version}"
+	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
+	// Team Reborn Energy (MIT): shared energy API for interop with other tech mods; bundled (jar-in-jar).
+	implementation "teamreborn:energy:${project.tr_energy_version}"
+	include "teamreborn:energy:${project.tr_energy_version}"
+
+	// Jade (CC BY-NC-SA, not bundled): optional block tooltips; the plugin only loads when Jade is installed.
+	compileOnly "maven.modrinth:jade:${project.jade_version}"
+	localRuntime "maven.modrinth:jade:${project.jade_version}"
+
+	// Mod Menu (MIT, not bundled): the settings button; only loads when Mod Menu is installed.
+	compileOnly("maven.modrinth:modmenu:${project.modmenu_version}") { transitive = false }
+	localRuntime "maven.modrinth:modmenu:${project.modmenu_version}"
+
+	// Recipe viewers (not bundled): plugins load only when JEI or REI is installed. The dev runs use JEI;
+	// pass -Precipe_viewer=rei to run with REI instead.
+	compileOnly "mezz.jei:jei-${project.minecraft_version}-common-api:${project.jei_version}"
+	compileOnly "mezz.jei:jei-${project.minecraft_version}-fabric-api:${project.jei_version}"
+	if (project.findProperty("recipe_viewer") == "rei") {
+		localRuntime "me.shedaniel:RoughlyEnoughItems-fabric:${project.rei_version}"
+	} else {
+		localRuntime "mezz.jei:jei-${project.minecraft_version}-fabric:${project.jei_version}"
+	}
+	compileOnly("me.shedaniel:RoughlyEnoughItems-api-fabric:${project.rei_version}") { transitive = false }
+	compileOnly("me.shedaniel.cloth:basic-math:0.6.1") { transitive = false }
+	compileOnly("dev.architectury:architectury-fabric:${project.architectury_version}") { transitive = false }
+
+	testImplementation platform("org.junit:junit-bom:${project.junit_version}")
+	testImplementation "org.junit.jupiter:junit-jupiter"
+	testRuntimeOnly "org.junit.platform:junit-platform-launcher"
+}
+
+processResources {
+	def version = project.version
+	inputs.property "version", version
+
+	filesMatching("fabric.mod.json") {
+		expand "version": version
+	}
+}
+
+tasks.withType(JavaCompile).configureEach {
+	it.options.release = 25
+	it.options.encoding = "UTF-8"
+	it.options.compilerArgs += ["-Xlint:all", "-Xlint:-processing", "-Xlint:-serial", "-Xlint:-classfile", "-Xlint:-this-escape"]
+}
+
+java {
+	withSourcesJar()
+	sourceCompatibility = JavaVersion.VERSION_25
+	targetCompatibility = JavaVersion.VERSION_25
+}
+
+test {
+	useJUnitPlatform()
+}
+
+jar {
+	def projectName = project.name
+	inputs.property "projectName", projectName
+
+	from("LICENSE") {
+		rename { "${it}_$projectName" }
+	}
+	from("LICENSES") {
+		into "LICENSES"
+	}
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lamp": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:lime_lamp"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:lime_cage"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_lamp"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:lime_cage"
+    ]
+  }
+}

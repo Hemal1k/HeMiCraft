@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "hemicraft:copper_plate",
+    "R": "hemicraft:neutron_reflector"
+  },
+  "pattern": [
+    "PRP",
+    "RPR",
+    "PRP"
+  ],
+  "result": {
+    "id": "hemicraft:thick_neutron_reflector"
+  }
+}

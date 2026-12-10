@@ -1,0 +1,49 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hemicraft:stone_pipe"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "hemicraft:stone_pipe",
+        "state": {
+          "gate": "sensor"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hemicraft:pipe_gate"
+        }
+      ],
+      "rolls": 1
+    },
+    {
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "hemicraft:stone_pipe",
+        "state": {
+          "gate": "valve"
+        }
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "hemicraft:pipe_gate"
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

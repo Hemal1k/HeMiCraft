@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "L": "hemicraft:lead_plate",
+    "P": "hemicraft:plutonium",
+    "U": "hemicraft:uranium_ingot"
+  },
+  "pattern": [
+    " L ",
+    "PUP",
+    " L "
+  ],
+  "result": {
+    "id": "hemicraft:mox_fuel_rod"
+  }
+}

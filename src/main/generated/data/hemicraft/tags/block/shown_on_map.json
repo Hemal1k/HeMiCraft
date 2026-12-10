@@ -1,0 +1,10 @@
+{
+  "values": [
+    "hemicraft:industrial_plant",
+    "hemicraft:quarry",
+    "hemicraft:filler",
+    "hemicraft:nuclear_reactor",
+    "hemicraft:mass_fabricator",
+    "hemicraft:teleporter"
+  ]
+}

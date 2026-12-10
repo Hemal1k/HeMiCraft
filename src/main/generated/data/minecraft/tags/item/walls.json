@@ -1,0 +1,10 @@
+{
+  "values": [
+    "hemicraft:marble_wall",
+    "hemicraft:marble_brick_wall",
+    "hemicraft:volcanic_basalt_wall",
+    "hemicraft:volcanic_basalt_cobble_wall",
+    "hemicraft:volcanic_basalt_brick_wall",
+    "hemicraft:rusty_plating_wall"
+  ]
+}

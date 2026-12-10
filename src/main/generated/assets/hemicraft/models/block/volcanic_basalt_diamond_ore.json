@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "hemicraft:block/volcanic_basalt_diamond_ore"
+  }
+}

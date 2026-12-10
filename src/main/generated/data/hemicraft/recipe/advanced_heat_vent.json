@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "B": "minecraft:iron_bars",
+    "D": "minecraft:diamond",
+    "V": "hemicraft:heat_vent"
+  },
+  "pattern": [
+    "BVB",
+    "BDB",
+    "BVB"
+  ],
+  "result": {
+    "id": "hemicraft:advanced_heat_vent"
+  }
+}

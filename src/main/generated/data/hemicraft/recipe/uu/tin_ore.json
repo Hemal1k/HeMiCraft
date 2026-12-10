@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "U": "hemicraft:uu_matter"
+  },
+  "pattern": [
+    "U U"
+  ],
+  "result": {
+    "count": 5,
+    "id": "hemicraft:tin_ore"
+  }
+}

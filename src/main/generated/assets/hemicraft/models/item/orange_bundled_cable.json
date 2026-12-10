@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hemicraft:item/orange_bundled_cable"
+  }
+}

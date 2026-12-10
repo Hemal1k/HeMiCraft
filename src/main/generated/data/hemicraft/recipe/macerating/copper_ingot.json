@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "#c:ingots/copper",
+  "result": {
+    "id": "hemicraft:copper_dust"
+  }
+}

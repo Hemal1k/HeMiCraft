@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_landmark": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:landmark"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:filler"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_landmark"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:filler"
+    ]
+  }
+}

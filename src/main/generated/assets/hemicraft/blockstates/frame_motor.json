@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "hemicraft:block/frame_motor",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "hemicraft:block/frame_motor",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "hemicraft:block/frame_motor"
+    },
+    "facing=south": {
+      "model": "hemicraft:block/frame_motor",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "hemicraft:block/frame_motor",
+      "x": 270
+    },
+    "facing=west": {
+      "model": "hemicraft:block/frame_motor",
+      "y": 270
+    }
+  }
+}

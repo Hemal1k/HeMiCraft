@@ -1,0 +1,14 @@
+// 26.3	-999999999-01-01T00:00:00	HeMiCraft/Tags for minecraft:worldgen/biome
+c3fe1db1be81bacd425f06b2d6ed2c416bbcffdf data/c/tags/worldgen/biome/is_overworld.json
+c3fe1db1be81bacd425f06b2d6ed2c416bbcffdf data/c/tags/worldgen/biome/is_savanna.json
+c3fe1db1be81bacd425f06b2d6ed2c416bbcffdf data/c/tags/worldgen/biome/is_wasteland.json
+901a68bca7ecd6135ac0ed13eccb0c74f7816b0b data/hemicraft/tags/worldgen/biome/has_rubber_tree_common.json
+d2900a3f71d9104139d01f02d583c70c296e8012 data/hemicraft/tags/worldgen/biome/has_rubber_tree_rare.json
+0825882f69cfc6c959b00263f2336cbb9df93b4f data/hemicraft/tags/worldgen/biome/has_structure/abandoned_factory.json
+2c0506b27363334c2a4ff3210dec4304fbe72dd0 data/hemicraft/tags/worldgen/biome/has_structure/derelict_oil_rig.json
+30fcd5d9d0f343a97857b23952f90379c25300b7 data/hemicraft/tags/worldgen/biome/has_structure/lost_town.json
+67d6f341197666eebda00239b661c942e5450022 data/hemicraft/tags/worldgen/biome/has_structure/ruined_wind_station.json
+8b7d853d5f9f553a0e304b26f594296340e7f51c data/hemicraft/tags/worldgen/biome/has_structure/sealed_bunker.json
+5e3f41d5ff09a69a2307d66e4431a0cf479a7417 data/hemicraft/tags/worldgen/biome/has_volcano.json
+c3fe1db1be81bacd425f06b2d6ed2c416bbcffdf data/minecraft/tags/worldgen/biome/is_overworld.json
+c3fe1db1be81bacd425f06b2d6ed2c416bbcffdf data/minecraft/tags/worldgen/biome/is_savanna.json

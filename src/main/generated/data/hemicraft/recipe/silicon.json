@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hemicraft:forge_hammer",
+    "hemicraft:silicon_boule"
+  ],
+  "result": {
+    "count": 8,
+    "id": "hemicraft:silicon"
+  }
+}

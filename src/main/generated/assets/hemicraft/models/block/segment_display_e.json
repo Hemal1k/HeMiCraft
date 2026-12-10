@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "hemicraft:block/segment_display_e",
+    "side": "hemicraft:block/automation_side",
+    "top": "hemicraft:block/automation_side"
+  }
+}

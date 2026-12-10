@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hemicraft:item/light_gray_insulated_wire"
+  }
+}

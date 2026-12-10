@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "hemicraft:re_battery",
+    "C": "hemicraft:electronic_circuit",
+    "H": "#c:chests/wooden",
+    "L": "minecraft:leather"
+  },
+  "pattern": [
+    "LCL",
+    "LHL",
+    "LBL"
+  ],
+  "result": {
+    "id": "hemicraft:field_backpack"
+  }
+}

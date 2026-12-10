@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "#c:ingots/gold",
+  "result": {
+    "id": "hemicraft:gold_dust"
+  }
+}

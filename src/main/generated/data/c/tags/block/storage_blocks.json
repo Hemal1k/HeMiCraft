@@ -1,0 +1,18 @@
+{
+  "values": [
+    "#c:storage_blocks/tin",
+    "#c:storage_blocks/raw_tin",
+    "#c:storage_blocks/silver",
+    "#c:storage_blocks/raw_silver",
+    "#c:storage_blocks/lead",
+    "#c:storage_blocks/raw_lead",
+    "#c:storage_blocks/uranium",
+    "#c:storage_blocks/raw_uranium",
+    "#c:storage_blocks/bronze",
+    "#c:storage_blocks/refined_iron",
+    "#c:storage_blocks/ruby",
+    "#c:storage_blocks/sapphire",
+    "#c:storage_blocks/peridot",
+    "#c:storage_blocks/electrotine"
+  ]
+}

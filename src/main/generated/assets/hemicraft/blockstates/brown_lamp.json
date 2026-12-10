@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "hemicraft:block/brown_lamp_off"
+    },
+    "lit=true": {
+      "model": "hemicraft:block/brown_lamp_on"
+    }
+  }
+}

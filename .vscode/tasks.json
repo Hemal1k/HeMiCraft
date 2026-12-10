@@ -1,0 +1,11 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{ "label": "Gradle: build", "type": "shell", "command": "./gradlew build", "windows": { "command": ".\gradlew.bat build" }, "group": { "kind": "build", "isDefault": true }, "problemMatcher": "$gradle" },
+		{ "label": "Gradle: runClient", "type": "shell", "command": "./gradlew runClient", "windows": { "command": ".\gradlew.bat runClient" }, "problemMatcher": [] },
+		{ "label": "Gradle: runServer", "type": "shell", "command": "./gradlew runServer", "windows": { "command": ".\gradlew.bat runServer" }, "problemMatcher": [] },
+		{ "label": "Gradle: runGameTest", "type": "shell", "command": "./gradlew runGameTest", "windows": { "command": ".\gradlew.bat runGameTest" }, "group": "test", "problemMatcher": [] },
+		{ "label": "Gradle: runDatagen", "type": "shell", "command": "./gradlew runDatagen", "windows": { "command": ".\gradlew.bat runDatagen" }, "problemMatcher": [] },
+		{ "label": "Gradle: regenerate launch.json", "type": "shell", "command": "./gradlew vscode", "windows": { "command": ".\gradlew.bat vscode" }, "problemMatcher": [] }
+	]
+}

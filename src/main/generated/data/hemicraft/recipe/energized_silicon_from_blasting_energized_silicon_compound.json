@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "experience": 0.3,
+  "ingredient": "hemicraft:energized_silicon_compound",
+  "result": {
+    "id": "hemicraft:energized_silicon"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "B": "hemicraft:re_battery",
+    "F": "minecraft:furnace",
+    "P": "#c:plates/refined_iron"
+  },
+  "pattern": [
+    " B ",
+    "PPP",
+    " F "
+  ],
+  "result": {
+    "id": "hemicraft:generator"
+  }
+}

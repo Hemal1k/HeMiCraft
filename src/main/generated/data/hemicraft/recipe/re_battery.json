@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:insulated_copper_cable",
+    "R": "#c:dusts/redstone",
+    "T": "#c:plates/tin"
+  },
+  "pattern": [
+    " C ",
+    "TRT",
+    "TRT"
+  ],
+  "result": {
+    "id": "hemicraft:re_battery"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "hemicraft:block/bulk_crate",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "hemicraft:block/bulk_crate"
+    },
+    "facing=south": {
+      "model": "hemicraft:block/bulk_crate",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hemicraft:block/bulk_crate",
+      "y": 270
+    }
+  }
+}

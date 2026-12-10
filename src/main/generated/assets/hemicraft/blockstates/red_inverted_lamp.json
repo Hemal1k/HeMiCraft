@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "lit=false": {
+      "model": "hemicraft:block/red_inverted_lamp_off"
+    },
+    "lit=true": {
+      "model": "hemicraft:block/red_inverted_lamp_on"
+    }
+  }
+}

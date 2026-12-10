@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": "hemicraft:volcanic_basalt_ruby_ore",
+  "result": {
+    "id": "hemicraft:ruby"
+  }
+}

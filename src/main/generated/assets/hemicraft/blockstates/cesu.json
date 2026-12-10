@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "hemicraft:block/cesu",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "hemicraft:block/cesu",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "hemicraft:block/cesu"
+    },
+    "facing=south": {
+      "model": "hemicraft:block/cesu",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "hemicraft:block/cesu",
+      "x": 270
+    },
+    "facing=west": {
+      "model": "hemicraft:block/cesu",
+      "y": 270
+    }
+  }
+}

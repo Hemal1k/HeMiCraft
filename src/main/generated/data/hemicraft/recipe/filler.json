@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:electronic_circuit",
+    "H": "minecraft:chest",
+    "L": "hemicraft:landmark",
+    "M": "hemicraft:machine_casing",
+    "g": "hemicraft:gold_gear"
+  },
+  "pattern": [
+    "gLg",
+    "CMC",
+    "gHg"
+  ],
+  "result": {
+    "id": "hemicraft:filler"
+  }
+}

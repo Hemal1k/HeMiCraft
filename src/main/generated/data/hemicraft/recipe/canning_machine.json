@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:electronic_circuit",
+    "M": "hemicraft:machine_casing",
+    "T": "#c:plates/tin"
+  },
+  "pattern": [
+    "TCT",
+    "TMT",
+    "TTT"
+  ],
+  "result": {
+    "id": "hemicraft:canning_machine"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "hemicraft:block/template_cable_side_4",
+  "textures": {
+    "cable": "hemicraft:block/gold_cable"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "amount": 2,
+  "random_sequence": "hemicraft:trade_set/engineer/level_5",
+  "trades": [
+    "hemicraft:engineer/5/sell_advanced_circuit",
+    "hemicraft:engineer/5/sell_crystal"
+  ]
+}

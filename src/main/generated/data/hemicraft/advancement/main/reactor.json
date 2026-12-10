@@ -1,0 +1,33 @@
+{
+  "parent": "hemicraft:main/advanced_casing",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:nuclear_reactor"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.reactor.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "hemicraft:nuclear_reactor"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.reactor.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

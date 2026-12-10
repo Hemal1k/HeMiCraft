@@ -1,0 +1,12 @@
+{
+  "values": [
+    "#c:ingots/tin",
+    "#c:ingots/silver",
+    "#c:ingots/lead",
+    "#c:ingots/uranium",
+    "#c:ingots/bronze",
+    "#c:ingots/refined_iron",
+    "#c:ingots/electrotine_alloy",
+    "#c:ingots/red_alloy"
+  ]
+}

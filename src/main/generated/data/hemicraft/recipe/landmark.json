@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "L": "#c:gems/lapis",
+    "T": "minecraft:redstone_torch"
+  },
+  "pattern": [
+    "L",
+    "T"
+  ],
+  "result": {
+    "count": 4,
+    "id": "hemicraft:landmark"
+  }
+}

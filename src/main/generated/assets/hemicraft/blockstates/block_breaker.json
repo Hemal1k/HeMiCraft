@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "hemicraft:block/block_breaker",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "hemicraft:block/block_breaker",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "hemicraft:block/block_breaker"
+    },
+    "facing=south": {
+      "model": "hemicraft:block/block_breaker",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "hemicraft:block/block_breaker",
+      "x": 270
+    },
+    "facing=west": {
+      "model": "hemicraft:block/block_breaker",
+      "y": 270
+    }
+  }
+}

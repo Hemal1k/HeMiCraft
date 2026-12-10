@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_derelict_machine": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:derelict_machine"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:iron_ingot_from_blasting_derelict_machine"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_derelict_machine"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:iron_ingot_from_blasting_derelict_machine"
+    ]
+  }
+}

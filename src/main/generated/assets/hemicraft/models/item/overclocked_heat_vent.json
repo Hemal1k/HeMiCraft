@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hemicraft:item/overclocked_heat_vent"
+  }
+}

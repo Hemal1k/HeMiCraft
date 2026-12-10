@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:compressing",
+  "ingredient": "hemicraft:coal_ball",
+  "result": {
+    "id": "hemicraft:compressed_coal_ball"
+  }
+}

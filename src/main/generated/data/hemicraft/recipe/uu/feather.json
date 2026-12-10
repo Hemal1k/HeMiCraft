@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "U": "hemicraft:uu_matter"
+  },
+  "pattern": [
+    "U",
+    " ",
+    "U"
+  ],
+  "result": {
+    "count": 32,
+    "id": "minecraft:feather"
+  }
+}

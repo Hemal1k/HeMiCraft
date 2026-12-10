@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "U": "hemicraft:uu_matter"
+  },
+  "pattern": [
+    "UU",
+    "UU"
+  ],
+  "result": {
+    "count": 5,
+    "id": "minecraft:copper_ore"
+  }
+}

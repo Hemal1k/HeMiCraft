@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_rusty_plating_stairs": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:rusty_plating_stairs"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:iron_ingot_from_blasting_rusty_plating_stairs"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_rusty_plating_stairs"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:iron_ingot_from_blasting_rusty_plating_stairs"
+    ]
+  }
+}

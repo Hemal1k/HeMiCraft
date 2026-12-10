@@ -1,0 +1,12 @@
+{
+  "type": "hemicraft:thermal_centrifuging",
+  "ingredient": "hemicraft:purified_tin_ore",
+  "result": {
+    "id": "hemicraft:tin_dust"
+  },
+  "secondary": {
+    "item": {
+      "id": "hemicraft:tiny_iron_dust"
+    }
+  }
+}

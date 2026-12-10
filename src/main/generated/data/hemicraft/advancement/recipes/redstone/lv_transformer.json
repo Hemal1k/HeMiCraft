@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_insulated_copper_cable": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:insulated_copper_cable"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:lv_transformer"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_insulated_copper_cable"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:lv_transformer"
+    ]
+  }
+}

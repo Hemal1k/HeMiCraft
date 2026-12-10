@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:compressing",
+  "ingredient": "#c:ingots/tin",
+  "result": {
+    "id": "hemicraft:tin_plate"
+  }
+}

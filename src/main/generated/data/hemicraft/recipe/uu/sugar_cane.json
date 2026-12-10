@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "U": "hemicraft:uu_matter"
+  },
+  "pattern": [
+    "UUU",
+    "UUU"
+  ],
+  "result": {
+    "count": 48,
+    "id": "minecraft:sugar_cane"
+  }
+}

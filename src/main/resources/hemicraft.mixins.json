@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "dev.hemicraft.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"BiomeParameterListMixin",
+		"MineshaftStructureMixin",
+		"PoiTypesInvoker",
+		"SculkVeinSpreaderMixin",
+		"StructureTemplatePoolAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

@@ -1,0 +1,13 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "minecraft:ancient_debris",
+  "result": {
+    "id": "minecraft:netherite_scrap"
+  },
+  "secondary": {
+    "chance": 0.25,
+    "item": {
+      "id": "minecraft:netherite_scrap"
+    }
+  }
+}

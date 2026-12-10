@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "minecraft:smooth_stone",
+    "minecraft:smooth_stone",
+    "#c:ingots/copper"
+  ],
+  "result": {
+    "count": 4,
+    "id": "hemicraft:circuit_plate"
+  }
+}

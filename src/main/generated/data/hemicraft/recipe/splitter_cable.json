@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "hemicraft:insulated_gold_cable",
+    "minecraft:lever",
+    "#c:plates/refined_iron"
+  ],
+  "result": {
+    "id": "hemicraft:splitter_cable"
+  }
+}

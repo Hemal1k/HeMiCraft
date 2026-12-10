@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "hemicraft:rusty_plating",
+  "result": {
+    "id": "hemicraft:rusty_plating_stairs"
+  }
+}

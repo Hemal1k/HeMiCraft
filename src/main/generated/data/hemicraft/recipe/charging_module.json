@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "hemicraft:electronic_circuit",
+    "T": "#c:plates/tin",
+    "X": "hemicraft:re_battery"
+  },
+  "pattern": [
+    "TXT",
+    "TCT"
+  ],
+  "result": {
+    "id": "hemicraft:charging_module"
+  }
+}

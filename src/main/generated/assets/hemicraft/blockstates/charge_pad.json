@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "active=false": {
+      "model": "hemicraft:block/charge_pad"
+    },
+    "active=true": {
+      "model": "hemicraft:block/charge_pad_active"
+    }
+  }
+}

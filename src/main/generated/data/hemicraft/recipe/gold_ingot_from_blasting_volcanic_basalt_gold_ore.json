@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "experience": 1.0,
+  "ingredient": "hemicraft:volcanic_basalt_gold_ore",
+  "result": {
+    "id": "minecraft:gold_ingot"
+  }
+}

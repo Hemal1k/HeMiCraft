@@ -1,0 +1,8 @@
+{
+  "type": "hemicraft:extracting",
+  "ingredient": "minecraft:tnt",
+  "result": {
+    "count": 5,
+    "id": "minecraft:gunpowder"
+  }
+}

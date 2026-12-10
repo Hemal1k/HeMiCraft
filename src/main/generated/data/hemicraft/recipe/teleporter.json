@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "A": "hemicraft:advanced_machine_casing",
+    "C": "hemicraft:advanced_circuit",
+    "D": "minecraft:diamond",
+    "F": "hemicraft:frequency_transmitter",
+    "G": "hemicraft:glass_fibre_cable"
+  },
+  "pattern": [
+    "CFC",
+    "GAG",
+    "CDC"
+  ],
+  "result": {
+    "id": "hemicraft:teleporter"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "minecraft:red_sandstone",
+  "result": {
+    "count": 4,
+    "id": "minecraft:red_sand"
+  }
+}

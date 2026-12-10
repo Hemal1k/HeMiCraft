@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "hemicraft:block/splitter_cable"
+    },
+    "powered=true": {
+      "model": "hemicraft:block/splitter_cable_on"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "hemicraft:crushed_uranium_ore",
+  "result": {
+    "id": "hemicraft:uranium_dust"
+  }
+}

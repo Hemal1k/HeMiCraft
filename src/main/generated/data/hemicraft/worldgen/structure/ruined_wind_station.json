@@ -1,0 +1,9 @@
+{
+  "type": "hemicraft:ruin",
+  "biomes": "#hemicraft:has_structure/ruined_wind_station",
+  "kind": "ruined_wind_station",
+  "spawn_overrides": {},
+  "start_pool": "hemicraft:ruins/ruined_wind_station",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

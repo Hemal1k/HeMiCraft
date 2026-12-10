@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "U": "hemicraft:uu_matter"
+  },
+  "pattern": [
+    "U"
+  ],
+  "result": {
+    "count": 16,
+    "id": "minecraft:cobblestone"
+  }
+}

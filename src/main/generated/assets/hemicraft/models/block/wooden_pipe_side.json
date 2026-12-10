@@ -1,0 +1,6 @@
+{
+  "parent": "hemicraft:block/template_cable_side_8",
+  "textures": {
+    "cable": "hemicraft:block/wooden_pipe"
+  }
+}

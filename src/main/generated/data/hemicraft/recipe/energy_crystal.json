@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "D": "#hemicraft:crystal_gems",
+    "R": "#c:dusts/redstone"
+  },
+  "pattern": [
+    "RRR",
+    "RDR",
+    "RRR"
+  ],
+  "result": {
+    "id": "hemicraft:energy_crystal"
+  }
+}

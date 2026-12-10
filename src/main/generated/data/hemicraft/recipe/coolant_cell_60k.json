@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:coolant_cell_30k",
+    "I": "hemicraft:iron_plate",
+    "T": "hemicraft:tin_plate"
+  },
+  "pattern": [
+    "TCT",
+    "TIT",
+    "TCT"
+  ],
+  "result": {
+    "id": "hemicraft:coolant_cell_60k"
+  }
+}

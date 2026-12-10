@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "D": "minecraft:diamond",
+    "M": "hemicraft:mining_drill"
+  },
+  "pattern": [
+    " D ",
+    "DMD"
+  ],
+  "result": {
+    "id": "hemicraft:diamond_drill"
+  }
+}

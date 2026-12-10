@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_silver_plate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:plates/silver"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:solar_panel_from_silver"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_silver_plate"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:solar_panel_from_silver"
+    ]
+  }
+}

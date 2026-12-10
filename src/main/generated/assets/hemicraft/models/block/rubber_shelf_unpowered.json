@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_shelf_unpowered",
+  "textures": {
+    "all": "hemicraft:block/rubber_shelf",
+    "particle": "hemicraft:block/stripped_rubber_log"
+  }
+}

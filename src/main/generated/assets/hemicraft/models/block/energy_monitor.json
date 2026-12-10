@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "hemicraft:block/machine_top",
+    "front": "hemicraft:block/energy_monitor_front",
+    "side": "hemicraft:block/machine_side",
+    "top": "hemicraft:block/machine_top"
+  }
+}

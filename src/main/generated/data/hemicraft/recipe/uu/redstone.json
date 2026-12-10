@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "U": "hemicraft:uu_matter"
+  },
+  "pattern": [
+    " U ",
+    "UUU"
+  ],
+  "result": {
+    "count": 24,
+    "id": "minecraft:redstone"
+  }
+}

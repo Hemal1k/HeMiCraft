@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "minecraft:gravel",
+  "result": {
+    "id": "minecraft:flint"
+  }
+}

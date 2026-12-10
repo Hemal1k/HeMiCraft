@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "hemicraft:rusty_plating",
+  "result": {
+    "id": "hemicraft:iron_dust"
+  }
+}

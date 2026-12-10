@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "hemicraft:advanced_circuit",
+    "I": "hemicraft:iridium_plate",
+    "L": "hemicraft:lapotron_crystal",
+    "N": "hemicraft:nano_helmet"
+  },
+  "pattern": [
+    "ILI",
+    "ANA"
+  ],
+  "result": {
+    "id": "hemicraft:quantum_helmet"
+  }
+}

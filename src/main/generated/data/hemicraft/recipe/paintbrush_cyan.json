@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "group": "hemicraft:paintbrush",
+  "ingredients": [
+    "hemicraft:paintbrush",
+    "minecraft:cyan_dye"
+  ],
+  "result": {
+    "components": {
+      "hemicraft:pipe_color": "cyan"
+    },
+    "id": "hemicraft:paintbrush"
+  }
+}

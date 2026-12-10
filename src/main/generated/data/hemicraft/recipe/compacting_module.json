@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "hemicraft:electronic_circuit",
+    "T": "#c:plates/tin",
+    "X": "minecraft:piston"
+  },
+  "pattern": [
+    "TXT",
+    "TCT"
+  ],
+  "result": {
+    "id": "hemicraft:compacting_module"
+  }
+}

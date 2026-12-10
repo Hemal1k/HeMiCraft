@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "hemicraft:advanced_alloy",
+    "C": "hemicraft:advanced_circuit",
+    "E": "hemicraft:energy_crystal",
+    "R": "minecraft:redstone",
+    "U": "hemicraft:ruby"
+  },
+  "pattern": [
+    "URE",
+    "AAC",
+    " AA"
+  ],
+  "result": {
+    "id": "hemicraft:mining_laser"
+  }
+}

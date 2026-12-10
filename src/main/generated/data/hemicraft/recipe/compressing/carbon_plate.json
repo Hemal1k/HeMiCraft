@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:compressing",
+  "ingredient": "hemicraft:raw_carbon_mesh",
+  "result": {
+    "id": "hemicraft:carbon_plate"
+  }
+}

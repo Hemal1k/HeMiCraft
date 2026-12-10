@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:electronic_circuit",
+    "G": "minecraft:glass_pane",
+    "M": "hemicraft:machine_casing",
+    "R": "minecraft:redstone"
+  },
+  "pattern": [
+    "GGG",
+    "CMC",
+    "RRR"
+  ],
+  "result": {
+    "id": "hemicraft:energy_monitor"
+  }
+}

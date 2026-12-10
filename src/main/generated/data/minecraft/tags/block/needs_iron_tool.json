@@ -1,0 +1,25 @@
+{
+  "values": [
+    "hemicraft:uranium_ore",
+    "hemicraft:deepslate_uranium_ore",
+    "hemicraft:ruby_ore",
+    "hemicraft:deepslate_ruby_ore",
+    "hemicraft:sapphire_ore",
+    "hemicraft:deepslate_sapphire_ore",
+    "hemicraft:peridot_ore",
+    "hemicraft:deepslate_peridot_ore",
+    "hemicraft:electrotine_ore",
+    "hemicraft:deepslate_electrotine_ore",
+    "hemicraft:volcanic_basalt_ruby_ore",
+    "hemicraft:volcanic_basalt_sapphire_ore",
+    "hemicraft:volcanic_basalt_peridot_ore",
+    "hemicraft:volcanic_basalt_electrotine_ore",
+    "hemicraft:volcanic_basalt_gold_ore",
+    "hemicraft:volcanic_basalt_diamond_ore",
+    "hemicraft:ruby_block",
+    "hemicraft:sapphire_block",
+    "hemicraft:peridot_block",
+    "hemicraft:reinforced_stone",
+    "hemicraft:reinforced_glass"
+  ]
+}

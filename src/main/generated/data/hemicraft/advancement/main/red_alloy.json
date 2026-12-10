@@ -1,0 +1,32 @@
+{
+  "parent": "hemicraft:main/root",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:red_alloy_wire"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.red_alloy.description"
+    },
+    "icon": {
+      "id": "hemicraft:red_alloy_wire"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.red_alloy.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

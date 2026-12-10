@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "hemicraft:block/rubber_log_top",
+    "east": "hemicraft:block/rubber_log",
+    "north": "hemicraft:block/rubber_log_resin_wet",
+    "particle": "hemicraft:block/rubber_log",
+    "south": "hemicraft:block/rubber_log",
+    "up": "hemicraft:block/rubber_log_top",
+    "west": "hemicraft:block/rubber_log"
+  }
+}

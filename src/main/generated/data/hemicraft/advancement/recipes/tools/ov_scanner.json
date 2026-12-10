@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_od_scanner": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:od_scanner"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:ov_scanner"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_od_scanner"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:ov_scanner"
+    ]
+  }
+}

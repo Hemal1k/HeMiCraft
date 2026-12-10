@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "#c:ingots/tin",
+  "result": {
+    "id": "hemicraft:tin_dust"
+  }
+}

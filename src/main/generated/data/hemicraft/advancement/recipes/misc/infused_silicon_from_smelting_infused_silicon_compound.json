@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_infused_silicon_compound": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:infused_silicon_compound"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:infused_silicon_from_smelting_infused_silicon_compound"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_infused_silicon_compound"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:infused_silicon_from_smelting_infused_silicon_compound"
+    ]
+  }
+}

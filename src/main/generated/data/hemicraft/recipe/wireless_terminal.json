@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "hemicraft:advanced_circuit",
+    "B": "hemicraft:advanced_re_battery",
+    "E": "minecraft:ender_pearl",
+    "I": "minecraft:iron_ingot",
+    "T": "hemicraft:storage_terminal"
+  },
+  "pattern": [
+    " E ",
+    "ATA",
+    "IBI"
+  ],
+  "result": {
+    "id": "hemicraft:wireless_terminal"
+  }
+}

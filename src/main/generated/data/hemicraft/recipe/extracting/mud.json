@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:extracting",
+  "ingredient": "minecraft:mud",
+  "result": {
+    "id": "minecraft:clay"
+  }
+}

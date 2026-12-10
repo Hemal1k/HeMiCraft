@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:coal_dust",
+    "P": "hemicraft:copper_plate",
+    "T": "hemicraft:tin_dust"
+  },
+  "pattern": [
+    "TCT",
+    "CPC",
+    "TCT"
+  ],
+  "result": {
+    "id": "hemicraft:neutron_reflector"
+  }
+}

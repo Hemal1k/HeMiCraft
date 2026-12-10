@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "hemicraft:advanced_circuit",
+    "B": "hemicraft:batbox",
+    "G": "minecraft:glowstone_dust",
+    "I": "#c:plates/refined_iron"
+  },
+  "pattern": [
+    "IAI",
+    "IBI",
+    "G G"
+  ],
+  "result": {
+    "id": "hemicraft:electric_jetpack"
+  }
+}

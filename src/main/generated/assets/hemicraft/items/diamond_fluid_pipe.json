@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hemicraft:block/diamond_fluid_pipe_inventory"
+  }
+}

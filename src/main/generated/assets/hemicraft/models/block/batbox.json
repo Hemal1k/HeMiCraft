@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "hemicraft:block/batbox_side",
+    "front": "hemicraft:block/batbox_front",
+    "side": "hemicraft:block/batbox_side",
+    "top": "hemicraft:block/batbox_side"
+  }
+}

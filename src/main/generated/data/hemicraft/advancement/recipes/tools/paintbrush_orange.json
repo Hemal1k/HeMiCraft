@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_paintbrush": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:paintbrush"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:paintbrush_orange"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_paintbrush"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:paintbrush_orange"
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "hemicraft:electrotine_ingot",
+  "result": {
+    "id": "hemicraft:electrotine_dust"
+  }
+}

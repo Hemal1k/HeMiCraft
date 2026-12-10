@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_mining_drill": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:mining_drill"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:diamond_drill"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_mining_drill"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:diamond_drill"
+    ]
+  }
+}

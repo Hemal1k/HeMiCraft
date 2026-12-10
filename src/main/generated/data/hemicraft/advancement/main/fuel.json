@@ -1,0 +1,32 @@
+{
+  "parent": "hemicraft:main/oil",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:fuel_bucket"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.fuel.description"
+    },
+    "icon": {
+      "id": "hemicraft:fuel_bucket"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.fuel.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

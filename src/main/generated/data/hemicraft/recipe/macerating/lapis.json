@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "#c:gems/lapis",
+  "result": {
+    "id": "hemicraft:lapis_dust"
+  }
+}

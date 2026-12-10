@@ -1,0 +1,73 @@
+{
+	"schemaVersion": 1,
+	"id": "hemicraft-gametest",
+	"version": "1.0.0",
+	"name": "HeMiCraft GameTests",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"dev.hemicraft.gametest.PlayerBenchmark"
+		],
+		"fabric-gametest": [
+			"dev.hemicraft.gametest.SmokeGameTest",
+			"dev.hemicraft.gametest.MaterialsGameTest",
+			"dev.hemicraft.gametest.EnergyGameTest",
+			"dev.hemicraft.gametest.MachineGameTest",
+			"dev.hemicraft.gametest.LogisticsGameTest",
+			"dev.hemicraft.gametest.FluidGameTest",
+			"dev.hemicraft.gametest.EngineGameTest",
+			"dev.hemicraft.gametest.QuarryGameTest",
+			"dev.hemicraft.gametest.RedstoneGameTest",
+			"dev.hemicraft.gametest.ProtectionGameTest",
+			"dev.hemicraft.gametest.FarmGameTest",
+			"dev.hemicraft.gametest.PlantGameTest",
+			"dev.hemicraft.gametest.TerminalGameTest",
+			"dev.hemicraft.gametest.ToolsTwoGameTest",
+			"dev.hemicraft.gametest.ProgressionGameTest",
+			"dev.hemicraft.gametest.ControlCoreGameTest",
+			"dev.hemicraft.gametest.AutomationGameTest",
+			"dev.hemicraft.gametest.ToolsGameTest",
+			"dev.hemicraft.gametest.ArmorGameTest",
+			"dev.hemicraft.gametest.MatterGameTest",
+			"dev.hemicraft.gametest.ReactorGameTest",
+			"dev.hemicraft.gametest.TeleportGameTest",
+			"dev.hemicraft.gametest.FillerGameTest",
+			"dev.hemicraft.gametest.RuinsGameTest",
+			"dev.hemicraft.gametest.BackpackGameTest"
+		],
+		"fabric-client-gametest": [
+			"dev.hemicraft.gametest.SetupClientGameTest",
+			"dev.hemicraft.gametest.RecipeSyncClientGameTest",
+			"dev.hemicraft.gametest.PipeRenderClientGameTest",
+			"dev.hemicraft.gametest.QuarryRenderClientGameTest",
+			"dev.hemicraft.gametest.LightsRenderClientGameTest",
+			"dev.hemicraft.gametest.WorldgenRenderClientGameTest",
+			"dev.hemicraft.gametest.RedstoneRenderClientGameTest",
+			"dev.hemicraft.gametest.ArmorRenderClientGameTest",
+			"dev.hemicraft.gametest.ReactorScreenClientGameTest",
+			"dev.hemicraft.gametest.FillerScreenClientGameTest",
+			"dev.hemicraft.gametest.GuideScreenClientGameTest",
+			"dev.hemicraft.gametest.AdvancementsClientGameTest",
+			"dev.hemicraft.gametest.FactoryBenchmarkClientGameTest",
+			"dev.hemicraft.gametest.TexturePackClientGameTest",
+			"dev.hemicraft.gametest.CavesClientGameTest",
+			"dev.hemicraft.gametest.RuinsClientGameTest",
+			"dev.hemicraft.gametest.VillageClientGameTest",
+			"dev.hemicraft.gametest.BarrensClientGameTest",
+			"dev.hemicraft.gametest.MapClientGameTest",
+			"dev.hemicraft.gametest.BackpackClientGameTest",
+			"dev.hemicraft.gametest.SettingsClientGameTest",
+			"dev.hemicraft.gametest.MonitorClientGameTest",
+			"dev.hemicraft.gametest.RecipeViewerClientGameTest",
+			"dev.hemicraft.gametest.FarmClientGameTest",
+			"dev.hemicraft.gametest.PlantClientGameTest",
+			"dev.hemicraft.gametest.TerminalClientGameTest",
+			"dev.hemicraft.gametest.UpgradeScreensClientGameTest",
+		"dev.hemicraft.gametest.ConfigurationClientGameTest",
+			"dev.hemicraft.gametest.ServerClientGameTest"
+		]
+	},
+	"depends": {
+		"hemicraft": "*"
+	}
+}

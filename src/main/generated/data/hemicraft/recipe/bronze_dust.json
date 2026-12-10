@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "#c:dusts/copper",
+    "#c:dusts/copper",
+    "#c:dusts/copper",
+    "#c:dusts/tin"
+  ],
+  "result": {
+    "count": 4,
+    "id": "hemicraft:bronze_dust"
+  }
+}

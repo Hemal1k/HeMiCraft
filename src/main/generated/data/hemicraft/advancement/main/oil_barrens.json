@@ -1,0 +1,36 @@
+{
+  "parent": "hemicraft:main/ruins",
+  "criteria": {
+    "biome": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "biomes": "hemicraft:oil_barrens"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.oil_barrens.description"
+    },
+    "icon": {
+      "id": "hemicraft:tank"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.oil_barrens.title"
+    }
+  },
+  "requirements": [
+    [
+      "biome"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

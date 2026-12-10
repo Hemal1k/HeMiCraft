@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "hemicraft:advanced_circuit",
+    "C": "hemicraft:lapotron_crystal",
+    "L": "minecraft:lapis_block",
+    "P": "hemicraft:advanced_batpack"
+  },
+  "pattern": [
+    "LAL",
+    "LPL",
+    "LCL"
+  ],
+  "result": {
+    "id": "hemicraft:lappack"
+  }
+}

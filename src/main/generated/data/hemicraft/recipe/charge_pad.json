@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "B": "hemicraft:cesu",
+    "C": "hemicraft:electronic_circuit",
+    "M": "hemicraft:machine_casing",
+    "P": "minecraft:heavy_weighted_pressure_plate"
+  },
+  "pattern": [
+    "CPC",
+    "CMC",
+    " B "
+  ],
+  "result": {
+    "id": "hemicraft:charge_pad"
+  }
+}

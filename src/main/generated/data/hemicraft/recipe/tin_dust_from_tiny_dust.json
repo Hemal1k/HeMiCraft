@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hemicraft:tiny_tin_dust",
+    "hemicraft:tiny_tin_dust",
+    "hemicraft:tiny_tin_dust",
+    "hemicraft:tiny_tin_dust",
+    "hemicraft:tiny_tin_dust",
+    "hemicraft:tiny_tin_dust",
+    "hemicraft:tiny_tin_dust",
+    "hemicraft:tiny_tin_dust",
+    "hemicraft:tiny_tin_dust"
+  ],
+  "result": {
+    "id": "hemicraft:tin_dust"
+  }
+}

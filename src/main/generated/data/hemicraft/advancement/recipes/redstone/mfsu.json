@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_lapotron_crystal": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:lapotron_crystal"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:mfsu"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_lapotron_crystal"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:mfsu"
+    ]
+  }
+}

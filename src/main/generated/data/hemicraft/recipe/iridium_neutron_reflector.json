@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "I": "hemicraft:iridium_plate",
+    "T": "hemicraft:thick_neutron_reflector"
+  },
+  "pattern": [
+    "TTT",
+    "TIT",
+    "TTT"
+  ],
+  "result": {
+    "id": "hemicraft:iridium_neutron_reflector"
+  }
+}

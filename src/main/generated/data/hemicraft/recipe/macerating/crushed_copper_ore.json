@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "hemicraft:crushed_copper_ore",
+  "result": {
+    "id": "hemicraft:copper_dust"
+  }
+}

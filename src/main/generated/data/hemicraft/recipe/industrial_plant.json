@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "A": "hemicraft:advanced_circuit",
+    "D": "minecraft:diamond",
+    "L": "hemicraft:advanced_alloy",
+    "M": "hemicraft:advanced_machine_casing",
+    "g": "hemicraft:gold_gear"
+  },
+  "pattern": [
+    "LDL",
+    "AMA",
+    "gLg"
+  ],
+  "result": {
+    "id": "hemicraft:industrial_plant"
+  }
+}

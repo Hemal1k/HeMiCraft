@@ -1,0 +1,40 @@
+{
+  "placement": {
+    "type": "hemicraft:avoiding",
+    "avoid": [
+      {
+        "chunk_count": 12,
+        "other_set": "hemicraft:volcanoes"
+      },
+      {
+        "chunk_count": 12,
+        "other_set": "hemicraft:lost_towns"
+      },
+      {
+        "chunk_count": 7,
+        "other_set": "minecraft:villages"
+      }
+    ],
+    "salt": 918273645,
+    "separation": 9,
+    "spacing": 22
+  },
+  "structures": [
+    {
+      "structure": "hemicraft:abandoned_factory",
+      "weight": 3
+    },
+    {
+      "structure": "hemicraft:derelict_oil_rig",
+      "weight": 2
+    },
+    {
+      "structure": "hemicraft:ruined_wind_station",
+      "weight": 2
+    },
+    {
+      "structure": "hemicraft:sealed_bunker",
+      "weight": 3
+    }
+  ]
+}

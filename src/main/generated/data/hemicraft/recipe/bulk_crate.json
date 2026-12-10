@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "#c:chests/wooden",
+    "L": "#minecraft:logs",
+    "P": "#c:plates/refined_iron"
+  },
+  "pattern": [
+    "LPL",
+    "PCP",
+    "LPL"
+  ],
+  "result": {
+    "id": "hemicraft:bulk_crate"
+  }
+}

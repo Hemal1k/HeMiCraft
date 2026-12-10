@@ -1,0 +1,6 @@
+{
+  "parent": "hemicraft:block/template_cable_inventory_6",
+  "textures": {
+    "cable": "hemicraft:block/insulated_gold_cable"
+  }
+}

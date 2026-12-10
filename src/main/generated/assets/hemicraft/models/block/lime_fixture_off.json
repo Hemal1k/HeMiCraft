@@ -1,0 +1,7 @@
+{
+  "parent": "hemicraft:block/template_light_fixture",
+  "textures": {
+    "base": "minecraft:block/smooth_stone",
+    "lamp": "hemicraft:block/lamp_lime"
+  }
+}

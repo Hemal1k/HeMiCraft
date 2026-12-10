@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:electronic_circuit",
+    "P": "#c:plates/tin",
+    "S": "minecraft:sticky_piston",
+    "T": "hemicraft:tin_cable"
+  },
+  "pattern": [
+    "PSP",
+    "TCT"
+  ],
+  "result": {
+    "id": "hemicraft:pulling_upgrade"
+  }
+}

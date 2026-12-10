@@ -1,0 +1,7 @@
+{
+  "parent": "hemicraft:block/template_light_cage",
+  "textures": {
+    "base": "minecraft:block/iron_block",
+    "lamp": "hemicraft:block/lamp_yellow"
+  }
+}

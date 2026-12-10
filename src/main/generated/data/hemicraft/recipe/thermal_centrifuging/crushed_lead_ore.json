@@ -1,0 +1,12 @@
+{
+  "type": "hemicraft:thermal_centrifuging",
+  "ingredient": "hemicraft:crushed_lead_ore",
+  "result": {
+    "id": "hemicraft:lead_dust"
+  },
+  "secondary": {
+    "item": {
+      "id": "hemicraft:tiny_silver_dust"
+    }
+  }
+}

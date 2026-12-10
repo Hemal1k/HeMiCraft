@@ -1,0 +1,18 @@
+{
+  "values": [
+    "#c:ores/tin",
+    "#c:ores/silver",
+    "#c:ores/lead",
+    "#c:ores/uranium",
+    "#c:ores/ruby",
+    "#c:ores/sapphire",
+    "#c:ores/peridot",
+    "#c:ores/electrotine",
+    "hemicraft:volcanic_basalt_ruby_ore",
+    "hemicraft:volcanic_basalt_sapphire_ore",
+    "hemicraft:volcanic_basalt_peridot_ore",
+    "hemicraft:volcanic_basalt_electrotine_ore",
+    "hemicraft:volcanic_basalt_gold_ore",
+    "hemicraft:volcanic_basalt_diamond_ore"
+  ]
+}

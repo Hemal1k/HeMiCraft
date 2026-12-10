@@ -1,0 +1,78 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "hemicraft:block/stone_fluid_pipe_core"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/stone_fluid_pipe_side",
+        "x": 90
+      },
+      "when": {
+        "down": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/stone_fluid_pipe_side",
+        "x": 270
+      },
+      "when": {
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/stone_fluid_pipe_side"
+      },
+      "when": {
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/stone_fluid_pipe_side",
+        "y": 180
+      },
+      "when": {
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/stone_fluid_pipe_side",
+        "y": 270
+      },
+      "when": {
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/stone_fluid_pipe_side",
+        "y": 90
+      },
+      "when": {
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/pipe_gate_sensor"
+      },
+      "when": {
+        "gate": "sensor"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/pipe_gate_valve"
+      },
+      "when": {
+        "gate": "valve"
+      }
+    }
+  ]
+}

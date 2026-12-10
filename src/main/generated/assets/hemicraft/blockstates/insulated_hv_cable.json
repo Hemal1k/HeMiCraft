@@ -1,0 +1,138 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_core"
+      },
+      "when": {
+        "core": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_side",
+        "x": 90
+      },
+      "when": {
+        "core": "false",
+        "down": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_side",
+        "x": 270
+      },
+      "when": {
+        "core": "false",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_side"
+      },
+      "when": {
+        "core": "false",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_side",
+        "y": 180
+      },
+      "when": {
+        "core": "false",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_side",
+        "y": 270
+      },
+      "when": {
+        "core": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_side",
+        "y": 90
+      },
+      "when": {
+        "core": "false",
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_cored_core"
+      },
+      "when": {
+        "core": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_cored_side",
+        "x": 90
+      },
+      "when": {
+        "core": "true",
+        "down": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_cored_side",
+        "x": 270
+      },
+      "when": {
+        "core": "true",
+        "up": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_cored_side"
+      },
+      "when": {
+        "core": "true",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_cored_side",
+        "y": 180
+      },
+      "when": {
+        "core": "true",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_cored_side",
+        "y": 270
+      },
+      "when": {
+        "core": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "hemicraft:block/insulated_hv_cable_cored_side",
+        "y": 90
+      },
+      "when": {
+        "core": "true",
+        "east": "true"
+      }
+    }
+  ]
+}

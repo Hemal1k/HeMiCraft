@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:coal_dust",
+    "G": "minecraft:glass",
+    "S": "#c:silicon",
+    "W": "hemicraft:insulated_copper_cable",
+    "X": "hemicraft:generator"
+  },
+  "pattern": [
+    "GGG",
+    "SCS",
+    "WXW"
+  ],
+  "result": {
+    "id": "hemicraft:solar_panel"
+  }
+}

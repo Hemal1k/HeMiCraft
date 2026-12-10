@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "hemicraft:block/mining_pipe"
+    }
+  }
+}

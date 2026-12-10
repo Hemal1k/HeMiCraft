@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "hemicraft:block/mfsu",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "hemicraft:block/mfsu",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "hemicraft:block/mfsu"
+    },
+    "facing=south": {
+      "model": "hemicraft:block/mfsu",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "hemicraft:block/mfsu",
+      "x": 270
+    },
+    "facing=west": {
+      "model": "hemicraft:block/mfsu",
+      "y": 270
+    }
+  }
+}

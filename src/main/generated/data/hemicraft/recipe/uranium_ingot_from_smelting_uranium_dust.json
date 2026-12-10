@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": "hemicraft:uranium_dust",
+  "result": {
+    "id": "hemicraft:uranium_ingot"
+  }
+}

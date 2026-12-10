@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:insulated_gold_cable",
+    "E": "hemicraft:energy_crystal",
+    "X": "hemicraft:machine_casing"
+  },
+  "pattern": [
+    "CEC",
+    "EXE",
+    "CEC"
+  ],
+  "result": {
+    "id": "hemicraft:mfe"
+  }
+}

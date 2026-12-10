@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "hemicraft:carbon_plate",
+    "E": "hemicraft:energy_crystal"
+  },
+  "pattern": [
+    "C C",
+    "CEC",
+    "CCC"
+  ],
+  "result": {
+    "id": "hemicraft:nano_chestplate"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "hemicraft:advanced_alloy",
+    "C": "hemicraft:carbon_plate",
+    "E": "hemicraft:energy_crystal",
+    "G": "minecraft:glowstone_dust"
+  },
+  "pattern": [
+    " G ",
+    "AGA",
+    "CEC"
+  ],
+  "result": {
+    "id": "hemicraft:nano_saber"
+  }
+}

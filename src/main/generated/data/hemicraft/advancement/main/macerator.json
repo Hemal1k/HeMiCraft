@@ -1,0 +1,32 @@
+{
+  "parent": "hemicraft:main/generator",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:macerator"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.macerator.description"
+    },
+    "icon": {
+      "id": "hemicraft:macerator"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.macerator.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

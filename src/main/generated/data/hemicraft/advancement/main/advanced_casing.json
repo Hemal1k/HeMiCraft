@@ -1,0 +1,32 @@
+{
+  "parent": "hemicraft:main/macerator",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:advanced_machine_casing"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.advanced_casing.description"
+    },
+    "icon": {
+      "id": "hemicraft:advanced_machine_casing"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.advanced_casing.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

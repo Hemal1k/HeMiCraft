@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "hemicraft:block/deployer",
+      "x": 90
+    },
+    "facing=east": {
+      "model": "hemicraft:block/deployer",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "hemicraft:block/deployer"
+    },
+    "facing=south": {
+      "model": "hemicraft:block/deployer",
+      "y": 180
+    },
+    "facing=up": {
+      "model": "hemicraft:block/deployer",
+      "x": 270
+    },
+    "facing=west": {
+      "model": "hemicraft:block/deployer",
+      "y": 270
+    }
+  }
+}

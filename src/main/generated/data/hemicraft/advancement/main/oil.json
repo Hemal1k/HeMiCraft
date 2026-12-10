@@ -1,0 +1,32 @@
+{
+  "parent": "hemicraft:main/pipe",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:oil_bucket"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.oil.description"
+    },
+    "icon": {
+      "id": "hemicraft:oil_bucket"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.oil.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

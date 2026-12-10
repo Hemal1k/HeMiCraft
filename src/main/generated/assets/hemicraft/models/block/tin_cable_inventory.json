@@ -1,0 +1,6 @@
+{
+  "parent": "hemicraft:block/template_cable_inventory_4",
+  "textures": {
+    "cable": "hemicraft:block/tin_cable"
+  }
+}

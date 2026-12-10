@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:electronic_circuit",
+    "I": "minecraft:ice",
+    "W": "hemicraft:insulated_copper_cable"
+  },
+  "pattern": [
+    "III",
+    "WCW"
+  ],
+  "result": {
+    "id": "hemicraft:overclocker_upgrade"
+  }
+}

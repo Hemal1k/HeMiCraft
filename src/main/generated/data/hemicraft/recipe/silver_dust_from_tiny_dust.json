@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hemicraft:tiny_silver_dust",
+    "hemicraft:tiny_silver_dust",
+    "hemicraft:tiny_silver_dust",
+    "hemicraft:tiny_silver_dust",
+    "hemicraft:tiny_silver_dust",
+    "hemicraft:tiny_silver_dust",
+    "hemicraft:tiny_silver_dust",
+    "hemicraft:tiny_silver_dust",
+    "hemicraft:tiny_silver_dust"
+  ],
+  "result": {
+    "id": "hemicraft:silver_dust"
+  }
+}

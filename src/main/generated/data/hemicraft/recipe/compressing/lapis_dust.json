@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:compressing",
+  "ingredient": "hemicraft:lapis_dust",
+  "result": {
+    "id": "minecraft:lapis_lazuli"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "hemicraft:compressing",
+  "count": 9,
+  "ingredient": "minecraft:packed_ice",
+  "result": {
+    "id": "minecraft:blue_ice"
+  }
+}

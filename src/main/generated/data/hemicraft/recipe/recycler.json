@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:compressor",
+    "D": "minecraft:dirt",
+    "G": "#c:dusts/glowstone",
+    "P": "#c:plates/refined_iron"
+  },
+  "pattern": [
+    " G ",
+    "DCD",
+    "PDP"
+  ],
+  "result": {
+    "id": "hemicraft:recycler"
+  }
+}

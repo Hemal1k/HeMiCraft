@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:advanced_circuit",
+    "F": "hemicraft:electric_furnace",
+    "M": "hemicraft:advanced_machine_casing",
+    "P": "#c:plates/refined_iron"
+  },
+  "pattern": [
+    " C ",
+    "PMP",
+    "PFP"
+  ],
+  "result": {
+    "id": "hemicraft:thermal_centrifuge"
+  }
+}

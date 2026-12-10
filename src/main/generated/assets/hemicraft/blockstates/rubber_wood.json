@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "hemicraft:block/rubber_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "hemicraft:block/rubber_wood"
+    },
+    "axis=z": {
+      "model": "hemicraft:block/rubber_wood",
+      "x": 90
+    }
+  }
+}

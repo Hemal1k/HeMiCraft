@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "hemicraft:block/redstone_engine_side",
+    "front": "hemicraft:block/engine_front_2",
+    "side": "hemicraft:block/redstone_engine_side",
+    "top": "hemicraft:block/redstone_engine_side"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "C": "hemicraft:compressed_coal_ball",
+    "O": "minecraft:obsidian"
+  },
+  "pattern": [
+    "CCC",
+    "COC",
+    "CCC"
+  ],
+  "result": {
+    "id": "hemicraft:coal_chunk"
+  }
+}

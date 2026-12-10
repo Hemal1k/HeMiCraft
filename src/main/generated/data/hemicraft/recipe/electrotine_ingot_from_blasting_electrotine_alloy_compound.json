@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "experience": 0.3,
+  "ingredient": "hemicraft:electrotine_alloy_compound",
+  "result": {
+    "id": "hemicraft:electrotine_ingot"
+  }
+}

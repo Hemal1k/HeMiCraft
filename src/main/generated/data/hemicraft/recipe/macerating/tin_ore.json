@@ -1,0 +1,8 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "#c:ores/tin",
+  "result": {
+    "count": 2,
+    "id": "hemicraft:crushed_tin_ore"
+  }
+}

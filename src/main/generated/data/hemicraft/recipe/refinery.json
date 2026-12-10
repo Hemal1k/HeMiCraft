@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:machine_casing",
+    "I": "#c:ingots/iron",
+    "T": "hemicraft:tank",
+    "g": "hemicraft:gold_gear"
+  },
+  "pattern": [
+    "ITI",
+    "TCT",
+    "IgI"
+  ],
+  "result": {
+    "id": "hemicraft:refinery"
+  }
+}

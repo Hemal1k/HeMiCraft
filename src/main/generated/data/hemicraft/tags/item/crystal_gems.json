@@ -1,0 +1,20 @@
+{
+  "values": [
+    {
+      "id": "#c:gems/diamond",
+      "required": false
+    },
+    {
+      "id": "#c:gems/ruby",
+      "required": false
+    },
+    {
+      "id": "#c:gems/sapphire",
+      "required": false
+    },
+    {
+      "id": "#c:gems/peridot",
+      "required": false
+    }
+  ]
+}

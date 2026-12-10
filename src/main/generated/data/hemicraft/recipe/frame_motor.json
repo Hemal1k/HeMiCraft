@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "F": "hemicraft:motion_frame",
+    "P": "minecraft:piston",
+    "R": "minecraft:redstone",
+    "X": "hemicraft:machine_casing"
+  },
+  "pattern": [
+    "FPF",
+    "RXR",
+    "FRF"
+  ],
+  "result": {
+    "id": "hemicraft:frame_motor"
+  }
+}

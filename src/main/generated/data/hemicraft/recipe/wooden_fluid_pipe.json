@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hemicraft:wooden_pipe",
+    "hemicraft:sticky_resin"
+  ],
+  "result": {
+    "id": "hemicraft:wooden_fluid_pipe"
+  }
+}

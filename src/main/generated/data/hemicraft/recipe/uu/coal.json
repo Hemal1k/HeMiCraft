@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "U": "hemicraft:uu_matter"
+  },
+  "pattern": [
+    "UUU"
+  ],
+  "result": {
+    "count": 20,
+    "id": "minecraft:coal"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "experience": 0.1,
+  "ingredient": "hemicraft:rusty_plating_stairs",
+  "result": {
+    "id": "minecraft:iron_ingot"
+  }
+}

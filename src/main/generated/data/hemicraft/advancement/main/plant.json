@@ -1,0 +1,33 @@
+{
+  "parent": "hemicraft:main/advanced_casing",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:industrial_plant"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.plant.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "hemicraft:industrial_plant"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.plant.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

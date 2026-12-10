@@ -1,0 +1,45 @@
+{
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:engineers_manual"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "resin": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:sticky_resin"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "hemicraft:block/machine_casing",
+    "description": {
+      "translate": "advancements.hemicraft.root.description"
+    },
+    "icon": {
+      "id": "hemicraft:engineers_manual"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.hemicraft.root.title"
+    }
+  },
+  "requirements": [
+    [
+      "resin",
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

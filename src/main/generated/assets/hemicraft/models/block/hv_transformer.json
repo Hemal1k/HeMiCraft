@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "hemicraft:block/hv_transformer_side",
+    "front": "hemicraft:block/hv_transformer_front",
+    "side": "hemicraft:block/hv_transformer_side",
+    "top": "hemicraft:block/hv_transformer_side"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "#c:ingots/silver",
+  "result": {
+    "id": "hemicraft:silver_dust"
+  }
+}

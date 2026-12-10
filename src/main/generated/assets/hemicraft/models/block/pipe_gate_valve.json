@@ -1,0 +1,6 @@
+{
+  "parent": "hemicraft:block/template_pipe_gate",
+  "textures": {
+    "gate": "hemicraft:block/pipe_gate_valve"
+  }
+}

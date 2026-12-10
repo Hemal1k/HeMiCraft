@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "B": "#c:plates/refined_iron",
+    "C": "hemicraft:insulated_copper_cable",
+    "M": "hemicraft:lv_transformer"
+  },
+  "pattern": [
+    " C ",
+    "BMB",
+    " C "
+  ],
+  "result": {
+    "id": "hemicraft:mv_transformer"
+  }
+}

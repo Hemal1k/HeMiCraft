@@ -1,0 +1,33 @@
+{
+  "parent": "hemicraft:main/sorting",
+  "criteria": {
+    "item": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:quarry"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.quarry.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "hemicraft:quarry"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.quarry.title"
+    }
+  },
+  "requirements": [
+    [
+      "item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

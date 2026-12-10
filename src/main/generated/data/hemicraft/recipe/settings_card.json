@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "hemicraft:electronic_circuit",
+    "R": "minecraft:redstone",
+    "T": "#c:plates/tin"
+  },
+  "pattern": [
+    "TRT",
+    "TCT"
+  ],
+  "result": {
+    "id": "hemicraft:settings_card"
+  }
+}

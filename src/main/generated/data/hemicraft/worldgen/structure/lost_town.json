@@ -1,0 +1,9 @@
+{
+  "type": "hemicraft:ruin",
+  "biomes": "#hemicraft:has_structure/lost_town",
+  "kind": "lost_town",
+  "spawn_overrides": {},
+  "start_pool": "hemicraft:ruins/lost_town",
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

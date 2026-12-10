@@ -1,0 +1,37 @@
+{
+  "parent": "hemicraft:main/ruins",
+  "criteria": {
+    "town": {
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "hemicraft:lost_town"
+            }
+          }
+        }
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.hemicraft.lost_town.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "id": "hemicraft:rusty_plating"
+    },
+    "title": {
+      "translate": "advancements.hemicraft.lost_town.title"
+    }
+  },
+  "requirements": [
+    [
+      "town"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

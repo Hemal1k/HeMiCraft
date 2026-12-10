@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_refined_iron_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:refined_iron_block"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:refined_iron_ingot_from_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_refined_iron_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:refined_iron_ingot_from_block"
+    ]
+  }
+}

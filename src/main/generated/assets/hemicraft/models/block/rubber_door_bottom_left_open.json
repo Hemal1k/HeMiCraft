@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left_open",
+  "textures": {
+    "bottom": "hemicraft:block/rubber_door_bottom",
+    "top": "hemicraft:block/rubber_door_top"
+  }
+}

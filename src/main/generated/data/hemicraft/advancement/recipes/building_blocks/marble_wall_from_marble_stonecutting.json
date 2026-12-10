@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_marble": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:marble"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:marble_wall_from_marble_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_marble"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:marble_wall_from_marble_stonecutting"
+    ]
+  }
+}

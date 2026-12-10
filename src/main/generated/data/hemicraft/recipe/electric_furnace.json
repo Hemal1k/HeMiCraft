@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "hemicraft:electronic_circuit",
+    "F": "minecraft:furnace",
+    "R": "#c:dusts/redstone"
+  },
+  "pattern": [
+    " C ",
+    "RFR"
+  ],
+  "result": {
+    "id": "hemicraft:electric_furnace"
+  }
+}

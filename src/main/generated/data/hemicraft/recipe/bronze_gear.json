@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "G": "hemicraft:stone_gear",
+    "M": "#c:ingots/bronze"
+  },
+  "pattern": [
+    " M ",
+    "MGM",
+    " M "
+  ],
+  "result": {
+    "id": "hemicraft:bronze_gear"
+  }
+}

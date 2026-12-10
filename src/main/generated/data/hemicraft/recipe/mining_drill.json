@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "B": "hemicraft:re_battery",
+    "C": "hemicraft:electronic_circuit",
+    "I": "hemicraft:refined_iron_ingot"
+  },
+  "pattern": [
+    " I ",
+    "ICI",
+    "IBI"
+  ],
+  "result": {
+    "id": "hemicraft:mining_drill"
+  }
+}

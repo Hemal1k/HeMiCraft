@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "NSN",
+    "S S",
+    "NSN"
+  ],
+  "result": {
+    "count": 8,
+    "id": "hemicraft:motion_frame"
+  }
+}

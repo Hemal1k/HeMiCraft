@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "hemicraft:block/water_mill"
+    }
+  }
+}

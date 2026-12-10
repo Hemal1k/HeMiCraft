@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:volcano",
+  "biomes": "#hemicraft:has_volcano",
+  "kind": "caldera",
+  "spawn_overrides": {},
+  "step": "raw_generation"
+}

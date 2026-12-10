@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "hemicraft:depleted_mox_fuel_rod",
+  "result": {
+    "id": "hemicraft:plutonium"
+  }
+}

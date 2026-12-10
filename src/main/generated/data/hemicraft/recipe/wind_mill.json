@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "#c:plates/iron",
+    "X": "hemicraft:generator",
+    "b": "#c:gears/bronze"
+  },
+  "pattern": [
+    "PbP",
+    " X ",
+    "P P"
+  ],
+  "result": {
+    "id": "hemicraft:wind_mill"
+  }
+}

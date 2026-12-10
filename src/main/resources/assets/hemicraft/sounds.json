@@ -1,0 +1,7 @@
+{
+	"machine_hum": {"subtitle": "subtitles.hemicraft.machine_hum", "sounds": [{"name": "hemicraft:machine_hum", "attenuation_distance": 10}]},
+	"machine_grind": {"subtitle": "subtitles.hemicraft.machine_grind", "sounds": [{"name": "hemicraft:machine_grind", "attenuation_distance": 10}]},
+	"machine_burn": {"subtitle": "subtitles.hemicraft.machine_burn", "sounds": [{"name": "hemicraft:machine_burn", "attenuation_distance": 10}]},
+	"machine_piston": {"subtitle": "subtitles.hemicraft.machine_piston", "sounds": [{"name": "hemicraft:machine_piston", "attenuation_distance": 10}]},
+	"machine_reactor": {"subtitle": "subtitles.hemicraft.machine_reactor", "sounds": [{"name": "hemicraft:machine_reactor", "attenuation_distance": 10}]}
+}

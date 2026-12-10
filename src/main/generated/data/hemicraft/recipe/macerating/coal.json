@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "minecraft:coal",
+  "result": {
+    "id": "hemicraft:coal_dust"
+  }
+}

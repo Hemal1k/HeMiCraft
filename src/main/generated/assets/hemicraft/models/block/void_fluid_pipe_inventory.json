@@ -1,0 +1,6 @@
+{
+  "parent": "hemicraft:block/template_cable_inventory_8",
+  "textures": {
+    "cable": "hemicraft:block/void_fluid_pipe"
+  }
+}

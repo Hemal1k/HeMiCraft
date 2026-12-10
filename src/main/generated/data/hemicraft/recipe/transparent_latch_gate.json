@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "P": "hemicraft:circuit_plate",
+    "T": "minecraft:redstone_torch",
+    "W": "hemicraft:red_alloy_wire",
+    "X": "minecraft:glass_pane"
+  },
+  "pattern": [
+    "TXT",
+    "WWW",
+    "PPP"
+  ],
+  "result": {
+    "id": "hemicraft:transparent_latch_gate"
+  }
+}

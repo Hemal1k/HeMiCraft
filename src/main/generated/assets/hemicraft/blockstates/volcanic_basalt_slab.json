@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "hemicraft:block/volcanic_basalt_slab"
+    },
+    "type=double": {
+      "model": "hemicraft:block/volcanic_basalt"
+    },
+    "type=top": {
+      "model": "hemicraft:block/volcanic_basalt_slab_top"
+    }
+  }
+}

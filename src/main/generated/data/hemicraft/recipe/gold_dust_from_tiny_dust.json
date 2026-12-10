@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hemicraft:tiny_gold_dust",
+    "hemicraft:tiny_gold_dust",
+    "hemicraft:tiny_gold_dust",
+    "hemicraft:tiny_gold_dust",
+    "hemicraft:tiny_gold_dust",
+    "hemicraft:tiny_gold_dust",
+    "hemicraft:tiny_gold_dust",
+    "hemicraft:tiny_gold_dust",
+    "hemicraft:tiny_gold_dust"
+  ],
+  "result": {
+    "id": "hemicraft:gold_dust"
+  }
+}

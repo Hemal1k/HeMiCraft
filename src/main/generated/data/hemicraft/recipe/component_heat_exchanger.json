@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "E": "hemicraft:heat_exchanger",
+    "G": "hemicraft:gold_plate"
+  },
+  "pattern": [
+    " G ",
+    "GEG",
+    " G "
+  ],
+  "result": {
+    "id": "hemicraft:component_heat_exchanger"
+  }
+}

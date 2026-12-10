@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_industrial_plant": {
+      "conditions": {
+        "items": [
+          {
+            "items": "hemicraft:industrial_plant"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "hemicraft:plant_port"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_industrial_plant"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "hemicraft:plant_port"
+    ]
+  }
+}

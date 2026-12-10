@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "hemicraft:purified_lead_ore",
+  "result": {
+    "id": "hemicraft:lead_dust"
+  }
+}

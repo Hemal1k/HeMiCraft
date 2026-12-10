@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "U": "hemicraft:uu_matter"
+  },
+  "pattern": [
+    "UUU",
+    " U ",
+    "UUU"
+  ],
+  "result": {
+    "id": "hemicraft:iridium_ore"
+  }
+}

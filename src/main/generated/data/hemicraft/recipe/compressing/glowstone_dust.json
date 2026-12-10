@@ -1,0 +1,8 @@
+{
+  "type": "hemicraft:compressing",
+  "count": 4,
+  "ingredient": "minecraft:glowstone_dust",
+  "result": {
+    "id": "minecraft:glowstone"
+  }
+}

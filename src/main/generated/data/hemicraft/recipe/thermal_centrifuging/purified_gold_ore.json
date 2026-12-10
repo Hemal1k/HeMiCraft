@@ -1,0 +1,12 @@
+{
+  "type": "hemicraft:thermal_centrifuging",
+  "ingredient": "hemicraft:purified_gold_ore",
+  "result": {
+    "id": "hemicraft:gold_dust"
+  },
+  "secondary": {
+    "item": {
+      "id": "hemicraft:tiny_silver_dust"
+    }
+  }
+}

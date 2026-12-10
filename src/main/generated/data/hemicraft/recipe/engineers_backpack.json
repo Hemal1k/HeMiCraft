@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "hemicraft:advanced_alloy",
+  "base": "hemicraft:field_backpack",
+  "result": {
+    "id": "hemicraft:engineers_backpack"
+  },
+  "template": "hemicraft:advanced_circuit"
+}

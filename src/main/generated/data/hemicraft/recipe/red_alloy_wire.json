@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "R": "hemicraft:red_alloy_ingot"
+  },
+  "pattern": [
+    "RRR"
+  ],
+  "result": {
+    "count": 12,
+    "id": "hemicraft:red_alloy_wire"
+  }
+}

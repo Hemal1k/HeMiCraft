@@ -1,0 +1,11 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": [
+    "minecraft:basalt",
+    "minecraft:smooth_basalt",
+    "hemicraft:volcanic_basalt"
+  ],
+  "result": {
+    "id": "hemicraft:volcanic_basalt_cobble"
+  }
+}

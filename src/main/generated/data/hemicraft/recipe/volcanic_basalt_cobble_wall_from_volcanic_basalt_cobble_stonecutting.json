@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "hemicraft:volcanic_basalt_cobble",
+  "result": {
+    "id": "hemicraft:volcanic_basalt_cobble_wall"
+  }
+}

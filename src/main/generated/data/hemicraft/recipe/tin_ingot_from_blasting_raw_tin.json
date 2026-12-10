@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "cookingtime": 100,
+  "experience": 0.7,
+  "ingredient": "hemicraft:raw_tin",
+  "result": {
+    "id": "hemicraft:tin_ingot"
+  }
+}

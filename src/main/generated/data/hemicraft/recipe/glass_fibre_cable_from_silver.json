@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "D": "#hemicraft:crystal_gems",
+    "G": "minecraft:glass",
+    "S": "#c:dusts/silver"
+  },
+  "pattern": [
+    "GGG",
+    "SDS",
+    "GGG"
+  ],
+  "result": {
+    "count": 6,
+    "id": "hemicraft:glass_fibre_cable"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "U": "hemicraft:uu_matter"
+  },
+  "pattern": [
+    "U",
+    "U"
+  ],
+  "result": {
+    "count": 9,
+    "id": "minecraft:lapis_lazuli"
+  }
+}

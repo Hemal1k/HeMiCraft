@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "A": "hemicraft:advanced_circuit",
+    "C": "#c:chests",
+    "G": "minecraft:glass_pane",
+    "M": "hemicraft:machine_casing",
+    "T": "minecraft:crafting_table"
+  },
+  "pattern": [
+    "GGG",
+    "AMA",
+    "CTC"
+  ],
+  "result": {
+    "id": "hemicraft:storage_terminal"
+  }
+}

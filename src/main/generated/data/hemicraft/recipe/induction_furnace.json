@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "#c:ingots/copper",
+    "F": "hemicraft:electric_furnace",
+    "M": "hemicraft:advanced_machine_casing"
+  },
+  "pattern": [
+    "CCC",
+    "CFC",
+    "CMC"
+  ],
+  "result": {
+    "id": "hemicraft:induction_furnace"
+  }
+}

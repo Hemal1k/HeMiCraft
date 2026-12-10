@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:compressing",
+  "ingredient": "#c:ingots/refined_iron",
+  "result": {
+    "id": "hemicraft:refined_iron_plate"
+  }
+}

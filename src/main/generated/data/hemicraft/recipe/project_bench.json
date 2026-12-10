@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "C": "minecraft:chest",
+    "P": "#minecraft:planks",
+    "S": "minecraft:smooth_stone",
+    "T": "minecraft:crafting_table"
+  },
+  "pattern": [
+    "SSS",
+    "PTP",
+    "PCP"
+  ],
+  "result": {
+    "id": "hemicraft:project_bench"
+  }
+}

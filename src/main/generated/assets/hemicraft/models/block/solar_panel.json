@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "hemicraft:block/machine_bottom",
+    "side": "hemicraft:block/machine_side",
+    "top": "hemicraft:block/solar_panel_top"
+  }
+}

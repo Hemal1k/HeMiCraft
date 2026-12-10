@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "B": "hemicraft:energy_crystal",
+    "C": "hemicraft:insulated_hv_cable",
+    "M": "hemicraft:hv_transformer"
+  },
+  "pattern": [
+    " C ",
+    "BMB",
+    " C "
+  ],
+  "result": {
+    "id": "hemicraft:ev_transformer"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "A": "hemicraft:advanced_circuit",
+    "B": "hemicraft:advanced_re_battery",
+    "G": "minecraft:gold_ingot",
+    "S": "hemicraft:od_scanner"
+  },
+  "pattern": [
+    "GAG",
+    "GSG",
+    "GBG"
+  ],
+  "result": {
+    "id": "hemicraft:ov_scanner"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "layers": {
+    "humanoid": [{"texture": "hemicraft:quantum"}],
+    "humanoid_leggings": [{"texture": "hemicraft:quantum"}]
+  }
+}

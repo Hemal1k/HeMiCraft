@@ -1,0 +1,7 @@
+{
+  "type": "hemicraft:macerating",
+  "ingredient": "hemicraft:crushed_gold_ore",
+  "result": {
+    "id": "hemicraft:gold_dust"
+  }
+}

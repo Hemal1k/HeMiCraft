@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "ingredients": [
+    "hemicraft:bundled_cable",
+    "minecraft:yellow_dye"
+  ],
+  "result": {
+    "id": "hemicraft:yellow_bundled_cable"
+  }
+}
