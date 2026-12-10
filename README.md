@@ -3,8 +3,8 @@
 [![Latest release](https://img.shields.io/github/v/release/Hemal1k/HeMiCraft?label=release)](https://github.com/Hemal1k/HeMiCraft/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Hemal1k/HeMiCraft/total)](https://github.com/Hemal1k/HeMiCraft/releases) [![License: MIT](https://img.shields.io/github/license/Hemal1k/HeMiCraft)](LICENSE) ![Minecraft 26.3](https://img.shields.io/badge/Minecraft-26.3-62B47A) ![Fabric](https://img.shields.io/badge/loader-Fabric-DBD0B4)
 
 An industrial mod for Minecraft Java Edition (Fabric): electric machines, pipes, engines and quarries, redstone wires
-and logic gates, all on **one energy system, one set of metals and one style**. Written from scratch for current
-Minecraft, with a world to match: volcanoes as big as mountains, oil country, ruins of an older industry, and a minimap.
+and logic gates that work together and look like they belong together. Written from scratch for current Minecraft,
+with a world to match: volcanoes as big as mountains, oil country, ruins of an older industry, and a minimap.
 
 **[Download](https://github.com/Hemal1k/HeMiCraft/releases/latest)** · [Report a problem](https://github.com/Hemal1k/HeMiCraft/issues)
 
