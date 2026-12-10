@@ -96,7 +96,7 @@ def gear(image, cx, cy, radius, teeth, depth):
 
 
 def icon(front, side, top, tag, size=32):
-    """A machine before a glowing gear. The textures are pictures of 64 by 64."""
+    """A machine before a glowing gear. The textures are pictures of 64 by 64; without a tag it is the icon of the mod."""
     image = m.canvas(size, size)
     x, y = m.grid(image)
     d = m.box(image, 0, 0, size, size, cut=3)
@@ -129,6 +129,8 @@ def icon(front, side, top, tag, size=32):
     for px in (3.7, size - 3.7):
         for py in (3.7, size - 3.7):
             m.rivet(image, px, py, 0.75)
+    if tag is None:
+        return image
     # how fine the pack is
     h, w = tag.shape
     plate = m.box(image, size - w - 5.5, size - 11.5, size - 1.2, size - 1.2, cut=1.2)

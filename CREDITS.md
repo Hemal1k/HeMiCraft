@@ -22,7 +22,7 @@ _None yet._
   BuildCraft or Project Red textures are used (see ADR-0008 in the design docs). The marble and volcanic basalt blocks follow the look of
   Project Red's marble and basalt, but are drawn from scratch by the generator.
 - The sounds of machines are computed by `soundgen/sounds.py`; nothing was recorded or taken from elsewhere.
-- `assets/hemicraft/icon.png`: placeholder icon from the Fabric example mod template (CC0-1.0).
+- `assets/hemicraft/icon.png`: drawn by `resourcepack/mod_icon.py` (the icon of the packs without the size tag).
 
 ## Tooling
 

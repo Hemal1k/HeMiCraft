@@ -1,4 +1,4 @@
-# HeMiCraft
+# <img src="src/main/resources/assets/hemicraft/icon.png" width="40" height="40" alt=""> HeMiCraft
 
 [![Latest release](https://img.shields.io/github/v/release/Hemal1k/HeMiCraft?label=release)](https://github.com/Hemal1k/HeMiCraft/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Hemal1k/HeMiCraft/total)](https://github.com/Hemal1k/HeMiCraft/releases) [![License: MIT](https://img.shields.io/github/license/Hemal1k/HeMiCraft)](LICENSE) ![Minecraft 26.3](https://img.shields.io/badge/Minecraft-26.3-62B47A) ![Fabric](https://img.shields.io/badge/loader-Fabric-DBD0B4)
 

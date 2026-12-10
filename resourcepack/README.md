@@ -9,6 +9,7 @@ the main menu. They are separate downloads and not part of the mod jar.
 | `metal.py`, `windows.py`, `gui.py` | Windows, buttons, bars and menus in steel, gunmetal and amber |
 | `font.py` | The letters as smooth strokes of the same width |
 | `title.py`, `panorama/`, `splashes.txt` | The HeMiCraft logo in place of the game's, icon of the pack, the view and the yellow texts in the main menu |
+| `mod_icon.py` | The icon of the mod (`python mod_icon.py <64x pack zip>`): the pack icon without the size tag |
 
     pip install numpy Pillow scipy
     python build_pack.py --jar <minecraft client jar> --out <folder>
