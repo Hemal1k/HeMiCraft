@@ -2,17 +2,15 @@
 
 [![Latest release](https://img.shields.io/github/v/release/Hemal1k/HeMiCraft?label=release)](https://github.com/Hemal1k/HeMiCraft/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Hemal1k/HeMiCraft/total)](https://github.com/Hemal1k/HeMiCraft/releases) [![License: MIT](https://img.shields.io/github/license/Hemal1k/HeMiCraft)](LICENSE) ![Minecraft 26.3](https://img.shields.io/badge/Minecraft-26.3-62B47A) ![Fabric](https://img.shields.io/badge/loader-Fabric-DBD0B4)
 
-One industrial mod for Minecraft Java Edition (Fabric) that brings together what used to take three: the electric machines
-of IndustrialCraft 2, the pipes, engines and quarries of BuildCraft and the wires and gates of Project Red, on **one energy
-system, one set of metals and one style**. Written from scratch for current Minecraft, with a world to match: volcanoes as
-big as mountains, oil country, ruins of an older industry, and a minimap.
+An industrial mod for Minecraft Java Edition (Fabric): electric machines, pipes, engines and quarries, redstone wires
+and logic gates, all on **one energy system, one set of metals and one style**. Written from scratch for current
+Minecraft, with a world to match: volcanoes as big as mountains, oil country, ruins of an older industry, and a minimap.
 
 **[Download](https://github.com/Hemal1k/HeMiCraft/releases/latest)** · [Report a problem](https://github.com/Hemal1k/HeMiCraft/issues)
 
 ![HeMiCraft](.github/screenshot.jpg)
 
-> An unofficial fan project. Not affiliated with Mojang or Microsoft, nor with the authors of IndustrialCraft 2,
-> BuildCraft or Project Red, and no code or textures of those mods are used.
+> An unofficial fan project, not affiliated with Mojang or Microsoft.
 
 ## Download
 
@@ -127,6 +125,9 @@ More of my projects (small apps for Windows) are on [my GitHub profile](https://
 ## License
 
 The code is [MIT](LICENSE). Third-party notices: [LICENSES/](LICENSES/) and [CREDITS.md](CREDITS.md).
+
+HeMiCraft is inspired by the mods IndustrialCraft 2, BuildCraft and Project Red. It is not affiliated with or endorsed by
+their authors, and no code or textures of those mods are used: the mechanics are written anew from public descriptions.
 
 The textures of the mod are made by its generator from Minecraft's own textures, and the resource packs are drawn from them
 too. Those parts remain Mojang's and are not covered by the MIT license: they are shared for free under Mojang's usage
