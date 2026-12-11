@@ -52,7 +52,7 @@ public class FloodGateBlockEntity extends FluidDeviceBlockEntity {
 		}
 		cooldown = INTERVAL;
 		BlockPos target = lowestFreeSpot(level, fluid);
-		if (target != null && level.setBlock(target, fluid.getSource(false).createLegacyBlock(), Block.UPDATE_ALL)) {
+		if (target != null && level.setBlock(target, fluid.getSource().createLegacyBlock(), Block.UPDATE_ALL)) {
 			tank.amount -= FluidConstants.BUCKET;
 			if (tank.amount == 0) {
 				tank.variant = FluidVariant.blank();
@@ -94,6 +94,6 @@ public class FloodGateBlockEntity extends FluidDeviceBlockEntity {
 	/** Air, or the same fluid (flowing or source) that the gate can spread through. */
 	private static boolean passable(ServerLevel level, BlockPos pos, Fluid fluid) {
 		BlockState state = level.getBlockState(pos);
-		return state.isAir() || state.getFluidState().getType().isSame(fluid) && state.getBlock() instanceof LiquidBlock;
+		return state.isAir() || state.getFluidState().is(fluid) && state.getBlock() instanceof LiquidBlock;
 	}
 }

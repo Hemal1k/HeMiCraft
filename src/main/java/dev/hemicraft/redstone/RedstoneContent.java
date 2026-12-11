@@ -26,7 +26,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.PushReaction;
@@ -35,7 +35,7 @@ import org.jspecify.annotations.Nullable;
 /** Phase 7 content: Project Red style redstone on the own part system (docs/design/multipart.md). */
 public final class RedstoneContent {
 	public static final PartHostBlock PART_HOST = Reg.block("part_host", PartHostBlock::new,
-		BlockBehaviour.Properties.of().strength(0.2F).sound(SoundType.STONE).noOcclusion().dynamicShape().noLootTable()
+		BlockBehaviour.Properties.of().strength(0.2F).sound(BlockSoundSets.STONE).noOcclusion().dynamicShape().noLootTable()
 			.pushReaction(PushReaction.POPPED).isRedstoneConductor((state, level, pos) -> false)
 			.isSuffocating((state, level, pos) -> false)
 			.lightLevel(state -> state.getValue(PartHostBlock.LIGHT)),
@@ -47,7 +47,7 @@ public final class RedstoneContent {
 	// --- Project bench (ADR-0034) --------------------------------------------------------------------------------------
 	public static final dev.hemicraft.redstone.bench.ProjectBenchBlock PROJECT_BENCH = Reg.block("project_bench",
 		dev.hemicraft.redstone.bench.ProjectBenchBlock::new,
-		BlockBehaviour.Properties.of().mapColor(net.minecraft.world.level.material.MapColor.STONE).strength(2.5F).sound(SoundType.STONE),
+		BlockBehaviour.Properties.of().mapColor(net.minecraft.world.level.material.MapColor.STONE).strength(2.5F).sound(BlockSoundSets.STONE),
 		"Engineer's Bench", Reg.BlockModel.CUSTOM, Tab.REDSTONE);
 	public static final BlockEntityType<dev.hemicraft.redstone.bench.ProjectBenchBlockEntity> PROJECT_BENCH_ENTITY = Registry.register(
 		BuiltInRegistries.BLOCK_ENTITY_TYPE, HeMiCraft.id("project_bench"),
@@ -59,7 +59,7 @@ public final class RedstoneContent {
 	// --- Segment display (ADR-0034) ------------------------------------------------------------------------------------
 	public static final dev.hemicraft.redstone.lamp.SegmentDisplayBlock SEGMENT_DISPLAY = Reg.block("segment_display",
 		dev.hemicraft.redstone.lamp.SegmentDisplayBlock::new,
-		BlockBehaviour.Properties.of().mapColor(net.minecraft.world.level.material.MapColor.STONE).strength(0.5F).sound(SoundType.STONE)
+		BlockBehaviour.Properties.of().mapColor(net.minecraft.world.level.material.MapColor.STONE).strength(0.5F).sound(BlockSoundSets.STONE)
 			.lightLevel(state -> state.getValue(dev.hemicraft.redstone.lamp.SegmentDisplayBlock.VALUE) > 0 ? 4 : 0),
 		"Segment Display", Reg.BlockModel.CUSTOM, Tab.REDSTONE);
 
@@ -127,7 +127,7 @@ public final class RedstoneContent {
 
 	private static LampBlock lamp(String id, DyeColor color, boolean inverted, String names) {
 		return Reg.block(id, properties -> new LampBlock(color, inverted, properties),
-			BlockBehaviour.Properties.of().strength(0.3F).sound(SoundType.GLASS)
+			BlockBehaviour.Properties.of().strength(0.3F).sound(BlockSoundSets.GLASS)
 				.lightLevel(state -> state.getValue(LampBlock.LIT) ? 15 : 0),
 			names, Reg.BlockModel.CUSTOM, inverted ? null : Tab.REDSTONE, net.minecraft.world.item.BlockItem::new);
 	}
@@ -135,7 +135,7 @@ public final class RedstoneContent {
 	private static LightFixtureBlock fixture(DyeColor color, boolean inverted, LightFixtureBlock.Kind kind, String names) {
 		String id = color.getName() + (inverted ? "_inverted_" : "_") + kind.id();
 		return Reg.block(id, properties -> new LightFixtureBlock(color, inverted, kind, properties),
-			BlockBehaviour.Properties.of().strength(0.3F).sound(SoundType.GLASS).noOcclusion()
+			BlockBehaviour.Properties.of().strength(0.3F).sound(BlockSoundSets.GLASS).noOcclusion()
 				.lightLevel(state -> state.getValue(LampBlock.LIT) ? 15 : 0),
 			names, Reg.BlockModel.CUSTOM, inverted ? null : Tab.REDSTONE, net.minecraft.world.item.BlockItem::new);
 	}

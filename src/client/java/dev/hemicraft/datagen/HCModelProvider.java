@@ -31,6 +31,7 @@ import net.minecraft.world.level.block.Block;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
+import net.minecraft.util.CommonColors;
 
 /** Block states, block models and item models. Simple content is driven by the {@link Reg} model hints. */
 public final class HCModelProvider extends FabricModelProvider {
@@ -157,7 +158,7 @@ public final class HCModelProvider extends FabricModelProvider {
 		List<SelectItemModel.SwitchCase<DyeColor>> cases = new ArrayList<>();
 		for (DyeColor color : DyeColor.values()) {
 			cases.add(ItemModelUtils.when(color, ItemModelUtils.tintedModel(painted, ItemModelUtils.constantTint(-1),
-				ItemModelUtils.constantTint(0xFF000000 | color.getTextureDiffuseColor()))));
+				ItemModelUtils.constantTint(CommonColors.TEXTURE_TINT_COLORS.pick(color)))));
 		}
 		gen.itemModelOutput.accept(brush, ItemModelUtils.select(new ComponentContents<>(LogisticsContent.PIPE_COLOR),
 			ItemModelUtils.plainModel(clean), cases));

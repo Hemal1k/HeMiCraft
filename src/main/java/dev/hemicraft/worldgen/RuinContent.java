@@ -4,7 +4,7 @@ import dev.hemicraft.core.registry.Reg;
 import dev.hemicraft.core.registry.Tab;
 import dev.hemicraft.materials.Materials;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 
@@ -21,7 +21,7 @@ public final class RuinContent {
 
 	private static BlockBehaviour.Properties metal() {
 		return BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_ORANGE).requiresCorrectToolForDrops().strength(3.0F, 6.0F)
-			.sound(SoundType.METAL);
+			.sound(BlockSoundSets.METAL);
 	}
 
 	public static void init() {

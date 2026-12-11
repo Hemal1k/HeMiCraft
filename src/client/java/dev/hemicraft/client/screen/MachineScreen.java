@@ -135,9 +135,9 @@ public class MachineScreen extends AbstractContainerScreen<MachineMenu> {
 	}
 
 	@Override
-	protected boolean hasClickedOutside(double mouseX, double mouseY, int left, int top) {
+	protected boolean hasClickedOutside(double mouseX, double mouseY) {
 		Rect2i area = sidesArea();
-		return super.hasClickedOutside(mouseX, mouseY, left, top) && (area == null || !area.contains((int) mouseX, (int) mouseY));
+		return super.hasClickedOutside(mouseX, mouseY) && (area == null || !area.contains((int) mouseX, (int) mouseY));
 	}
 
 	private boolean overArrow(double mouseX, double mouseY) {
@@ -146,8 +146,10 @@ public class MachineScreen extends AbstractContainerScreen<MachineMenu> {
 	}
 
 	@Override
-	public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
-		super.extractBackground(graphics, mouseX, mouseY, partialTick);
+	public void extractBackground(GuiGraphicsExtractor graphics) {
+		int mouseX = graphics.mouseX();
+		int mouseY = graphics.mouseY();
+		super.extractBackground(graphics);
 		int x = leftPos;
 		int y = topPos;
 		extractSides(graphics, mouseX, mouseY);
@@ -225,8 +227,8 @@ public class MachineScreen extends AbstractContainerScreen<MachineMenu> {
 	}
 
 	@Override
-	protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
-		super.extractLabels(graphics, mouseX, mouseY);
+	protected void extractLabels(GuiGraphicsExtractor graphics) {
+		super.extractLabels(graphics);
 		Component info = switch (menu.layout().info()) {
 			case NONE -> null;
 			case GENERATION -> EnergyText.rate(menu.rate());
@@ -249,8 +251,13 @@ public class MachineScreen extends AbstractContainerScreen<MachineMenu> {
 	}
 
 	@Override
-	protected void extractTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
-		super.extractTooltip(graphics, mouseX, mouseY);
+	public void extractRenderState(GuiGraphicsExtractor graphics) {
+		super.extractRenderState(graphics);
+		extractExtraTooltips(graphics, graphics.mouseX(), graphics.mouseY());
+	}
+
+	/** Tooltips of this screen's own areas, drawn after the rest. */
+	private void extractExtraTooltips(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
 		MachineLayout.Point energy = menu.layout().energy();
 		if (energy != null && isHovering(energy.x(), energy.y(), BAR_WIDTH, BAR_HEIGHT, mouseX, mouseY)) {
 			List<Component> lines = new ArrayList<>(List.of(EnergyText.storedOf(menu.stored(), menu.capacity())));

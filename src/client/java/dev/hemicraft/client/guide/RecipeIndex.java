@@ -21,6 +21,7 @@ import net.minecraft.world.item.crafting.display.SlotDisplay;
 import net.minecraft.world.item.crafting.display.SlotDisplayContext;
 import net.minecraft.world.item.crafting.display.SmithingRecipeDisplay;
 import net.minecraft.world.item.crafting.display.StonecutterRecipeDisplay;
+import net.minecraft.core.registries.BuiltInRegistries;
 
 /** Every recipe the manual can show, in one form: what goes in, where, and what comes out. Needs no recipe viewer. */
 final class RecipeIndex {
@@ -75,7 +76,7 @@ final class RecipeIndex {
 	}
 
 	private static List<List<ItemStack>> slots(List<ExtraRecipeViews.Slot> slots) {
-		return slots.stream().map(slot -> slot.fluid() == null ? slot.items() : List.of(new ItemStack(slot.fluid().getBucket()))).toList();
+		return slots.stream().map(slot -> slot.fluid() == null ? slot.items() : List.of(new ItemStack(BuiltInRegistries.ITEM.getValueOrThrow(slot.fluid().getBucket())))).toList();
 	}
 
 	private void add(RecipeDisplay display, ContextMap context) {

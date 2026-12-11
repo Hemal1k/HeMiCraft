@@ -150,7 +150,7 @@ public final class WikiDumpClientGameTest implements FabricClientGameTest {
 		}
 
 		@Override
-		public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+		public void extractRenderState(GuiGraphicsExtractor graphics) {
 			graphics.fill(0, 0, width, height, color);
 			for (int i = 0; i < items.size(); i++) {
 				graphics.fakeItem(new ItemStack(items.get(i)), i % COLUMNS * CELL + 1, i / COLUMNS * CELL + 1);

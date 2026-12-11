@@ -7,7 +7,6 @@ import dev.hemicraft.energy.item.ElectricItem;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Function;
-import net.minecraft.core.HolderGetter;
 import net.minecraft.core.HolderSet;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.component.DataComponents;
@@ -101,14 +100,9 @@ public final class ToolsContent {
 		return wearable(name, names, p -> new ElectricArmorItem(suit, type, p));
 	}
 
-	private static HolderGetter<Block> blocks() {
-		return BuiltInRegistries.acquireBootstrapRegistrationLookup(BuiltInRegistries.BLOCK);
-	}
-
 	/** Pickaxe and shovel in one, harvesting what {@code incorrect} does not exclude. */
 	private static Item.Properties drill(TagKey<Block> incorrect, float speed) {
-		HolderGetter<Block> blocks = blocks();
-		return new Item.Properties().component(DataComponents.TOOL, new Tool(List.of(
+		return new Item.Properties().delayedComponent(DataComponents.TOOL, blocks -> new Tool(List.of(
 			Tool.Rule.deniesDrops(blocks.getOrThrow(incorrect)),
 			Tool.Rule.minesAndDrops(blocks.getOrThrow(BlockTags.MINEABLE_WITH_PICKAXE), speed),
 			Tool.Rule.minesAndDrops(blocks.getOrThrow(BlockTags.MINEABLE_WITH_SHOVEL), speed)), 1.0F, 0, true));
@@ -116,8 +110,7 @@ public final class ToolsContent {
 
 	/** Axe at speed 12 that also cuts cobwebs, leaves and wool like shears. */
 	private static Item.Properties chainsaw() {
-		HolderGetter<Block> blocks = blocks();
-		return new Item.Properties().component(DataComponents.TOOL, new Tool(List.of(
+		return new Item.Properties().delayedComponent(DataComponents.TOOL, blocks -> new Tool(List.of(
 			Tool.Rule.deniesDrops(blocks.getOrThrow(BlockTags.INCORRECT_FOR_IRON_TOOL)),
 			Tool.Rule.minesAndDrops(blocks.getOrThrow(BlockTags.MINEABLE_WITH_AXE), 12.0F),
 			Tool.Rule.minesAndDrops(HolderSet.direct(BuiltInRegistries.BLOCK.wrapAsHolder(Blocks.COBWEB)), 15.0F),

@@ -15,8 +15,8 @@ public class BackpackScreen extends AbstractContainerScreen<BackpackMenu> {
 	}
 
 	@Override
-	public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
-		super.extractBackground(graphics, mouseX, mouseY, partialTick);
+	public void extractBackground(GuiGraphicsExtractor graphics) {
+		super.extractBackground(graphics);
 		Panels.panel(graphics, leftPos, topPos, BackpackMenu.WIDTH, imageHeight);
 		Panels.panel(graphics, leftPos + BackpackMenu.MODULES_X, topPos, 26, 10 + menu.tier().modules * 18);
 		for (Slot slot : menu.slots) {

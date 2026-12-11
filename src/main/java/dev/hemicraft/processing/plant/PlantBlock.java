@@ -79,7 +79,8 @@ public final class PlantBlock extends HorizontalMachineBlock {
 		if (!chosen.isEmpty()) {
 			BlockState wall = ((BlockItem) chosen.getItem()).getBlock().defaultBlockState();
 			level.setBlockAndUpdate(pos, wall);
-			level.playSound(null, pos, wall.getSoundType().getPlaceSound(), SoundSource.BLOCKS, 0.4F, 1.0F);
+			wall.getSounds(level).placeSound().ifPresent(event -> level.playSound(null, pos.getX() + 0.5, pos.getY() + 0.5,
+				pos.getZ() + 0.5, event, SoundSource.BLOCKS, 0.4F, 1.0F));
 			chosen.consume(1, player);
 		}
 	}

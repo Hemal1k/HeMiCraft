@@ -22,6 +22,9 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import dev.hemicraft.core.BlockSounds;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 
 /**
  * Universal wrench (one tool for all three source mods). Right click rotates a block: blocks with a full facing
@@ -54,7 +57,7 @@ public class WrenchItem extends Item {
 			return InteractionResult.SUCCESS;
 		}
 		if (context.getPlayer() != null && context.getPlayer().isSecondaryUseActive() && CableBlock.removeCore(level, pos)) {
-			level.playSound(context.getPlayer(), pos, SoundEvents.COPPER_BREAK, SoundSource.BLOCKS, 1.0F, 1.2F);
+			BlockSounds.play(level, context.getPlayer(), pos, BlockSoundSets.COPPER, BlockSoundSet::breakSound, 1.0F, 1.2F);
 			return InteractionResult.SUCCESS;
 		}
 		if (!canRotate(state)) {

@@ -2,12 +2,13 @@ package dev.hemicraft.redstone.part;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.sounds.SoundEvents;
-import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.Level;
+import dev.hemicraft.core.BlockSounds;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 
 /**
  * Item of a {@link PartType}. Using it on a block face puts the part on that face, in the space in front of it
@@ -47,7 +48,7 @@ public class PartItem extends Item {
 				return InteractionResult.FAIL;
 			}
 			context.getItemInHand().consume(1, context.getPlayer());
-			level.playSound(null, target, SoundEvents.STONE_PLACE, SoundSource.BLOCKS, 0.6F, 1.2F);
+			BlockSounds.play(level, null, target, BlockSoundSets.STONE, BlockSoundSet::placeSound, 0.6F, 1.2F);
 		}
 		return InteractionResult.SUCCESS;
 	}

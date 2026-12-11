@@ -2,8 +2,6 @@ package dev.hemicraft.materials;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.sounds.SoundEvents;
-import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -12,6 +10,9 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.gameevent.GameEvent;
+import dev.hemicraft.core.BlockSounds;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 
 /** Treetap: extracts 1–3 sticky resin from a wet resin spot on a rubber log (IC2 numbers). */
 public class TreetapItem extends Item {
@@ -38,7 +39,7 @@ public class TreetapItem extends Item {
 				context.getItemInHand().hurtAndBreak(1, context.getPlayer(), context.getHand());
 			}
 		}
-		level.playSound(context.getPlayer(), pos, SoundEvents.SLIME_BLOCK_BREAK, SoundSource.BLOCKS, 0.8F, 1.2F);
+		BlockSounds.play(level, context.getPlayer(), pos, BlockSoundSets.SLIME_BLOCK, BlockSoundSet::breakSound, 0.8F, 1.2F);
 		return InteractionResult.SUCCESS;
 	}
 }

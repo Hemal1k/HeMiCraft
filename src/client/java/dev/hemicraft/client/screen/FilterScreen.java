@@ -48,8 +48,8 @@ public class FilterScreen extends AbstractContainerScreen<FilterMenu> {
 	}
 
 	@Override
-	public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
-		super.extractBackground(graphics, mouseX, mouseY, partialTick);
+	public void extractBackground(GuiGraphicsExtractor graphics) {
+		super.extractBackground(graphics);
 		Panels.panel(graphics, leftPos, topPos, imageWidth, imageHeight);
 		for (Slot slot : menu.slots) {
 			Panels.slot(graphics, leftPos + slot.x - 1, topPos + slot.y - 1);
@@ -70,8 +70,13 @@ public class FilterScreen extends AbstractContainerScreen<FilterMenu> {
 	}
 
 	@Override
-	protected void extractTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
-		super.extractTooltip(graphics, mouseX, mouseY);
+	public void extractRenderState(GuiGraphicsExtractor graphics) {
+		super.extractRenderState(graphics);
+		extractExtraTooltips(graphics, graphics.mouseX(), graphics.mouseY());
+	}
+
+	/** Tooltips of this screen's own areas, drawn after the rest. */
+	private void extractExtraTooltips(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
 		for (int row = 0; menu.sorting() && row < 6; row++) {
 			if (isHovering(ICON_X, 18 + row * 18, 16, 16, mouseX, mouseY)) {
 				Component text = pipe == null || neighbor(row).defaultBlockState().isAir() ? side(row)

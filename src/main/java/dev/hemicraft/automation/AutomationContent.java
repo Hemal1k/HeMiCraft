@@ -10,7 +10,7 @@ import dev.hemicraft.machine.MachineMenu;
 import java.util.List;
 import java.util.Set;
 import net.minecraft.world.inventory.MenuType;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.core.Registry;
@@ -33,7 +33,7 @@ public final class AutomationContent {
 		Reg.ItemModel.FLAT, Tab.LOGISTICS);
 
 	public static final MotionFrameBlock MOTION_FRAME = Reg.block("motion_frame", MotionFrameBlock::new,
-		BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0F).sound(SoundType.WOOD).noOcclusion()
+		BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(1.0F).sound(BlockSoundSets.WOOD).noOcclusion()
 			.isViewBlocking((state, level, pos, box) -> false).isSuffocating(MotionFrameBlock::never)
 			.isRedstoneConductor(MotionFrameBlock::never),
 		"Motion Frame", Reg.BlockModel.CUBE, Tab.MACHINES);

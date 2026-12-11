@@ -14,7 +14,7 @@ import net.minecraft.world.inventory.MenuType;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
@@ -45,7 +45,7 @@ public final class Machines {
 	/** Metal machine casing properties: pickaxe, needs a tool, resists small explosions. */
 	public static BlockBehaviour.Properties properties() {
 		return BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.0F, 6.0F).requiresCorrectToolForDrops()
-			.sound(SoundType.METAL);
+			.sound(BlockSoundSets.METAL);
 	}
 
 	public static <T extends MachineBlockEntity> Entry<T> register(String name, String names, BlockFactory blockFactory,

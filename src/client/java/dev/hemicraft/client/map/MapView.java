@@ -1,11 +1,9 @@
 package dev.hemicraft.client.map;
 
 import dev.hemicraft.HeMiCraft;
-import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
-import net.minecraft.client.renderer.texture.DynamicTexture;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.Level;
 import org.joml.Matrix3x2fStack;
@@ -33,7 +31,7 @@ final class MapView {
 				pose.pushMatrix();
 				pose.scale((float) scale);
 				pose.translate((float) (rx * (double) size - centerX), (float) (rz * (double) size - centerZ));
-				graphics.blit(RenderPipelines.GUI_TEXTURED, region.ready(), 0, 0, 0, 0, size, size, size, size, tint);
+				graphics.blit(GuiPipeline.TEXTURED, region.ready(), 0, 0, 0, 0, size, size, size, size, tint);
 				pose.popMatrix();
 			}
 		}
@@ -88,18 +86,18 @@ final class MapView {
 	static void arrow(GuiGraphicsExtractor graphics, float angle) {
 		if (!arrowDrawn) {
 			arrowDrawn = true;
-			Minecraft.getInstance().getTextureManager().register(ARROW, arrowTexture());
+			arrowTexture();
 		}
 		Matrix3x2fStack pose = graphics.pose();
 		pose.pushMatrix();
 		pose.rotate(angle);
 		pose.scale(0.26F);
-		graphics.blit(RenderPipelines.GUI_TEXTURED, ARROW, -ARROW_SIZE / 2, -ARROW_SIZE / 2, 0, 0, ARROW_SIZE, ARROW_SIZE, ARROW_SIZE, ARROW_SIZE, -1);
+		graphics.blit(GuiPipeline.TEXTURED, ARROW, -ARROW_SIZE / 2, -ARROW_SIZE / 2, 0, 0, ARROW_SIZE, ARROW_SIZE, ARROW_SIZE, ARROW_SIZE, -1);
 		pose.popMatrix();
 	}
 
-	private static DynamicTexture arrowTexture() {
-		DynamicTexture texture = new DynamicTexture(ARROW::toString, ARROW_SIZE, ARROW_SIZE, true);
+	private static void arrowTexture() {
+		ImageTexture texture = new ImageTexture(ARROW, ARROW_SIZE, ARROW_SIZE);
 		int middle = ARROW_SIZE / 2;
 		for (int row = -9; row < 8; row++) {
 			int edge = (row + 10) / 2 + 1;
@@ -112,7 +110,6 @@ final class MapView {
 			}
 		}
 		texture.upload();
-		return texture;
 	}
 
 	/** A waypoint badge with its initial, centred on x/y. */

@@ -3,8 +3,6 @@ package dev.hemicraft.materials;
 import dev.hemicraft.core.registry.Reg;
 import dev.hemicraft.core.registry.Tab;
 import net.fabricmc.fabric.api.item.v1.BlockTransformerHelper;
-import net.fabricmc.fabric.api.object.builder.v1.block.type.BlockSetTypeBuilder;
-import net.fabricmc.fabric.api.object.builder.v1.block.type.WoodTypeBuilder;
 import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
 import dev.hemicraft.HeMiCraft;
 import net.minecraft.core.component.DataComponents;
@@ -22,7 +20,7 @@ import net.minecraft.world.level.block.FlowerPotBlock;
 import net.minecraft.world.level.block.PressurePlateBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.ShelfBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.TrapDoorBlock;
 import net.minecraft.world.level.block.entity.BlockEntityTypes;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -39,16 +37,16 @@ import java.util.function.Function;
 
 /** The rest of the rubber wood set (ADR-0036), so rubber wood can be used like every vanilla wood. */
 public final class RubberWood {
-	public static final BlockSetType SET_TYPE = new BlockSetTypeBuilder().register(HeMiCraft.id("rubber"));
-	public static final WoodType WOOD_TYPE = new WoodTypeBuilder().register(HeMiCraft.id("rubber"), SET_TYPE);
+	public static final BlockSetType SET_TYPE = BlockSetType.DEFAULT_WOOD;
+	public static final WoodType WOOD_TYPE = new WoodType(HeMiCraft.id("rubber").toString(), SET_TYPE);
 
 	public static final Block STRIPPED_LOG = fuel("stripped_rubber_log", RotatedPillarBlock::new,
-		Blocks.logProperties(MapColor.TERRACOTTA_WHITE, MapColor.TERRACOTTA_WHITE, SoundType.WOOD),
+		Blocks.logProperties(MapColor.TERRACOTTA_WHITE, MapColor.TERRACOTTA_WHITE, BlockSoundSets.WOOD),
 		"Stripped Rubber Log", ContextIntProviders.COOKING_TIME_WOOD_BLOCKS);
 	public static final Block STRIPPED_WOOD = fuel("stripped_rubber_wood", RotatedPillarBlock::new,
-		Blocks.logProperties(MapColor.TERRACOTTA_WHITE, MapColor.TERRACOTTA_WHITE, SoundType.WOOD),
+		Blocks.logProperties(MapColor.TERRACOTTA_WHITE, MapColor.TERRACOTTA_WHITE, BlockSoundSets.WOOD),
 		"Stripped Rubber Wood", ContextIntProviders.COOKING_TIME_WOOD_BLOCKS);
-	public static final Block FENCE = fuel("rubber_fence", FenceBlock::new, wood().strength(2.0F, 3.0F).sound(SoundType.WOOD),
+	public static final Block FENCE = fuel("rubber_fence", FenceBlock::new, wood().strength(2.0F, 3.0F).sound(BlockSoundSets.WOOD),
 		"Rubber Fence", ContextIntProviders.COOKING_TIME_WOOD_BLOCKS);
 	public static final Block FENCE_GATE = fuel("rubber_fence_gate", p -> new FenceGateBlock(WOOD_TYPE, p),
 		wood().strength(2.0F, 3.0F).forceSolidOn(), "Rubber Fence Gate",
@@ -65,7 +63,7 @@ public final class RubberWood {
 	public static final Block PRESSURE_PLATE = fuel("rubber_pressure_plate", p -> new PressurePlateBlock(SET_TYPE, p),
 		wood().forceSolidOn().noCollision().strength(0.5F).pushReaction(PushReaction.POPPED),
 		"Rubber Pressure Plate", ContextIntProviders.COOKING_TIME_WOOD_BLOCKS);
-	public static final Block SHELF = Reg.block("rubber_shelf", ShelfBlock::new, wood().sound(SoundType.SHELF).strength(2.0F, 3.0F),
+	public static final Block SHELF = Reg.block("rubber_shelf", ShelfBlock::new, wood().sound(BlockSoundSets.SHELF).strength(2.0F, 3.0F),
 		"Rubber Shelf", Reg.BlockModel.CUSTOM, Tab.MATERIALS,
 		(block, p) -> new BlockItem(block, p.component(DataComponents.CONTAINER, ItemContainerContents.EMPTY)
 			.cookingFuel(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS)));

@@ -1,6 +1,6 @@
 # <img src="src/main/resources/assets/hemicraft/icon.png" width="40" height="40" alt=""> HeMiCraft
 
-[![Latest release](https://img.shields.io/github/v/release/Hemal1k/HeMiCraft?label=release)](https://github.com/Hemal1k/HeMiCraft/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Hemal1k/HeMiCraft/total)](https://github.com/Hemal1k/HeMiCraft/releases) [![License: MIT](https://img.shields.io/github/license/Hemal1k/HeMiCraft)](LICENSE) ![Minecraft 26.3](https://img.shields.io/badge/Minecraft-26.3-62B47A) ![Fabric](https://img.shields.io/badge/loader-Fabric-DBD0B4)
+[![Latest release](https://img.shields.io/github/v/release/Hemal1k/HeMiCraft?label=release)](https://github.com/Hemal1k/HeMiCraft/releases/latest) [![Downloads](https://img.shields.io/github/downloads/Hemal1k/HeMiCraft/total)](https://github.com/Hemal1k/HeMiCraft/releases) [![License: MIT](https://img.shields.io/github/license/Hemal1k/HeMiCraft)](LICENSE) ![Minecraft 26.4](https://img.shields.io/badge/Minecraft-26.4-62B47A) ![Fabric](https://img.shields.io/badge/loader-Fabric-DBD0B4)
 
 An industrial mod for Minecraft Java Edition (Fabric): electric machines, pipes, engines and quarries, redstone wires
 and logic gates that work together and look like they belong together. Written from scratch for current Minecraft,
@@ -18,10 +18,10 @@ with a world to match: volcanoes as big as mountains, oil country, ruins of an o
 |---|---|
 | `hemicraft-<version>.jar` | The mod, for the **client and the dedicated server** alike (one jar for both, as usual for Fabric). Team Reborn Energy is inside. |
 | `hemicraft-<version>-sources.jar` | The source code of that version (also as the zip and tar.gz GitHub adds to each release). |
-| `HeMiCraft-Textures-32x-26.3.zip`, `HeMiCraft-Textures-64x-26.3.zip` | Optional resource packs: every block and item of Minecraft and HeMiCraft, the interface, the letters and a HeMiCraft main menu, smooth in 32x or 64x. |
+| `HeMiCraft-Textures-32x-26.4.zip`, `HeMiCraft-Textures-64x-26.4.zip` | Optional resource packs: every block and item of Minecraft and HeMiCraft, the interface, the letters and a HeMiCraft main menu, smooth in 32x or 64x. |
 | `SHA256SUMS.txt` | Checksums of the files above. |
 
-Needs **Minecraft 26.3**, **Fabric Loader 0.20.1+**, **Fabric API 0.168.0+26.3** and Java 25 (bundled with the launcher).
+Needs **Minecraft 26.4**, **Fabric Loader 0.20.1+**, **Fabric API 0.169.3+26.4** and Java 25 (bundled with the launcher).
 
 ## Features
 
@@ -43,11 +43,11 @@ Needs **Minecraft 26.3**, **Fabric Loader 0.20.1+**, **Fabric API 0.168.0+26.3**
 
 ## Installing (players)
 
-1. Install Minecraft Java Edition **26.3** and the **Fabric Loader 0.20.1** or newer
-   ([fabricmc.net/use](https://fabricmc.net/use/installer/)), and start the "fabric-loader-26.3" profile once.
+1. Install Minecraft Java Edition **26.4** and the **Fabric Loader 0.20.1** or newer
+   ([fabricmc.net/use](https://fabricmc.net/use/installer/)), and start the "fabric-loader-26.4" profile once.
 2. Put these jars into `.minecraft/mods`:
    - `hemicraft-<version>.jar` (this mod; Team Reborn Energy is bundled inside),
-   - **Fabric API** `0.168.0+26.3` or newer (Modrinth / CurseForge).
+   - **Fabric API** `0.169.3+26.4` or newer (Modrinth / CurseForge).
 3. Optional, recommended: **JEI** or **REI** (recipes of all machines), **Jade** (machine energy and progress when
    looking at a block), **Mod Menu** (settings button). None of them is required and none is bundled.
 4. Start the game with the Fabric profile. The creative tabs "HeMiCraft: …" list everything.
@@ -60,7 +60,7 @@ and metals) the mod repaints its blocks and items in the pack's style and resolu
 
 ## Dedicated server
 
-1. Download the Fabric server launcher for 26.3 / Loader 0.20.1 from [fabricmc.net](https://fabricmc.net/use/server/)
+1. Download the Fabric server launcher for 26.4 / Loader 0.20.1 from [fabricmc.net](https://fabricmc.net/use/server/)
    and run it once; accept the EULA in `eula.txt`.
 2. Put `hemicraft-<version>.jar` and **Fabric API** into the server's `mods` folder. Jade/JEI/REI are not needed
    on the server (Jade shows extra machine data when it is installed on both sides).

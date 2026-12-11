@@ -79,7 +79,7 @@ public class PassiveGeneratorBlockEntity extends BaseGeneratorBlockEntity {
 		int water = 0;
 		for (BlockPos near : BlockPos.betweenClosed(pos.offset(-1, -1, -1), pos.offset(1, 1, 1))) {
 			FluidState fluid = level.getFluidState(near);
-			if (fluid.is(Fluids.WATER) || fluid.is(Fluids.FLOWING_WATER)) {
+			if (fluid.is(Fluids.WATER)) {
 				water++;
 			}
 		}

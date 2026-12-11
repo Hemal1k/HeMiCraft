@@ -2,8 +2,6 @@ package dev.hemicraft.client.map;
 
 import com.mojang.blaze3d.platform.NativeImage;
 import dev.hemicraft.HeMiCraft;
-import net.minecraft.client.Minecraft;
-import net.minecraft.client.renderer.texture.DynamicTexture;
 import net.minecraft.resources.Identifier;
 
 /** 256 × 256 blocks of one map layer, one pixel per block. Client thread only. */
@@ -12,13 +10,12 @@ final class MapRegion {
 	private static int nextId;
 
 	final Identifier texture = HeMiCraft.id("map/" + nextId++);
-	private final DynamicTexture image;
+	private final ImageTexture image;
 	private boolean upload = true;
 	private boolean unsaved;
 
 	MapRegion() {
-		image = new DynamicTexture(texture::toString, SIZE, SIZE, true);
-		Minecraft.getInstance().getTextureManager().register(texture, image);
+		image = new ImageTexture(texture, SIZE, SIZE);
 	}
 
 	int get(int x, int z) {
@@ -71,6 +68,6 @@ final class MapRegion {
 	}
 
 	void close() {
-		Minecraft.getInstance().getTextureManager().release(texture);
+		image.close();
 	}
 }

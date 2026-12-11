@@ -1,7 +1,7 @@
 package dev.hemicraft.client.screen;
 
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.Mth;
 
@@ -87,7 +87,7 @@ public final class Panels {
 		part(graphics, FURNACE, x, y, 80, 35, 22, 16);
 		int width = Mth.ceil(24 * Math.clamp(promille, 0, 1000) / 1000.0);
 		if (width > 0) {
-			graphics.blitSprite(RenderPipelines.GUI_TEXTURED, ARROW, 24, 16, 0, 0, x - 1, y - 1, width, 16);
+			graphics.blitSprite(GuiPipeline.TEXTURED, ARROW, 24, 16, 0, 0, x - 1, y - 1, width, 16);
 		}
 	}
 
@@ -96,12 +96,12 @@ public final class Panels {
 		part(graphics, FURNACE, x, y, 56, 36, 14, 14);
 		int height = Mth.ceil(14 * Math.clamp(promille, 0, 1000) / 1000.0);
 		if (height > 0) {
-			graphics.blitSprite(RenderPipelines.GUI_TEXTURED, FLAME, 14, 14, 0, 14 - height, x, y + 14 - height, 14, height);
+			graphics.blitSprite(GuiPipeline.TEXTURED, FLAME, 14, 14, 0, 14 - height, x, y + 14 - height, 14, height);
 		}
 	}
 
 	public static void button(GuiGraphicsExtractor graphics, int x, int y, int size, boolean hovered) {
-		graphics.blitSprite(RenderPipelines.GUI_TEXTURED, hovered ? BUTTON_HIGHLIGHTED : BUTTON, x, y, size, size);
+		graphics.blitSprite(GuiPipeline.TEXTURED, hovered ? BUTTON_HIGHLIGHTED : BUTTON, x, y, size, size);
 	}
 
 	/** A lit bar with a darker line every few pixels, counted from the end the bar starts at. */
@@ -126,12 +126,12 @@ public final class Panels {
 	}
 
 	private static void part(GuiGraphicsExtractor graphics, Identifier texture, int x, int y, int u, int v, int width, int height) {
-		graphics.blit(RenderPipelines.GUI_TEXTURED, texture, x, y, u, v, width, height, 256, 256);
+		graphics.blit(GuiPipeline.TEXTURED, texture, x, y, u, v, width, height, 256, 256);
 	}
 
 	private static void stretched(GuiGraphicsExtractor graphics, int x, int y, int u, int v, int width, int height, int sourceWidth, int sourceHeight) {
 		if (width > 0 && height > 0) {
-			graphics.blit(RenderPipelines.GUI_TEXTURED, DISPENSER, x, y, u, v, width, height, sourceWidth, sourceHeight, 256, 256);
+			graphics.blit(GuiPipeline.TEXTURED, DISPENSER, x, y, u, v, width, height, sourceWidth, sourceHeight, 256, 256);
 		}
 	}
 }

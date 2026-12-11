@@ -38,10 +38,10 @@ import net.minecraft.world.level.pathfinder.PathComputationType;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.util.Prediction;
 import net.minecraft.world.item.DyeColor;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jspecify.annotations.Nullable;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
 
 /**
  * Shared behaviour of item and fluid pipes: six visual connection properties (also used by the block entities to
@@ -199,8 +199,9 @@ public abstract class AbstractPipeBlock extends PipeBlock implements EntityBlock
 						stack.shrink(1);
 					}
 				}
-				SoundType sound = facade.defaultBlockState().getSoundType();
-				level.playSound(player, pos, sound.getPlaceSound(), SoundSource.BLOCKS, (sound.getVolume() + 1) / 2, sound.getPitch() * 0.8F);
+				BlockSoundSet sound = facade.defaultBlockState().getSounds(level);
+				sound.placeSound().ifPresent(event -> level.playSound(player, pos.getX() + 0.5, pos.getY() + 0.5, pos.getZ() + 0.5, event,
+					SoundSource.BLOCKS, (sound.volume() + 1) / 2, sound.pitch() * 0.8F));
 				return InteractionResult.SUCCESS;
 			}
 			if (stack.getItem() instanceof PaintbrushItem && this instanceof ItemPipeBlock) {
@@ -279,7 +280,7 @@ public abstract class AbstractPipeBlock extends PipeBlock implements EntityBlock
 
 	@Override
 	protected FluidState getFluidState(BlockState state) {
-		return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+		return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource() : super.getFluidState(state);
 	}
 
 	@Override

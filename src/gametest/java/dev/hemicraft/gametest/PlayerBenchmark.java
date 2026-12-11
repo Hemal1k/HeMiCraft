@@ -69,7 +69,7 @@ public final class PlayerBenchmark implements ClientModInitializer {
 		if (!Boolean.getBoolean("hemicraft.benchmark")) {
 			return;
 		}
-		HudElementRegistry.addLast(HeMiCraft.id("benchmark"), (graphics, delta) -> {
+		HudElementRegistry.addLast(HeMiCraft.id("benchmark"), graphics -> {
 			long now = System.nanoTime();
 			frames.add(now - lastFrame);
 			lastFrame = now;

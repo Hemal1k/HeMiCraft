@@ -18,6 +18,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.CompletableFuture;
+import net.minecraft.util.CommonColors;
 
 /**
  * Generates placeholder textures (ADR-0006 addendum). Most are vanilla textures recoloured by luminance into a
@@ -633,8 +634,12 @@ public final class HCTextureProvider implements DataProvider {
 	private static BufferedImage grit(BufferedImage ore, BufferedImage stone) {
 		for (int y = 0; y < 16; y++) {
 			for (int x = 0; x < 16; x++) {
-				if ((ore.getRGB(x, y) >>> 24) != 0 && hash(x, y, 71) < 0.3) {
-					ore.setRGB(x, y, stone.getRGB(x, y));
+				if ((get(ore, x, y) >>> 24) != 0 && hash(x, y, 71) < 0.3) {
+					for (int dy = 0; dy < scale; dy++) {
+						for (int dx = 0; dx < scale; dx++) {
+							ore.setRGB(x * scale + dx, y * scale + dy, stone.getRGB(x * scale + dx, y * scale + dy));
+						}
+					}
 				}
 			}
 		}
@@ -646,11 +651,11 @@ public final class HCTextureProvider implements DataProvider {
 		BufferedImage image = blank();
 		for (int y = 0; y < 8; y++) {
 			for (int x = 0; x < 8; x++) {
-				int pixel = source.getRGB(x * 2, y * 2);
+				int pixel = get(source, x * 2, y * 2);
 				if ((pixel >>> 24) == 0) {
-					pixel = source.getRGB(x * 2 + 1, y * 2 + 1);
+					pixel = get(source, x * 2 + 1, y * 2 + 1);
 				}
-				image.setRGB(x + 4, y + 6, pixel);
+				set(image, x + 4, y + 6, pixel);
 			}
 		}
 		return image;
@@ -2240,7 +2245,7 @@ public final class HCTextureProvider implements DataProvider {
 	}
 
 	static int[] dyePalette(net.minecraft.world.item.DyeColor color) {
-		int rgb = color.getTextureDiffuseColor() & 0xFFFFFF;
+		int rgb = CommonColors.TEXTURE_TINT_COLORS.pick(color) & 0xFFFFFF;
 		return new int[] {scale(rgb, 0.45), scale(rgb, 0.7), rgb, scale(rgb, 1.25)};
 	}
 

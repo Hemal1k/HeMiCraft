@@ -5,8 +5,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.InteractionHand;
-import net.minecraft.sounds.SoundSource;
-import net.minecraft.sounds.SoundEvents;
 import dev.hemicraft.redstone.RedstoneContent;
 import dev.hemicraft.api.energy.EnergyPort;
 import dev.hemicraft.HeMiCraft;
@@ -33,6 +31,11 @@ import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.level.pathfinder.PathComputationType;
 import team.reborn.energy.api.EnergyStorage;
+import dev.hemicraft.core.BlockSounds;
+import net.minecraft.world.level.block.sounds.BlockSoundSet;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
+import net.minecraft.world.entity.Entity;
+import org.jspecify.annotations.Nullable;
 
 /**
  * EU cable. No block entity: the energy net reads the cable graph from the world (energy.md §4). The six
@@ -130,7 +133,7 @@ public class CableBlock extends PipeBlock implements EnergyConductor, SimpleWate
 			level.setBlock(pos, state.setValue(CORE, true), Block.UPDATE_ALL);
 			stack.consume(1, player);
 		}
-		level.playSound(player, pos, SoundEvents.COPPER_PLACE, SoundSource.BLOCKS, 1.0F, 1.2F);
+		BlockSounds.play(level, player, pos, BlockSoundSets.COPPER, BlockSoundSet::placeSound, 1.0F, 1.2F);
 		return InteractionResult.SUCCESS;
 	}
 
@@ -148,8 +151,9 @@ public class CableBlock extends PipeBlock implements EnergyConductor, SimpleWate
 	}
 
 	@Override
-	protected void spawnAfterBreak(BlockState state, ServerLevel level, BlockPos pos, ItemStack tool, boolean dropExperience) {
-		super.spawnAfterBreak(state, level, pos, tool, dropExperience);
+	protected void spawnAfterBreak(BlockState state, ServerLevel level, BlockPos pos, ItemStack tool, boolean dropExperience,
+		@Nullable Entity breaker) {
+		super.spawnAfterBreak(state, level, pos, tool, dropExperience, breaker);
 		if (state.getValue(CORE)) {
 			Block.popResource(level, pos, new ItemStack(RedstoneContent.RED_ALLOY_WIRE.item()));
 		}
@@ -181,7 +185,7 @@ public class CableBlock extends PipeBlock implements EnergyConductor, SimpleWate
 
 	@Override
 	protected FluidState getFluidState(BlockState state) {
-		return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+		return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource() : super.getFluidState(state);
 	}
 
 	@Override

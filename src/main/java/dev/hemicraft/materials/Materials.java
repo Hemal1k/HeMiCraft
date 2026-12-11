@@ -17,17 +17,17 @@ import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SaplingBlock;
 import net.minecraft.world.level.block.SlabBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.StairBlock;
 import net.minecraft.world.level.block.UntintedParticleLeavesBlock;
 import net.minecraft.world.level.block.WallBlock;
 import net.minecraft.world.level.block.grower.TreeGrower;
-import net.minecraft.world.level.block.sounds.AmbientLeavesBlockSoundPlayer;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.level.storage.loot.providers.number.ints.ContextIntProviders;
+import java.util.Optional;
 
 /** Unified materials (docs/design/content-list.md, "Materials"). */
 public final class Materials {
@@ -97,16 +97,16 @@ public final class Materials {
 
 	// --- Rubber (IC2) -------------------------------------------------------------------------------------------
 	public static final Block RUBBER_LOG = Reg.block("rubber_log", RubberLogBlock::new,
-		Blocks.logProperties(MapColor.TERRACOTTA_BROWN, MapColor.COLOR_BROWN, SoundType.WOOD),
+		Blocks.logProperties(MapColor.TERRACOTTA_BROWN, MapColor.COLOR_BROWN, BlockSoundSets.WOOD),
 		"Rubber Log", Reg.BlockModel.CUSTOM, Tab.MATERIALS,
 		fuelItem(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS));
 	public static final Block RUBBER_WOOD = Reg.block("rubber_wood", RotatedPillarBlock::new,
-		Blocks.logProperties(MapColor.COLOR_BROWN, MapColor.COLOR_BROWN, SoundType.WOOD),
+		Blocks.logProperties(MapColor.COLOR_BROWN, MapColor.COLOR_BROWN, BlockSoundSets.WOOD),
 		"Rubber Wood", Reg.BlockModel.CUSTOM, Tab.MATERIALS,
 		fuelItem(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS));
 	public static final Block RUBBER_PLANKS = Reg.block("rubber_planks", Block::new,
 		BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_WHITE).instrument(NoteBlockInstrument.BASS).strength(2.0F, 3.0F)
-			.sound(SoundType.WOOD).ignitedByLava(),
+			.sound(BlockSoundSets.WOOD).ignitedByLava(),
 		"Rubber Planks", Reg.BlockModel.CUSTOM, Tab.MATERIALS,
 		fuelItem(ContextIntProviders.COOKING_TIME_WOOD_BLOCKS));
 	public static final Block RUBBER_STAIRS = Reg.block("rubber_stairs", p -> new StairBlock(RUBBER_PLANKS.defaultBlockState(), p),
@@ -117,13 +117,12 @@ public final class Materials {
 		"Rubber Slab", Reg.BlockModel.CUSTOM, Tab.MATERIALS,
 		fuelItem(ContextIntProviders.COOKING_TIME_WOOD_SLABS));
 	public static final Block RUBBER_LEAVES = Reg.block("rubber_leaves",
-		p -> new UntintedParticleLeavesBlock(0.01F, ParticleTypes.PALE_OAK_LEAVES, AmbientLeavesBlockSoundPlayer.noAmbientSound(), p),
-		Blocks.leavesProperties(SoundType.GRASS), "Rubber Leaves", Reg.BlockModel.CUSTOM, Tab.MATERIALS,
+		p -> new UntintedParticleLeavesBlock(0.01F, ParticleTypes.PALE_OAK_LEAVES, Optional.empty(), p),
+		Blocks.leavesProperties(BlockSoundSets.GRASS), "Rubber Leaves", Reg.BlockModel.CUSTOM, Tab.MATERIALS,
 		(block, p) -> new BlockItem(block, p.compostable(ContextIntProviders.COMPOSTABLE_LOW)));
-	public static final TreeGrower RUBBER_TREE_GROWER = new TreeGrower("hemicraft_rubber",
-		WeightedList.of(HCFeatures.RUBBER_TREE), WeightedList.of(), WeightedList.of(), null);
+	public static final TreeGrower RUBBER_TREE_GROWER = new TreeGrower(WeightedList.of(HCFeatures.RUBBER_TREE), WeightedList.of(), WeightedList.of(), null);
 	public static final Block RUBBER_SAPLING = Reg.block("rubber_sapling", p -> new SaplingBlock(RUBBER_TREE_GROWER, p),
-		BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollision().randomTicks().instabreak().sound(SoundType.GRASS)
+		BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollision().randomTicks().instabreak().sound(BlockSoundSets.GRASS)
 			.pushReaction(PushReaction.POPPED),
 		"Rubber Sapling", Reg.BlockModel.CUSTOM, Tab.MATERIALS,
 		(block, p) -> new BlockItem(block, p.compostable(ContextIntProviders.COMPOSTABLE_LOW)
@@ -149,7 +148,7 @@ public final class Materials {
 	// --- Volcanic basalt (Project Red's basalt; named apart from the vanilla pillar block) -----------------------
 	public static final Block BASALT = Reg.block("volcanic_basalt", Block::new,
 		BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops()
-			.strength(2.5F, 10.0F).sound(SoundType.BASALT),
+			.strength(2.5F, 10.0F).sound(BlockSoundSets.BASALT),
 		"Volcanic Basalt", Reg.BlockModel.CUSTOM, Tab.MATERIALS);
 	public static final StoneSet BASALT_SET = new StoneSet("volcanic_basalt", BASALT, "Volcanic Basalt");
 	public static final Block BASALT_COBBLE = Reg.block("volcanic_basalt_cobble", Block::new, BlockBehaviour.Properties.ofFullCopy(BASALT),

@@ -12,6 +12,7 @@ import net.minecraft.world.level.storage.ValueInput;
 import net.minecraft.world.level.storage.ValueOutput;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import org.jspecify.annotations.Nullable;
+import net.minecraft.util.CommonColors;
 
 /**
  * A red alloy wire, insulated wire or bundled cable lying on a block face. The signal is solved per connected net by
@@ -178,8 +179,8 @@ public class WirePart extends Part {
 	public Object renderState(int slot) {
 		int argb = switch (kind) {
 			case RED_ALLOY -> strength > 0 ? RED_ON : RED_OFF;
-			case INSULATED -> 0xFF000000 | color.getTextureDiffuseColor();
-			case BUNDLED -> color == null ? BUNDLED_NEUTRAL : blend(0xFF000000 | color.getTextureDiffuseColor(), BUNDLED_NEUTRAL);
+			case INSULATED -> CommonColors.TEXTURE_TINT_COLORS.pick(color);
+			case BUNDLED -> color == null ? BUNDLED_NEUTRAL : blend(CommonColors.TEXTURE_TINT_COLORS.pick(color), BUNDLED_NEUTRAL);
 		};
 		return new WireRender(slot, kind, argb, links | attached, external);
 	}

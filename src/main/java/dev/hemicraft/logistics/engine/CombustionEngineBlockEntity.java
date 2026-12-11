@@ -87,7 +87,7 @@ public class CombustionEngineBlockEntity extends EngineBlockEntity {
 			return false;
 		}
 		Fluid fluid = bucket.getContent();
-		return fluid.isSame(Fluids.WATER) || CombustionFuels.get(fluid) != null;
+		return fluid == Fluids.WATER || CombustionFuels.get(fluid) != null;
 	}
 
 	@Override

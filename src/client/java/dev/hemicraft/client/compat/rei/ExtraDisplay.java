@@ -13,6 +13,7 @@ import me.shedaniel.rei.api.common.entry.EntryIngredient;
 import me.shedaniel.rei.api.common.util.EntryIngredients;
 import net.minecraft.resources.Identifier;
 import org.jspecify.annotations.Nullable;
+import net.minecraft.core.registries.BuiltInRegistries;
 
 /** A process that is not a data recipe. The client builds these itself, so they are never sent. */
 record ExtraDisplay(View view) implements Display {
@@ -22,7 +23,7 @@ record ExtraDisplay(View view) implements Display {
 
 	/** Fluids appear as their buckets; REI draws our own fluids as empty slots. */
 	private static EntryIngredient entries(Slot slot) {
-		EntryIngredient entries = slot.fluid() != null ? EntryIngredients.of(slot.fluid().getBucket())
+		EntryIngredient entries = slot.fluid() != null ? EntryIngredients.of(BuiltInRegistries.ITEM.getValueOrThrow(slot.fluid().getBucket()))
 			: EntryIngredients.ofItemStacks(slot.items());
 		return slot.tooltip() == null ? entries : entries.map(stack -> stack.copy().tooltip(slot.tooltip()));
 	}

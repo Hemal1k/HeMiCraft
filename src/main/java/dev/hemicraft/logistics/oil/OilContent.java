@@ -6,12 +6,15 @@ import dev.hemicraft.core.registry.Tab;
 import dev.hemicraft.logistics.engine.CombustionFuels;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.BucketItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.LiquidBlock;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.material.Fluid;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 
@@ -33,12 +36,13 @@ public final class OilContent {
 	}
 
 	private static HCFluid.Kind register(String name, HCFluid.Kind kind, MapColor color, String fluidNames, String bucketNames) {
-		kind.source = Registry.register(BuiltInRegistries.FLUID, HeMiCraft.id(name), new HCFluid.Source(kind));
-		kind.flowing = Registry.register(BuiltInRegistries.FLUID, HeMiCraft.id("flowing_" + name), new HCFluid.Flowing(kind));
-		kind.block = Reg.block(name, p -> new LiquidBlock(kind.source, p), BlockBehaviour.Properties.of()
+		ResourceKey<Item> bucket = ResourceKey.create(Registries.ITEM, HeMiCraft.id(name + "_bucket"));
+		kind.fluid = Registry.register(BuiltInRegistries.FLUID, HeMiCraft.id(name), new HCFluid(kind, Fluid.Properties.of()
+			.bucketItem(bucket).soundEvent(SoundEvents.BUCKET_FILL).explosionResistance(100.0F)));
+		kind.block = Reg.block(name, p -> new LiquidBlock(kind.fluid, p), BlockBehaviour.Properties.of()
 			.mapColor(color).replaceable().noCollision().strength(100.0F).pushReaction(PushReaction.POPPED).noLootTable().liquid()
-			.sound(SoundType.EMPTY), fluidNames, Reg.BlockModel.CUSTOM, null, null);
-		kind.bucket = Reg.item(name + "_bucket", p -> new BucketItem(kind.source, p),
+			.noSound(), fluidNames, Reg.BlockModel.CUSTOM, null, null);
+		kind.bucket = Reg.item(name + "_bucket", p -> new BucketItem(kind.fluid, p),
 			new Item.Properties().craftRemainder(Items.BUCKET).stacksTo(1), bucketNames, Reg.ItemModel.FLAT, Tab.LOGISTICS);
 		return kind;
 	}

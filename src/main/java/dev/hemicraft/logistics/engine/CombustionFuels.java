@@ -15,7 +15,7 @@ public final class CombustionFuels {
 	private CombustionFuels() {
 	}
 
-	/** Registers a fuel for the source and the flowing form of a fluid. */
+	/** Registers a fuel (one fluid covers its source and flowing states). */
 	public static void register(Fluid fluid, long milliEuPerTick, int ticksPerBucket) {
 		FUELS.put(fluid, new Fuel(milliEuPerTick, ticksPerBucket));
 	}

@@ -7,7 +7,6 @@ import net.minecraft.client.player.AbstractClientPlayer;
 import dev.hemicraft.client.ClientConfig;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElement;
 import net.minecraft.client.Camera;
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
@@ -26,7 +25,7 @@ final class MinimapHud implements HudElement {
 	private static final int FRAME = 0xFF8B9096;
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor graphics, DeltaTracker delta) {
+	public void extractRenderState(GuiGraphicsExtractor graphics) {
 		Minecraft client = Minecraft.getInstance();
 		MapStore store = ClientMap.store();
 		if (store == null || client.player == null || client.level == null || client.gui.hud.isHidden()
@@ -34,7 +33,7 @@ final class MinimapHud implements HudElement {
 			return;
 		}
 		MapSettings settings = ClientConfig.get().map;
-		float partial = delta.getGameTimeDeltaPartialTick(false);
+		float partial = graphics.deltaTracker().getGameTimeDeltaPartialTick(false);
 		if (settings.markers) {
 			markers(graphics, client);
 		}

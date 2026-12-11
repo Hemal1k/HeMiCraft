@@ -216,7 +216,10 @@ public final class WorldMapScreen extends Screen {
 	}
 
 	@Override
-	public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partial) {
+	public void extractBackground(GuiGraphicsExtractor graphics) {
+		int mouseX = graphics.mouseX();
+		int mouseY = graphics.mouseY();
+		float partial = graphics.partialTicks();
 		MapStore store = ClientMap.store();
 		graphics.fill(0, 0, width, height, 0xFF16181B);
 		if (store == null || minecraft.level == null || minecraft.player == null) {

@@ -82,8 +82,8 @@ final class WaypointListScreen extends Screen {
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partial) {
-		super.extractRenderState(graphics, mouseX, mouseY, partial);
+	public void extractRenderState(GuiGraphicsExtractor graphics) {
+		super.extractRenderState(graphics);
 		graphics.centeredText(font, title, width / 2, 14, 0xFFFFFFFF);
 		List<Waypoint> all = waypoints();
 		int left = (width - WIDTH) / 2;

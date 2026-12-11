@@ -50,7 +50,7 @@ import net.fabricmc.fabric.api.transfer.v1.fluid.FluidStorage;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
@@ -73,14 +73,14 @@ public final class LogisticsContent {
 	static {
 		for (PipeType type : PipeType.values()) {
 			BlockBehaviour.Properties properties = BlockBehaviour.Properties.of().mapColor(mapColor(type)).strength(0.25F)
-				.sound(type == PipeType.WOODEN ? SoundType.WOOD : SoundType.STONE).noOcclusion().dynamicShape();
+				.sound(type == PipeType.WOODEN ? BlockSoundSets.WOOD : BlockSoundSets.STONE).noOcclusion().dynamicShape();
 			ITEM_PIPES.put(type, Reg.block(type.id(), p -> new ItemPipeBlock(type, () -> pipeType, p), properties, type.names(),
 				Reg.BlockModel.CUSTOM, Tab.LOGISTICS));
 		}
 		for (PipeType type : PipeType.values()) {
 			if (type.fluidRate() > 0) {
 				BlockBehaviour.Properties properties = BlockBehaviour.Properties.of().mapColor(mapColor(type)).strength(0.25F)
-					.sound(type == PipeType.WOODEN ? SoundType.WOOD : SoundType.STONE).noOcclusion().dynamicShape();
+					.sound(type == PipeType.WOODEN ? BlockSoundSets.WOOD : BlockSoundSets.STONE).noOcclusion().dynamicShape();
 				FLUID_PIPES.put(type, Reg.block(type.fluidId(), p -> new FluidPipeBlock(type, () -> fluidPipeType, p), properties,
 					type.fluidNames(), Reg.BlockModel.CUSTOM, Tab.LOGISTICS));
 			}
@@ -89,19 +89,19 @@ public final class LogisticsContent {
 
 	public static final FluidDeviceBlock TANK = Reg.block("tank",
 		p -> new FluidDeviceBlock(() -> tankType, (pos, state) -> new TankBlockEntity(tankType, pos, state), Block.box(1, 0, 1, 15, 16, 15), p),
-		BlockBehaviour.Properties.of().mapColor(MapColor.NONE).strength(0.5F).sound(SoundType.GLASS).noOcclusion(),
+		BlockBehaviour.Properties.of().mapColor(MapColor.NONE).strength(0.5F).sound(BlockSoundSets.GLASS).noOcclusion(),
 		"Tank", Reg.BlockModel.CUSTOM, Tab.LOGISTICS);
 	public static final FluidDeviceBlock PUMP = Reg.block("pump",
 		p -> new FluidDeviceBlock(() -> pumpType, (pos, state) -> new PumpBlockEntity(pumpType, pos, state), p),
-		BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.0F).sound(SoundType.METAL).requiresCorrectToolForDrops(),
+		BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.0F).sound(BlockSoundSets.METAL).requiresCorrectToolForDrops(),
 		"Pump", Reg.BlockModel.CUSTOM, Tab.LOGISTICS);
 	public static final FluidDeviceBlock FLOOD_GATE = Reg.block("flood_gate",
 		p -> new FluidDeviceBlock(() -> floodGateType, (pos, state) -> new FloodGateBlockEntity(floodGateType, pos, state), p),
-		BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.0F).sound(SoundType.METAL).requiresCorrectToolForDrops(),
+		BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.0F).sound(BlockSoundSets.METAL).requiresCorrectToolForDrops(),
 		"Flood Gate", Reg.BlockModel.CUSTOM, Tab.LOGISTICS);
 
 	public static final BulkCrateBlock BULK_CRATE = Reg.block("bulk_crate", BulkCrateBlock::new,
-		BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(2.5F).sound(SoundType.WOOD),
+		BlockBehaviour.Properties.of().mapColor(MapColor.WOOD).strength(2.5F).sound(BlockSoundSets.WOOD),
 		"Bulk Crate", Reg.BlockModel.CUSTOM, Tab.LOGISTICS);
 	public static final BlockEntityType<BulkCrateBlockEntity> BULK_CRATE_ENTITY = register("bulk_crate",
 		new BlockEntityType<>(BulkCrateBlockEntity::new, Set.<Block>of(BULK_CRATE)));
@@ -160,13 +160,13 @@ public final class LogisticsContent {
 
 	// --- Quarry, mining well, landmarks ---------------------------------------------------------------------------
 	public static final FrameBlock FRAME = Reg.block("frame", FrameBlock::new, BlockBehaviour.Properties.of().mapColor(MapColor.METAL)
-		.strength(5.0F, 6.0F).noOcclusion().noLootTable().sound(SoundType.METAL), "Drilling Frame",
+		.strength(5.0F, 6.0F).noOcclusion().noLootTable().sound(BlockSoundSets.METAL), "Drilling Frame",
 		Reg.BlockModel.CUBE, null, null);
 	public static final MiningPipeBlock MINING_PIPE = Reg.block("mining_pipe", MiningPipeBlock::new, BlockBehaviour.Properties.of()
-		.mapColor(MapColor.METAL).strength(2.0F, 6.0F).noOcclusion().noLootTable().sound(SoundType.METAL),
+		.mapColor(MapColor.METAL).strength(2.0F, 6.0F).noOcclusion().noLootTable().sound(BlockSoundSets.METAL),
 		"Mining Pipe", Reg.BlockModel.CUSTOM, null, null);
 	public static final LandmarkBlock LANDMARK = Reg.block("landmark", LandmarkBlock::new, BlockBehaviour.Properties.of()
-		.noCollision().instabreak().lightLevel(state -> 7).sound(SoundType.WOOD).pushReaction(PushReaction.POPPED),
+		.noCollision().instabreak().lightLevel(state -> 7).sound(BlockSoundSets.WOOD).pushReaction(PushReaction.POPPED),
 		"Survey Marker", Reg.BlockModel.CUSTOM, Tab.LOGISTICS, BlockItem::new);
 
 	public static final MachineLayout QUARRY_LAYOUT = new MachineLayout(MachineLayout.withUpgrades(

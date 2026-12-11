@@ -80,10 +80,15 @@ final class HCWorldgenBootstrap {
 	private HCWorldgenBootstrap() {
 	}
 
+	/** {@code test} and {@code then} where {@code test} matches, otherwise {@code otherwise}. */
+	private static RuleTest either(RuleTest test, RuleTest then, RuleTest otherwise) {
+		return RuleTest.anyOf(RuleTest.allOf(test, then), RuleTest.allOf(RuleTest.not(test), otherwise));
+	}
+
 	static void features(BootstrapContext<Feature> context) {
-		RuleTest stone = RuleTest.either(new TagMatchTest(BlockTags.HEIGHT_SPECIFIC_ORE_REPLACEABLES), HeightMatchTest.min(0),
+		RuleTest stone = either(new TagMatchTest(BlockTags.HEIGHT_SPECIFIC_ORE_REPLACEABLES), HeightMatchTest.min(0),
 			new TagMatchTest(BlockTags.STONE_ORE_REPLACEABLES));
-		RuleTest deepslate = RuleTest.either(new TagMatchTest(BlockTags.HEIGHT_SPECIFIC_ORE_REPLACEABLES), HeightMatchTest.max(8),
+		RuleTest deepslate = either(new TagMatchTest(BlockTags.HEIGHT_SPECIFIC_ORE_REPLACEABLES), HeightMatchTest.max(8),
 			new TagMatchTest(BlockTags.DEEPSLATE_ORE_REPLACEABLES));
 		RuleTest naturalStone = new TagMatchTest(BlockTags.BASE_STONE_OVERWORLD);
 

@@ -15,8 +15,8 @@ public class ProjectBenchScreen extends AbstractContainerScreen<ProjectBenchMenu
 	}
 
 	@Override
-	public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
-		super.extractBackground(graphics, mouseX, mouseY, partialTick);
+	public void extractBackground(GuiGraphicsExtractor graphics) {
+		super.extractBackground(graphics);
 		int x = leftPos;
 		int y = topPos;
 		Panels.panel(graphics, x, y, imageWidth, imageHeight);

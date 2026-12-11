@@ -50,7 +50,7 @@ public final class SettingsClientGameTest implements FabricClientGameTest {
 		if (widget instanceof ContainerEventHandler parent) {
 			parent.children().forEach(child -> press(child, key));
 		} else if (widget instanceof CycleButton<?> button && button.getMessage().getString().startsWith(Component.translatable(key).getString())) {
-			button.onPress(new KeyEvent(257, 0, 0));
+			button.onPress(new KeyEvent(257, 0, 0, false));
 		}
 	}
 }

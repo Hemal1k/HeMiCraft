@@ -138,7 +138,7 @@ public class PumpBlockEntity extends FluidDeviceBlockEntity {
 						|| !level.isLoaded(next) || !seen.add(next)) {
 					continue;
 				}
-				if (level.getFluidState(next).getType().isSame(fluid)) {
+				if (level.getFluidState(next).is(fluid)) {
 					queue.add(next);
 				}
 			}

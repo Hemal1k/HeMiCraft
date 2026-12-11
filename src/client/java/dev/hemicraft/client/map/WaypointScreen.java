@@ -10,6 +10,7 @@ import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.DyeColor;
 import org.jspecify.annotations.Nullable;
+import net.minecraft.client.renderer.blockentity.AbstractSignRenderer;
 
 /** Creates or edits a waypoint; nothing changes until it is confirmed. */
 final class WaypointScreen extends Screen {
@@ -36,7 +37,7 @@ final class WaypointScreen extends Screen {
 	}
 
 	private static int color(int index) {
-		return DyeColor.values()[index % DyeColor.values().length].getTextColor() & 0xFFFFFF;
+		return AbstractSignRenderer.BRIGHT_TEXT_COLORS.pick(DyeColor.values()[index % DyeColor.values().length]) & 0xFFFFFF;
 	}
 
 	private void nextColor() {
@@ -109,8 +110,8 @@ final class WaypointScreen extends Screen {
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partial) {
-		super.extractRenderState(graphics, mouseX, mouseY, partial);
+	public void extractRenderState(GuiGraphicsExtractor graphics) {
+		super.extractRenderState(graphics);
 		int x = (width - WIDTH) / 2;
 		int y = height / 2 - 60;
 		graphics.text(font, name.getMessage(), x, y + 2, 0xFFB8BEC4);

@@ -130,8 +130,8 @@ public final class RecipeScreen extends Screen {
 	private void layout() {
 		scroll = 0;
 		shown.clear();
-		recipes.visible = !choice.item.isEmpty();
-		uses.visible = !choice.item.isEmpty();
+		recipes.setVisible(!choice.item.isEmpty());
+		uses.setVisible(!choice.item.isEmpty());
 		recipes.active = choice.uses;
 		uses.active = !choice.uses;
 		if (choice.item.isEmpty()) {
@@ -175,13 +175,15 @@ public final class RecipeScreen extends Screen {
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+	public void extractRenderState(GuiGraphicsExtractor graphics) {
+		int mouseX = graphics.mouseX();
+		int mouseY = graphics.mouseY();
 		hovered = ItemStack.EMPTY;
 		Panels.panel(graphics, left - 7, top - 7, panelWidth + 14, panelHeight + 14);
 		graphics.fill(left - 1, top - 1, left + panelWidth + 1, top + panelHeight + 1, GuideScreen.BORDER);
 		graphics.fill(left, top, left + panelWidth, top + panelHeight, GuideScreen.PAPER);
 		graphics.fill(contentLeft() - 6, top + PAD, contentLeft() - 5, bottom(), GuideScreen.BORDER);
-		super.extractRenderState(graphics, mouseX, mouseY, partialTick);
+		super.extractRenderState(graphics);
 
 		graphics.enableScissor(left + PAD, listTop(), left + PAD + LIST_WIDTH, bottom());
 		for (int i = 0; i < items.size(); i++) {
@@ -200,7 +202,7 @@ public final class RecipeScreen extends Screen {
 			}
 		} else {
 			graphics.item(choice.item, contentLeft(), top + PAD);
-			graphics.text(font, font.substrByWidth(choice.item.getHoverName(), contentRight() - contentLeft() - 64).getString(), contentLeft() + 20,
+			graphics.text(font, font.substrByWidth(choice.item.getHoverName(), contentRight() - contentLeft() - 64).getString(Integer.MAX_VALUE), contentLeft() + 20,
 				top + PAD + 4, GuideScreen.TEXT, false);
 			graphics.enableScissor(contentLeft(), contentTop(), contentRight(), bottom());
 			int y = contentTop() - scroll;

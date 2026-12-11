@@ -9,7 +9,7 @@ import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DropExperienceBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.material.MapColor;
 
 /** Gem: ore, deepslate ore, gem item and storage block (Project Red Exploration). */
@@ -30,7 +30,7 @@ public final class GemSet {
 			MetalSet.deepslateOreProperties(), "Deepslate " + name + " Ore",
 			Reg.BlockModel.CUSTOM, Tab.MATERIALS);
 		this.gem = Reg.item(id, name, Reg.ItemModel.FLAT, Tab.MATERIALS);
-		this.storageBlock = Reg.block(id + "_block", Block::new, MetalSet.storageProperties(MapColor.METAL).sound(SoundType.METAL),
+		this.storageBlock = Reg.block(id + "_block", Block::new, MetalSet.storageProperties(MapColor.METAL).sound(BlockSoundSets.METAL),
 			"Block of " + name, Reg.BlockModel.CUBE, Tab.MATERIALS);
 		ALL.add(this);
 	}

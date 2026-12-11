@@ -3,7 +3,7 @@ package dev.hemicraft.village;
 import com.google.common.collect.ImmutableSet;
 import dev.hemicraft.HeMiCraft;
 import dev.hemicraft.core.config.CommonConfig;
-import dev.hemicraft.mixin.PoiTypesInvoker;
+import net.minecraft.world.entity.ai.village.poi.PoiTypes;
 import dev.hemicraft.mixin.StructureTemplatePoolAccessor;
 import dev.hemicraft.redstone.RedstoneContent;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
@@ -45,7 +45,7 @@ public final class Engineer {
 	}
 
 	public static void init() {
-		PoiTypesInvoker.hemicraft$register(BuiltInRegistries.POINT_OF_INTEREST_TYPE, JOB_SITE,
+		PoiTypes.register(JOB_SITE,
 			Set.copyOf(RedstoneContent.PROJECT_BENCH.getStateDefinition().getPossibleStates()), 1, 1);
 		Int2ObjectMap<ResourceKey<TradeSet>> trades = new Int2ObjectOpenHashMap<>();
 		for (int level = 1; level <= LEVELS; level++) {

@@ -22,7 +22,7 @@ import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
 import net.minecraft.client.renderer.Rect2i;
-import net.minecraft.client.renderer.RenderPipelines;
+import net.minecraft.client.gui.GuiPipeline;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -174,8 +174,10 @@ public final class TerminalScreen extends AbstractContainerScreen<TerminalMenu> 
 	}
 
 	@Override
-	public void extractBackground(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
-		super.extractBackground(graphics, mouseX, mouseY, partialTick);
+	public void extractBackground(GuiGraphicsExtractor graphics) {
+		int mouseX = graphics.mouseX();
+		int mouseY = graphics.mouseY();
+		super.extractBackground(graphics);
 		Panels.panel(graphics, leftPos, topPos, imageWidth, imageHeight);
 		for (Slot slot : menu.slots) {
 			if (slot.index == TerminalMenu.RESULT) {
@@ -206,7 +208,7 @@ public final class TerminalScreen extends AbstractContainerScreen<TerminalMenu> 
 		}
 		Panels.sunken(graphics, leftPos + BAR_X, topPos + TerminalMenu.LIST_Y, BAR_WIDTH, LIST_HEIGHT);
 		int thumb = lastRow() == 0 ? 0 : (LIST_HEIGHT - 2 - THUMB) * scroll / lastRow();
-		graphics.blitSprite(RenderPipelines.GUI_TEXTURED, lastRow() == 0 ? SCROLLER_DISABLED : SCROLLER, leftPos + BAR_X + 1, topPos + TerminalMenu.LIST_Y + 1 + thumb, 12, THUMB);
+		graphics.blitSprite(GuiPipeline.TEXTURED, lastRow() == 0 ? SCROLLER_DISABLED : SCROLLER, leftPos + BAR_X + 1, topPos + TerminalMenu.LIST_Y + 1 + thumb, 12, THUMB);
 	}
 
 	/** At most three characters. */
@@ -218,8 +220,8 @@ public final class TerminalScreen extends AbstractContainerScreen<TerminalMenu> 
 	}
 
 	@Override
-	protected void extractLabels(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
-		super.extractLabels(graphics, mouseX, mouseY);
+	protected void extractLabels(GuiGraphicsExtractor graphics) {
+		super.extractLabels(graphics);
 		if (menu.jobs > 0) {
 			graphics.text(font, Component.translatable(TEXT + "jobs", menu.jobs), LEFT + LIST_WIDTH - 40, TerminalMenu.INVENTORY_Y - 11, HINT, false);
 		}
@@ -229,11 +231,16 @@ public final class TerminalScreen extends AbstractContainerScreen<TerminalMenu> 
 	}
 
 	@Override
-	protected void extractTooltip(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
-		super.extractTooltip(graphics, mouseX, mouseY);
+	public void extractRenderState(GuiGraphicsExtractor graphics) {
+		super.extractRenderState(graphics);
+		extractExtraTooltips(graphics, graphics.mouseX(), graphics.mouseY());
+	}
+
+	/** Tooltips of this screen's own areas, drawn after the rest. */
+	private void extractExtraTooltips(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
 		Entry entry = entry(mouseX, mouseY);
 		if (entry != null && menu.getCarried().isEmpty()) {
-			List<Component> lines = new ArrayList<>(getTooltipFromContainerItem(entry.stack));
+			List<Component> lines = new ArrayList<>(getTooltipFromItem(minecraft, entry.stack));
 			lines.add(Component.translatable(TEXT + "stored", String.format(Locale.ROOT, "%,d", entry.amount)).withStyle(ChatFormatting.GRAY));
 			if (menu.craftable.contains(entry.variant)) {
 				lines.add(Component.translatable(TEXT + (entry.amount == 0 ? "craft_only" : "craft")).withStyle(ChatFormatting.GOLD));

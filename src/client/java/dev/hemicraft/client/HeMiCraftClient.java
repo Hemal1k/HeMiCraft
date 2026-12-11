@@ -30,6 +30,15 @@ import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback;
 import net.minecraft.client.gui.screens.MenuScreens;
 import team.reborn.energy.api.EnergyStorage;
+import net.minecraft.client.core.registries.BuiltInClientRegistries;
+import net.minecraft.core.WritableRegistry;
+import net.minecraft.client.gui.screens.Screen;
+import net.minecraft.client.gui.screens.inventory.MenuAccess;
+import net.minecraft.world.inventory.AbstractContainerMenu;
+import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.minecraft.client.renderer.blockentity.BlockEntityRendererProvider;
+import net.minecraft.client.renderer.blockentity.state.BlockEntityRenderState;
 
 /** Client-only entrypoint: rendering, screens, client networking handlers. */
 public final class HeMiCraftClient implements ClientModInitializer {
@@ -51,12 +60,12 @@ public final class HeMiCraftClient implements ClientModInitializer {
 		registerFluid(dev.hemicraft.logistics.oil.OilContent.FUEL, "fuel");
 		// Every machine menu uses the generic machine screen (the quarry, mining well and auto crafter were missed once).
 		for (MenuType<MachineMenu> menu : Machines.menus()) {
-			MenuScreens.register(menu, MachineScreen::new);
+			screen(menu, MachineScreen::new);
 		}
-		MenuScreens.register(dev.hemicraft.logistics.pipe.FilterMenu.SORTING, dev.hemicraft.client.screen.FilterScreen::new);
-		MenuScreens.register(dev.hemicraft.logistics.pipe.FilterMenu.PLAIN, dev.hemicraft.client.screen.FilterScreen::new);
-		MenuScreens.register(dev.hemicraft.redstone.RedstoneContent.PROJECT_BENCH_MENU, dev.hemicraft.client.screen.ProjectBenchScreen::new);
-		MenuScreens.register(TerminalContent.TERMINAL_MENU, dev.hemicraft.client.screen.TerminalScreen::new);
+		screen(dev.hemicraft.logistics.pipe.FilterMenu.SORTING, dev.hemicraft.client.screen.FilterScreen::new);
+		screen(dev.hemicraft.logistics.pipe.FilterMenu.PLAIN, dev.hemicraft.client.screen.FilterScreen::new);
+		screen(dev.hemicraft.redstone.RedstoneContent.PROJECT_BENCH_MENU, dev.hemicraft.client.screen.ProjectBenchScreen::new);
+		screen(TerminalContent.TERMINAL_MENU, dev.hemicraft.client.screen.TerminalScreen::new);
 		ClientPlayNetworking.registerGlobalReceiver(TerminalPackets.Contents.TYPE, (contents, context) -> {
 			if (context.player().containerMenu instanceof TerminalMenu menu && menu.containerId == contents.menu()) {
 				menu.receive(contents);
@@ -67,14 +76,14 @@ public final class HeMiCraftClient implements ClientModInitializer {
 				menu.receive(craftable);
 			}
 		});
-		MenuScreens.register(EnergyContent.ENERGY_MONITOR_MENU, dev.hemicraft.client.screen.EnergyMonitorScreen::new);
+		screen(EnergyContent.ENERGY_MONITOR_MENU, dev.hemicraft.client.screen.EnergyMonitorScreen::new);
 		ClientPlayNetworking.registerGlobalReceiver(EnergyReading.TYPE, (reading, context) -> {
 			if (context.player().containerMenu instanceof EnergyMonitorMenu menu && menu.containerId == reading.menu()) {
 				menu.reading = reading;
 			}
 		});
 		for (MenuType<dev.hemicraft.backpack.BackpackMenu> menu : dev.hemicraft.backpack.BackpackContent.MENUS.values()) {
-			MenuScreens.register(menu, dev.hemicraft.client.screen.BackpackScreen::new);
+			screen(menu, dev.hemicraft.client.screen.BackpackScreen::new);
 		}
 		KeyMapping backpackKey = KeyMappingHelper.registerKeyMapping(
 			new KeyMapping("key.hemicraft.backpack", com.mojang.blaze3d.platform.InputConstants.KEY_B, KeyMapping.Category.INVENTORY));
@@ -85,11 +94,11 @@ public final class HeMiCraftClient implements ClientModInitializer {
 				}
 			}
 		});
-		BlockEntityRenderers.register(LogisticsContent.ITEM_PIPE, PipeItemRenderer::new);
-		BlockEntityRenderers.register(LogisticsContent.FLUID_PIPE, FluidPipeRenderer::new);
-		BlockEntityRenderers.register(LogisticsContent.TANK_ENTITY, TankRenderer::new);
-		BlockEntityRenderers.register(LogisticsContent.BULK_CRATE_ENTITY, BulkCrateRenderer::new);
-		BlockEntityRenderers.register(LogisticsContent.QUARRY.type(), dev.hemicraft.client.render.QuarryRenderer::new);
+		renderer(LogisticsContent.ITEM_PIPE, PipeItemRenderer::new);
+		renderer(LogisticsContent.FLUID_PIPE, FluidPipeRenderer::new);
+		renderer(LogisticsContent.TANK_ENTITY, TankRenderer::new);
+		renderer(LogisticsContent.BULK_CRATE_ENTITY, BulkCrateRenderer::new);
+		renderer(LogisticsContent.QUARRY.type(), dev.hemicraft.client.render.QuarryRenderer::new);
 		if (FabricLoader.getInstance().isModLoaded("jade")) {
 			HCJadeClientPlugin.install();
 		}
@@ -122,9 +131,25 @@ public final class HeMiCraftClient implements ClientModInitializer {
 		});
 	}
 
-	/** Still/flowing textures {@code block/<name>_still} and {@code block/<name>_flow}, untinted. */
+	/**
+	 * Registers the screen of a menu (screens are a client registry since 26.4; Fabric keeps it open during init). The
+	 * factory is wrapped because a registry takes each value once and several menus share one screen.
+	 */
+	private static <M extends AbstractContainerMenu, U extends Screen & MenuAccess<M>> void screen(MenuType<? extends M> type,
+		MenuScreens.ScreenConstructor<M, U> factory) {
+		MenuScreens.ScreenConstructor<M, U> own = factory::create;
+		MenuScreens.register((WritableRegistry<MenuScreens.ScreenConstructor<?, ?>>) BuiltInClientRegistries.MENU_SCREEN, type, own);
+	}
+
+	/** Registers a block entity renderer (a client registry since 26.4). */
+	private static <T extends BlockEntity, S extends BlockEntityRenderState> void renderer(BlockEntityType<? extends T> type,
+		BlockEntityRendererProvider<T, S> provider) {
+		BlockEntityRenderers.register((WritableRegistry<BlockEntityRendererProvider<?, ?>>) BuiltInClientRegistries.BLOCK_ENTITY_RENDERER, type, provider);
+	}
+
+	/** Still and flowing textures {@code block/<name>_still} and {@code block/<name>_flow}, untinted. */
 	private static void registerFluid(dev.hemicraft.logistics.oil.HCFluid.Kind kind, String name) {
-		net.fabricmc.fabric.api.client.render.fluid.v1.FluidRenderingRegistry.register(kind.source(), kind.flowing(),
+		net.fabricmc.fabric.api.client.render.fluid.v1.FluidRenderingRegistry.register(kind.source(),
 			new net.minecraft.client.renderer.block.FluidModel.Unbaked(
 				new net.minecraft.client.resources.model.sprite.Material(dev.hemicraft.HeMiCraft.id("block/" + name + "_still")),
 				new net.minecraft.client.resources.model.sprite.Material(dev.hemicraft.HeMiCraft.id("block/" + name + "_flow")),

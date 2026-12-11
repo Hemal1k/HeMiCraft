@@ -145,7 +145,12 @@ public class MachineMenu extends AbstractContainerMenu {
 		private final MachineLayout.SlotKind kind;
 
 		MachineSlot(Container container, int index, int x, int y, MachineLayout.SlotKind kind) {
-			super(container, index, x, y);
+			super(container, index, x, y, switch (kind) {
+				case INPUT -> Slot.Section.INPUT;
+				case OUTPUT -> Slot.Section.RESULT;
+				case FUEL, DISCHARGE -> Slot.Section.FUEL;
+				case CHARGE, UPGRADE -> Slot.Section.EQUIPMENT;
+			});
 			this.kind = kind;
 		}
 

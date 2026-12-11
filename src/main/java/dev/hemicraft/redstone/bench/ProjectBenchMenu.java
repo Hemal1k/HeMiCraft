@@ -37,7 +37,7 @@ public class ProjectBenchMenu extends PatternMenu {
 		addGrid(30, 17, 124, 35);
 		for (int row = 0; row < 2; row++) {
 			for (int column = 0; column < 9; column++) {
-				addSlot(new Slot(bench, ProjectBenchBlockEntity.GRID + column + row * 9, 8 + column * 18, STORE_Y + row * 18));
+				addSlot(new Slot(bench, ProjectBenchBlockEntity.GRID + column + row * 9, 8 + column * 18, STORE_Y + row * 18, Slot.Section.CONTAINER));
 			}
 		}
 		addStandardInventorySlots(inventory, 8, INVENTORY_Y);

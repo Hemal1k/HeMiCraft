@@ -47,7 +47,7 @@ public final class FilterMenu extends AbstractContainerMenu {
 		this.filter = filter;
 		this.rows = rows;
 		for (int i = 0; i < rows * 9; i++) {
-			addSlot(new Slot(filter, i, left() + i % 9 * 18, 18 + i / 9 * 18) {
+			addSlot(new Slot(filter, i, left() + i % 9 * 18, 18 + i / 9 * 18, Slot.Section.CONTAINER) {
 				@Override
 				public boolean mayPlace(ItemStack stack) {
 					return false;

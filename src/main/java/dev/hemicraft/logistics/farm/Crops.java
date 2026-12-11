@@ -65,7 +65,7 @@ final class Crops {
 		}
 		if (block instanceof SweetBerryBushBlock && state.getValue(SweetBerryBushBlock.AGE) == SweetBerryBushBlock.MAX_AGE) {
 			return new Harvest(COST, List.of(pos), at -> {
-				List<ItemStack> berries = Block.getDrops(state, at, pos, null);
+				List<ItemStack> berries = Block.getDrops(state, at, pos, null, null, ItemStack.EMPTY);
 				at.setBlock(pos, state.setValue(SweetBerryBushBlock.AGE, 1), Block.UPDATE_ALL);
 				return berries;
 			});

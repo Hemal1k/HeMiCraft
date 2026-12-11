@@ -50,7 +50,7 @@ import java.util.Map;
 import net.fabricmc.fabric.api.transfer.v1.fluid.FluidStorage;
 import net.minecraft.world.inventory.MenuType;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
@@ -82,7 +82,7 @@ public final class EnergyContent {
 	static {
 		for (CableType type : CableType.values()) {
 			BlockBehaviour.Properties properties = BlockBehaviour.Properties.of().mapColor(MapColor.WOOL).strength(0.2F)
-				.sound(SoundType.WOOL).noOcclusion().pushReaction(PushReaction.POPPED);
+				.sound(BlockSoundSets.WOOL).noOcclusion().pushReaction(PushReaction.POPPED);
 			CABLES.put(type, Reg.block(type.id(), p -> new CableBlock(type, p), properties, type.names(), Reg.BlockModel.CUSTOM, Tab.ENERGY));
 		}
 	}
@@ -94,7 +94,7 @@ public final class EnergyContent {
 		switchedCable(), "Splitter Cable", Reg.BlockModel.CUSTOM, Tab.ENERGY);
 
 	private static BlockBehaviour.Properties switchedCable() {
-		return BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.5F).sound(SoundType.METAL).requiresCorrectToolForDrops();
+		return BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.5F).sound(BlockSoundSets.METAL).requiresCorrectToolForDrops();
 	}
 
 	/** Charge pad (ADR-0069). */

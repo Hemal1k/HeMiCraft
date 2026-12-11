@@ -186,12 +186,14 @@ public class GuideScreen extends Screen {
 	}
 
 	@Override
-	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float partialTick) {
+	public void extractRenderState(GuiGraphicsExtractor graphics) {
+		int mouseX = graphics.mouseX();
+		int mouseY = graphics.mouseY();
 		Panels.panel(graphics, left - 7, top - 7, panelWidth + 14, panelHeight + 14);
 		graphics.fill(left - 1, top - 1, left + panelWidth + 1, top + panelHeight + 1, BORDER);
 		graphics.fill(left, top, left + panelWidth, top + panelHeight, PAPER);
 		graphics.fill(left + PAD + LIST_WIDTH + PAD / 2, top + PAD, left + PAD + LIST_WIDTH + PAD / 2 + 1, top + panelHeight - PAD, BORDER);
-		super.extractRenderState(graphics, mouseX, mouseY, partialTick);
+		super.extractRenderState(graphics);
 		extractList(graphics, mouseX, mouseY);
 		extractPage(graphics, mouseX, mouseY);
 	}
@@ -211,7 +213,7 @@ public class GuideScreen extends Screen {
 				if (!row.icon().isEmpty()) {
 					graphics.item(row.icon(), listLeft() + 1, y + 1);
 				}
-				graphics.text(font, font.substrByWidth(row.label(), LIST_WIDTH - 22).getString(), listLeft() + 20, y + 5, TEXT, false);
+				graphics.text(font, font.substrByWidth(row.label(), LIST_WIDTH - 22).getString(Integer.MAX_VALUE), listLeft() + 20, y + 5, TEXT, false);
 			}
 			y += ROW;
 		}

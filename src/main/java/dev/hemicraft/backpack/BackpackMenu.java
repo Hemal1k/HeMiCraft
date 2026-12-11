@@ -77,7 +77,7 @@ public class BackpackMenu extends AbstractContainerMenu {
 
 	private final class ModuleSlot extends Slot {
 		ModuleSlot(int slot, int x, int y) {
-			super(BackpackMenu.this.container, slot, x, y);
+			super(BackpackMenu.this.container, slot, x, y, Slot.Section.EQUIPMENT);
 		}
 
 		/** One of each kind. */
@@ -102,7 +102,7 @@ public class BackpackMenu extends AbstractContainerMenu {
 
 	private final class StorageSlot extends Slot {
 		StorageSlot(int slot, int x, int y) {
-			super(BackpackMenu.this.container, slot, x, y);
+			super(BackpackMenu.this.container, slot, x, y, Slot.Section.CONTAINER);
 		}
 
 		@Override

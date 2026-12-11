@@ -9,7 +9,7 @@ import net.minecraft.util.valueproviders.ConstantInt;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.DropExperienceBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
@@ -66,7 +66,7 @@ public final class MetalSet {
 		this.crushed = mined ? Reg.item("crushed_" + id + "_ore", "Crushed " + en + " Ore", Reg.ItemModel.FLAT, Tab.MATERIALS) : null;
 		this.purified = mined ? Reg.item("purified_" + id + "_ore", "Purified Crushed " + en + " Ore", Reg.ItemModel.FLAT, Tab.MATERIALS) : null;
 		this.tinyDust = mined ? Reg.item("tiny_" + id + "_dust", "Tiny Pile of " + en + " Dust", Reg.ItemModel.FLAT, Tab.MATERIALS) : null;
-		this.storageBlock = b.storageBlock ? Reg.block(id + "_block", Block::new, storageProperties(MapColor.METAL).sound(SoundType.METAL),
+		this.storageBlock = b.storageBlock ? Reg.block(id + "_block", Block::new, storageProperties(MapColor.METAL).sound(BlockSoundSets.METAL),
 			"Block of " + en, Reg.BlockModel.CUBE, Tab.MATERIALS) : null;
 		ALL.add(this);
 	}
@@ -82,7 +82,7 @@ public final class MetalSet {
 
 	static BlockBehaviour.Properties deepslateOreProperties() {
 		return BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE).instrument(NoteBlockInstrument.BASEDRUM)
-			.requiresCorrectToolForDrops().strength(4.5F, 3.0F).sound(SoundType.DEEPSLATE);
+			.requiresCorrectToolForDrops().strength(4.5F, 3.0F).sound(BlockSoundSets.DEEPSLATE);
 	}
 
 	static BlockBehaviour.Properties storageProperties(MapColor color) {

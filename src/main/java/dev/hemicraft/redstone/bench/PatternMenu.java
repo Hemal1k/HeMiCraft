@@ -43,7 +43,7 @@ public abstract class PatternMenu extends AbstractContainerMenu {
 
 	protected final void addGrid(int x, int y, int resultX, int resultY) {
 		for (int slot = 0; slot < GRID; slot++) {
-			addSlot(new Slot(grid, slot, x + slot % 3 * 18, y + slot / 3 * 18));
+			addSlot(new Slot(grid, slot, x + slot % 3 * 18, y + slot / 3 * 18, Slot.Section.INPUT));
 		}
 		addSlot(new ResultSlot(resultX, resultY));
 	}
@@ -158,7 +158,7 @@ public abstract class PatternMenu extends AbstractContainerMenu {
 	/** Shows the result; taking it crafts. */
 	private final class ResultSlot extends Slot {
 		ResultSlot(int x, int y) {
-			super(result, 0, x, y);
+			super(result, 0, x, y, Slot.Section.RESULT);
 		}
 
 		@Override
